@@ -1,0 +1,1022 @@
+customerid,subscription_start_date,subscription_type,renewal_date,plan_type,contract_type,cancellation_date,cancellation_reason,monthly_charges,cltv,churn_score,payment_method,auto_renew,churn_flag,customer_name,country,state,gender,dob,city,email_domain,complaint_date,escalations,csat_score,ticket_category,resolution_time_hours,complaint_count,tenure_days,churn_risk
+0002-ORFBO,2021-03-15,Refferal,2025-03-15,Standard,Annual,,,13.99,627,12,UPI,Yes,0,keshav,India,Maharashtra,Male,1982-04-12,Maharashtra,gmail.com,,0,,,,,1960.0,low
+0003-MKNFE,2020-08-01,Paid,2024-08-01,Premium,Annual,2024-09-10,Switched to competitor,12.99,1150,91,UPI,Yes,1,raghav,India,Karnataka,Male,1995-11-23,Karnataka,gmail.com,2024-08-28,1,10.0,General,24.0,2.0,1501.0,high
+0004-TLHLJ,2022-11-20,Organic,2025-11-20,Basic,Monthly,,,6.99,210,34,UPI,Yes,0,lalita,India,Delhi,Female,1978-02-15,Delhi,gmail.com,,0,,,,,1345.0,low
+0011-IGKFF,2019-05-10,Paid,2025-05-10,Premium,Annual,,,22.99,1725,8,UPI,Yes,0,mohan,India,Nagaland,Male,2001-08-30,Nagaland,gmail.com,,0,,,,,2635.0,low
+0013-EXCHZ,2023-01-05,Refferal,2024-01-05,Standard,Monthly,2024-02-28,Too expensive,13.99,195,88,UPI,Yes,1,mira,India,Delhi,Female,1990-05-05,Delhi,gmail.com,2024-01-20,1,20.0,General,24.0,1.0,419.0,high
+0013-MHZWF,2022-06-18,Paid,2025-06-18,Standard,Annual,,,17.99,720,22,UPI,Yes,0,durga,India,Delhi,Female,1988-12-10,Delhi,gmail.com,2025-03-18,0,90.0,General,24.0,1.0,1500.0,low
+0013-SMEOE,2021-09-30,Refferal,2024-09-30,Basic,Monthly,2024-11-15,Not enough content,8.99,230,79,UPI,Yes,1,mina,India,Meghalaya,Female,1976-09-21,Meghalaya,gmail.com,2024-11-01,0,30.0,General,24.0,1.0,1142.0,high
+0014-BMAQU,2020-02-14,Organic,2025-02-14,Premium,Annual,,,22.99,1840,5,UPI,Yes,0,madan,India,Rajasthan,Male,1999-03-14,Rajasthan,gmail.com,,0,,,,,2355.0,low
+0015-UOCOJ,2023-07-22,Organic,2024-07-22,Standard,Monthly,,,13.99,240,34,UPI,Yes,0,maya,Nepal,Kathmandu,Female,1985-07-07,Kathmandu,gmail.com,,0,,,,,1101.0,low
+0016-QLJIS,2022-04-03,Organic,2025-04-03,Basic,Annual,,,6.99,335,41,UPI,Yes,0,arjun,Nepal,Kathmandu,Male,1993-10-29,Kathmandu,gmail.com,,0,,,,,1576.0,low
+0017-DINOC,2021-12-01,Organic,2025-12-01,Premium,Annual,,,22.99,1610,14,UPI,Yes,0,shiva,India,Maharashtra,Male,1997-01-22,Maharashtra,gmail.com,,0,,,,,1699.0,low
+0017-IUDMW,2023-03-17,Refferal,2024-03-17,Standard,Monthly,2024-05-01,Poor streaming quality,7.99,270,83,UPI,Yes,1,rangadevi,India,Karnataka,Female,1981-06-18,Karnataka,gmail.com,2024-04-10,1,25.0,General,24.0,1.0,411.0,high
+0018-NYROU,2020-10-09,Organic,2025-10-09,Standard,Annual,,,13.99,980,19,UPI,Yes,0,chitra,India,Telangana,Female,2004-12-01,Telangana,gmail.com,,0,,,,,2117.0,low
+0019-EFAEP,2022-08-25,Refferal,2024-08-25,Basic,Monthly,2024-10-31,Switched to competitor,12.99,160,76,UPI,Yes,1,raju,India,Meghalaya,Female,1992-04-25,Meghalaya,gmail.com,2024-09-27,1,30.0,General,24.0,1.0,798.0,high
+0019-GFNTW,2019-11-11,Paid,2025-11-11,Premium,Annual,,,92.99,2185,3,UPI,Yes,0,Madhav,India,Uttar Pradesh,Male,1979-11-11,Uttar Pradesh,gmail.com,,0,,,,,2450.0,low
+0020-INWCK,2023-05-06,Organic,2025-05-06,Standard,Monthly,,,13.99,640,58,UPI,Yes,0,parvati,India,Delhi,Female,1986-02-28,Delhi,gmail.com,,0,,,,,1178.0,med
+0020-JDNXP,2022-01-19,Organic,2024-01-19,Premium,Annual,,,20.99,550,62,UPI,Yes,0,rikim,India,Meghalaya,Female,1994-08-19,Meghalaya,gmail.com,,0,,,,,1650.0,med
+0021-IKXGC,2021-07-07,Paid,2025-07-07,Standard,Annual,,,13.99,840,27,UPI,Yes,0,vishakha,India,Rajasthan,Female,2000-09-02,Rajasthan,gmail.com,,0,,,,,1846.0,low
+0022-TCJCI,2023-09-14,Refferal,2024-09-14,Basic,Monthly,2024-09-14,Forgot to cancel trial,16.99,42,99,UPI,Yes,1,raghvendra,India,Telangana,Male,1983-12-30,Telangana,gmail.com,2024-09-14,0,90.0,General,24.0,2.0,366.0,high
+0023-HGHWL,2020-06-23,Organic,2025-06-23,Premium,Annual,,,22.99,1955,7,UPI,Yes,0,rishabh,India,Uttar Pradesh,Male,1991-05-14,Uttar Pradesh,gmail.com,,0,,,,,2225.0,low
+0023-UYUPN,2022-12-31,Paid,2025-12-31,Standard,Monthly,,,13.99,790,47,UPI,Yes,0,sudevi,India,Maharashtra,Female,1977-10-06,Maharashtra,gmail.com,,0,,,,,1304.0,low
+3920-TFSMI,2021-06-20,Premium,2021-07-20,Monthly,One year,2021-09-12,Service issue,1496.71,1020,79,UPI,Yes,1,meera,India,Haryana,Female,1989-01-27,Haryana,gmail.com,2025-05-06,0,1.0,General,24.0,1.0,84.0,high
+2639-GZPEL,2020-03-05,Premium,2020-04-04,Monthly,Two year,,,853.6,3335,44,UPI,Yes,0,meera,India,Maharashtra,Female,1992-07-09,Maharashtra,gmail.com,2025-06-09,0,5.0,General,24.0,1.0,2335.0,low
+6121-BJNLL,2021-02-11,Basic,2021-05-12,Quarterly,Month-to-month,,,315.22,2994,75,UPI,Yes,0,meera,India,Maharashtra,Female,2004-03-27,Maharashtra,gmail.com,2025-11-23,0,5.0,General,24.0,1.0,1992.0,high
+9470-UPIGX,2019-08-01,Standard,2019-08-31,Monthly,Two year,2019-12-16,Service issue,696.32,1483,85,UPI,Yes,1,aditi,India,Tamil Nadu,Female,2000-06-06,Tamil Nadu,gmail.com,,0,,,,,137.0,high
+8076-UYNQR,2021-10-07,Basic,2022-10-07,Yearly,Two year,,,1620.6,199,39,UPI,Yes,0,aarav,India,UP,Male,1996-10-10,UP,gmail.com,,0,,,,,1754.0,low
+6342-TVUNS,2025-05-17,Basic,2025-06-16,Monthly,Two year,,,525.68,3627,75,UPI,Yes,0,neha,India,Haryana,Female,1982-02-17,Haryana,gmail.com,2024-06-08,0,3.0,General,24.0,1.0,436.0,high
+5413-IYPFE,2023-07-14,Premium,2023-10-12,Quarterly,Month-to-month,,,105.65,4075,70,UPI,Yes,0,neha,India,UP,Female,1975-07-28,UP,gmail.com,,0,,,,,1109.0,high
+8533-RASQO,2025-06-23,Basic,2025-07-23,Monthly,One year,,,497.15,3424,34,UPI,Yes,0,aditi,India,Tamil Nadu,Female,1997-03-05,Tamil Nadu,gmail.com,2025-06-23,0,1.0,General,24.0,1.0,399.0,low
+5969-EBMBH,2020-05-23,Premium,2020-08-21,Quarterly,Month-to-month,2020-10-02,Moved,978.52,977,82,UPI,Yes,1,nikhil,India,Tamil Nadu,Male,1995-01-03,Tamil Nadu,gmail.com,,0,,,,,132.0,high
+4900-EFYSZ,2021-09-01,Basic,2022-09-01,Yearly,Two year,,,1318.5,2153,48,UPI,Yes,0,priya,India,Tamil Nadu,Female,1993-09-03,Tamil Nadu,gmail.com,,0,,,,,1790.0,low
+1071-AWDFQ,2023-02-23,Standard,2023-05-24,Quarterly,Month-to-month,,,1467.53,3774,32,UPI,Yes,0,meera,India,UP,Female,1979-07-16,UP,gmail.com,,0,,,,,1250.0,low
+7427-PFODY,2025-05-20,Standard,2025-06-19,Monthly,Two year,,,716.72,1020,33,UPI,Yes,0,priya,India,Maharashtra,Female,1978-07-18,Maharashtra,gmail.com,,0,,,,,433.0,low
+7707-AEDXE,2025-09-08,Basic,2025-10-08,Monthly,One year,,,446.81,2103,70,UPI,Yes,0,arjun,India,Tamil Nadu,Male,1986-12-27,Tamil Nadu,gmail.com,,0,,,,,322.0,high
+2325-RRQRZ,2020-03-05,Standard,2020-06-03,Quarterly,One year,2020-06-19,Switched provider,1448.82,4057,99,UPI,Yes,1,pooja,India,Rajasthan,Female,1989-11-28,Rajasthan,gmail.com,,0,,,,,106.0,high
+7469-DSXTQ,2025-05-07,Premium,2025-08-05,Quarterly,One year,,,1685.08,111,61,UPI,Yes,0,nikhil,India,Karnataka,Male,1982-08-14,Karnataka,gmail.com,,0,,,,,446.0,med
+3828-UNICY,2023-04-20,Basic,2024-04-19,Yearly,Month-to-month,,,1185.24,4546,25,UPI,Yes,0,kiran,India,Rajasthan,Male,1987-01-09,Rajasthan,gmail.com,,0,,,,,1194.0,low
+1184-SPKXM,2023-06-06,Standard,2024-06-05,Yearly,Month-to-month,,,1771.99,3726,34,UPI,Yes,0,ananya,India,Punjab,Female,1986-01-21,Punjab,gmail.com,2026-12-08,0,3.0,General,24.0,1.0,1147.0,low
+6751-QJUJW,2019-12-25,Premium,2020-01-24,Monthly,Two year,2020-05-10,Moved,723.91,4860,80,UPI,Yes,1,kiran,India,Tamil Nadu,Male,2003-09-15,Tamil Nadu,gmail.com,,0,,,,,137.0,high
+9955-IRDTV,2023-12-23,Standard,2024-03-22,Quarterly,One year,2024-03-27,Price,1196.38,2663,79,UPI,Yes,1,ananya,India,Tamil Nadu,Female,1995-07-12,Tamil Nadu,gmail.com,2026-01-16,0,4.0,General,24.0,1.0,95.0,high
+8860-YPXMD,2019-09-22,Premium,2020-09-21,Yearly,One year,,,1746.09,4174,12,UPI,Yes,0,kiran,India,Maharashtra,Male,1974-12-20,Maharashtra,gmail.com,,0,,,,,2500.0,low
+6887-NWGNC,2022-04-11,Standard,2022-07-10,Quarterly,One year,,,1599.49,4633,45,UPI,Yes,0,ananya,India,Tamil Nadu,Female,1997-04-20,Tamil Nadu,gmail.com,2025-11-11,0,1.0,General,24.0,1.0,1568.0,low
+4639-VRKUP,2024-09-27,Basic,2025-09-27,Yearly,One year,,,508.55,3692,16,UPI,Yes,0,ananya,India,Haryana,Female,2002-02-28,Haryana,gmail.com,,0,,,,,668.0,low
+8464-OSLHU,2023-03-21,Basic,2024-03-20,Yearly,One year,,,1323.88,3133,7,UPI,Yes,0,rahul,India,Tamil Nadu,Male,1972-03-28,Tamil Nadu,gmail.com,2024-12-23,0,3.0,General,24.0,1.0,1224.0,low
+1227-LDWAR,2022-11-02,Standard,2023-01-31,Quarterly,Two year,,,699.54,324,32,UPI,Yes,0,aditya,India,Karnataka,Male,1984-08-13,Karnataka,gmail.com,2026-08-03,0,2.0,General,24.0,1.0,1363.0,low
+7337-URTJZ,2022-06-14,Standard,2022-09-12,Quarterly,Two year,,,1045.99,4317,47,UPI,Yes,0,aditya,India,Delhi,Male,1973-10-09,Delhi,gmail.com,,0,,,,,1504.0,low
+7940-SVLLY,2023-04-28,Premium,2024-04-27,Yearly,Month-to-month,,,1000.6,2003,59,UPI,Yes,0,meera,India,UP,Female,1985-08-27,UP,gmail.com,,0,,,,,1186.0,med
+7012-GEMWM,2019-10-16,Standard,2020-01-14,Quarterly,Two year,,,434.88,1033,62,UPI,Yes,0,priya,India,Maharashtra,Female,1977-12-18,Maharashtra,gmail.com,,0,,,,,2476.0,med
+1144-URPSI,2019-04-26,Standard,2020-04-25,Yearly,One year,,,1788.34,4427,60,UPI,Yes,0,arjun,India,Rajasthan,Male,1995-11-14,Rajasthan,gmail.com,,0,,,,,2649.0,med
+1063-GYAIT,2022-01-17,Basic,2022-04-17,Quarterly,One year,,,163.77,2681,72,UPI,Yes,0,rahul,India,Tamil Nadu,Male,1973-04-19,Tamil Nadu,gmail.com,,0,,,,,1652.0,high
+5556-AAETN,2023-03-27,Standard,2023-06-25,Quarterly,Month-to-month,,,717.84,1616,47,UPI,Yes,0,sneha,India,Delhi,Female,1976-12-22,Delhi,gmail.com,,0,,,,,1218.0,low
+9615-TRAYX,2021-12-09,Basic,2022-12-09,Yearly,Month-to-month,,,677.47,4017,67,UPI,Yes,0,aarav,India,Tamil Nadu,Male,1978-09-11,Tamil Nadu,gmail.com,,0,,,,,1691.0,med
+5689-ATCPP,2019-08-21,Basic,2019-09-20,Monthly,Two year,,,232.96,3418,41,UPI,Yes,0,rohit,India,Karnataka,Male,1996-01-25,Karnataka,gmail.com,,0,,,,,2532.0,low
+4892-HOBKZ,2025-02-17,Premium,2026-02-17,Yearly,Month-to-month,,,914.81,3772,70,UPI,Yes,0,vivaan,India,UP,Male,1970-11-15,UP,gmail.com,2024-07-19,0,3.0,General,24.0,1.0,525.0,high
+5591-PZPNH,2021-01-07,Basic,2021-04-07,Quarterly,One year,2021-05-29,Switched provider,1918.29,3325,88,UPI,Yes,1,pooja,India,Haryana,Female,1980-05-04,Haryana,gmail.com,2025-01-05,0,1.0,General,24.0,1.0,142.0,high
+1340-XZKPY,2020-03-28,Premium,2021-03-28,Yearly,Two year,,,1334.47,2850,44,UPI,Yes,0,sneha,India,Delhi,Female,1972-06-27,Delhi,gmail.com,,0,,,,,2312.0,low
+7219-NQDPP,2021-07-25,Standard,2022-07-25,Yearly,Month-to-month,2022-08-30,Switched provider,1125.75,4836,77,UPI,Yes,1,arjun,India,Karnataka,Male,1995-11-07,Karnataka,gmail.com,2025-07-16,0,2.0,General,24.0,1.0,401.0,high
+5871-TZZQJ,2025-03-01,Standard,2025-05-30,Quarterly,Two year,2025-09-11,Moved,977.55,4502,96,UPI,Yes,1,sonia,India,Punjab,Female,1985-09-09,Punjab,gmail.com,2024-09-09,0,4.0,General,24.0,1.0,194.0,high
+5532-UCSKT,2024-05-06,Premium,2024-06-05,Monthly,Month-to-month,,,202.54,3690,6,UPI,Yes,0,neha,India,UP,Female,1974-09-11,UP,gmail.com,2024-05-27,0,2.0,General,24.0,1.0,812.0,low
+8381-NYKWX,2019-09-15,Basic,2019-10-15,Monthly,Two year,,,1876.84,1702,22,UPI,Yes,0,priya,India,Rajasthan,Female,1974-09-26,Rajasthan,gmail.com,2025-06-20,0,2.0,General,24.0,1.0,2507.0,low
+9703-ZSFHV,2019-06-03,Standard,2019-09-01,Quarterly,Month-to-month,,,811.26,1662,49,UPI,Yes,0,kiran,India,Maharashtra,Male,1977-10-13,Maharashtra,gmail.com,,0,,,,,2611.0,low
+8935-RHSLX,2024-02-01,Premium,2025-01-31,Yearly,Month-to-month,,,1856.35,865,46,UPI,Yes,0,sonia,India,UP,Female,1983-01-06,UP,gmail.com,2024-12-07,0,1.0,General,24.0,1.0,907.0,low
+7417-QSLGZ,2024-10-01,Premium,2024-10-31,Monthly,One year,,,1254.74,485,5,UPI,Yes,0,ananya,India,Maharashtra,Female,1971-04-09,Maharashtra,gmail.com,2026-07-03,0,3.0,General,24.0,1.0,664.0,low
+4021-PNIXU,2023-02-20,Premium,2023-03-22,Monthly,Month-to-month,,,1914.31,2650,35,UPI,Yes,0,neha,India,Haryana,Female,1987-09-14,Haryana,gmail.com,,0,,,,,1253.0,low
+5342-LIIKB,2019-12-10,Basic,2020-01-09,Monthly,One year,,,731.63,2235,25,UPI,Yes,0,vivaan,India,Maharashtra,Male,1972-09-24,Maharashtra,gmail.com,,0,,,,,2421.0,low
+1493-FVOOQ,2021-03-06,Basic,2021-04-05,Monthly,One year,,,817.45,1846,18,UPI,Yes,0,kiran,India,Haryana,Male,1989-11-13,Haryana,gmail.com,,0,,,,,1969.0,low
+9848-PBJBZ,2025-07-05,Basic,2025-10-03,Quarterly,Month-to-month,2025-10-15,Switched provider,839.95,3837,84,UPI,Yes,1,sneha,India,Maharashtra,Female,2004-01-01,Maharashtra,gmail.com,2026-01-26,0,1.0,General,24.0,1.0,102.0,high
+1409-JVMUY,2021-05-01,Standard,2022-05-01,Yearly,One year,,,539.71,2001,52,UPI,Yes,0,aarav,India,UP,Male,1981-09-23,UP,gmail.com,2024-05-22,0,2.0,General,24.0,1.0,1913.0,med
+2652-BFSAI,2021-05-01,Premium,2022-05-01,Yearly,Month-to-month,,,716.47,3303,64,UPI,Yes,0,ananya,India,Tamil Nadu,Female,1973-01-17,Tamil Nadu,gmail.com,,0,,,,,1913.0,med
+9236-GDFQZ,2020-06-20,Standard,2021-06-20,Yearly,Month-to-month,2021-07-24,Moved,1568.9,2766,93,UPI,Yes,1,meera,India,Delhi,Female,1985-06-18,Delhi,gmail.com,,0,,,,,399.0,high
+4268-MIOXU,2020-06-22,Standard,2020-09-20,Quarterly,One year,,,250.17,2282,41,UPI,Yes,0,vivaan,India,Punjab,Male,1983-08-07,Punjab,gmail.com,2026-09-27,0,3.0,General,24.0,1.0,2226.0,low
+8316-DYFEZ,2019-07-14,Premium,2020-07-13,Yearly,Month-to-month,2020-10-14,Moved,201.88,4462,79,UPI,Yes,1,rohit,India,Delhi,Male,1988-07-19,Delhi,gmail.com,2025-04-18,0,1.0,General,24.0,1.0,458.0,high
+9565-KUZIK,2023-06-13,Standard,2023-09-11,Quarterly,One year,,,1427.6,1182,65,UPI,Yes,0,sneha,India,Punjab,Female,2004-11-02,Punjab,gmail.com,,0,,,,,1140.0,med
+2379-UWPXU,2022-04-17,Premium,2022-05-17,Monthly,Two year,,,1442.33,4354,56,UPI,Yes,0,rohit,India,Punjab,Male,2002-02-22,Punjab,gmail.com,2026-04-04,0,3.0,General,24.0,1.0,1562.0,med
+4854-TMSVN,2025-01-05,Basic,2026-01-05,Yearly,One year,,,1992.34,4957,3,UPI,Yes,0,pooja,India,Delhi,Female,1976-12-25,Delhi,gmail.com,2024-08-27,0,1.0,General,24.0,1.0,568.0,low
+1241-IRFYX,2025-08-04,Standard,2025-11-02,Quarterly,Two year,2025-12-25,Service issue,1238.46,1500,91,UPI,Yes,1,aditya,India,Rajasthan,Male,1985-07-21,Rajasthan,gmail.com,,0,,,,,143.0,high
+4283-EFUZM,2020-11-05,Standard,2021-11-05,Yearly,One year,,,579.44,600,46,UPI,Yes,0,aarav,India,Delhi,Male,1995-08-20,Delhi,gmail.com,,0,,,,,2090.0,low
+2057-YZYEN,2023-08-05,Premium,2023-09-04,Monthly,Month-to-month,,,545.13,3151,53,UPI,Yes,0,ananya,India,Rajasthan,Female,1977-05-01,Rajasthan,gmail.com,,0,,,,,1087.0,med
+4608-FJBVB,2023-07-23,Standard,2023-08-22,Monthly,Two year,,,1778.31,2819,40,UPI,Yes,0,arjun,India,UP,Male,1979-09-02,UP,gmail.com,,0,,,,,1100.0,low
+1015-LQLSN,2025-05-21,Basic,2025-06-20,Monthly,One year,2025-10-05,Moved,1439.83,2469,83,UPI,Yes,1,aditya,India,Rajasthan,Male,1995-09-20,Rajasthan,gmail.com,2026-10-25,0,4.0,General,24.0,1.0,137.0,high
+2226-WEQHE,2019-10-15,Premium,2019-11-14,Monthly,Month-to-month,2019-12-01,Moved,305.68,2027,92,UPI,Yes,1,rahul,India,Tamil Nadu,Male,1980-11-04,Tamil Nadu,gmail.com,,0,,,,,47.0,high
+6280-WMBWQ,2023-11-23,Basic,2024-02-21,Quarterly,Two year,,,1257.43,448,32,UPI,Yes,0,kiran,India,Maharashtra,Male,1992-03-23,Maharashtra,gmail.com,2026-02-09,0,3.0,General,24.0,1.0,977.0,low
+7051-DGWRP,2025-11-25,Basic,2025-12-25,Monthly,Month-to-month,2026-01-07,Switched provider,1676.8,4572,79,UPI,Yes,1,aditi,India,Punjab,Female,1988-11-24,Punjab,gmail.com,,0,,,,,43.0,high
+4115-MYOCB,2023-12-12,Standard,2024-03-11,Quarterly,One year,,,1847.35,4216,21,UPI,Yes,0,ananya,India,Haryana,Female,1999-07-21,Haryana,gmail.com,2025-06-05,0,1.0,General,24.0,1.0,958.0,low
+3411-FNOEN,2019-09-06,Premium,2019-10-06,Monthly,Month-to-month,2019-12-14,Moved,994.41,750,85,UPI,Yes,1,neha,India,Haryana,Female,1972-05-25,Haryana,gmail.com,2025-04-06,0,4.0,General,24.0,1.0,99.0,high
+2804-TMHHG,2020-11-26,Standard,2021-11-26,Yearly,One year,,,652.3,2749,12,UPI,Yes,0,pooja,India,Maharashtra,Female,1984-07-14,Maharashtra,gmail.com,,0,,,,,2069.0,low
+4735-WVJOO,2022-12-22,Premium,2023-12-22,Yearly,Month-to-month,,,860.52,812,15,UPI,Yes,0,priya,India,Haryana,Female,1973-06-19,Haryana,gmail.com,,0,,,,,1313.0,low
+8804-VMSNO,2022-10-27,Premium,2023-10-27,Yearly,Month-to-month,,,1155.46,3052,15,UPI,Yes,0,ananya,India,Tamil Nadu,Female,1996-04-17,Tamil Nadu,gmail.com,,0,,,,,1369.0,low
+1224-PEIAG,2019-07-13,Basic,2019-10-11,Quarterly,One year,,,448.7,2361,39,UPI,Yes,0,arjun,India,Maharashtra,Male,1977-09-22,Maharashtra,gmail.com,,0,,,,,2571.0,low
+5954-OWUEI,2019-10-02,Premium,2019-12-31,Quarterly,Two year,,,1849.17,4232,41,UPI,Yes,0,sneha,India,UP,Female,1986-12-04,UP,gmail.com,,0,,,,,2490.0,low
+3898-AGFTC,2025-12-28,Basic,2026-03-28,Quarterly,Month-to-month,,,767.56,1844,48,UPI,Yes,0,rahul,India,Haryana,Male,1984-08-23,Haryana,gmail.com,,0,,,,,211.0,low
+8505-TYWQR,2024-12-25,Premium,2025-01-24,Monthly,Month-to-month,,,365.81,4866,1,UPI,Yes,0,rahul,India,Maharashtra,Male,1990-08-16,Maharashtra,gmail.com,,0,,,,,579.0,low
+3471-IYKZR,2019-03-27,Basic,2019-04-26,Monthly,One year,,,1083.02,2087,67,UPI,Yes,0,aarav,India,Maharashtra,Male,1982-12-04,Maharashtra,gmail.com,2026-01-21,0,1.0,General,24.0,1.0,2679.0,med
+9047-EKGGN,2019-04-06,Standard,2019-07-05,Quarterly,Two year,,,285.01,1067,49,UPI,Yes,0,neha,India,Delhi,Female,1991-08-07,Delhi,gmail.com,2026-01-21,0,3.0,General,24.0,1.0,2669.0,low
+2651-ORFOD,2020-01-13,Basic,2021-01-12,Yearly,Two year,,,1153.75,890,1,UPI,Yes,0,sneha,India,Punjab,Female,1993-11-23,Punjab,gmail.com,2025-04-20,0,1.0,General,24.0,1.0,2387.0,low
+8570-AHRIL,2024-01-06,Basic,2024-02-05,Monthly,Two year,,,969.43,653,8,UPI,Yes,0,vivaan,India,UP,Male,1971-11-27,UP,gmail.com,,0,,,,,933.0,low
+2839-QQWCW,2022-01-13,Basic,2023-01-13,Yearly,Month-to-month,,,561.85,1347,53,UPI,Yes,0,sonia,India,Delhi,Female,2003-09-02,Delhi,gmail.com,,0,,,,,1656.0,med
+4283-WLRHW,2025-10-26,Standard,2026-10-26,Yearly,Two year,,,784.47,2943,61,UPI,Yes,0,sonia,India,Punjab,Female,2002-11-20,Punjab,gmail.com,,0,,,,,274.0,med
+9637-HSJQH,2022-11-26,Basic,2022-12-26,Monthly,One year,,,764.86,2076,22,UPI,Yes,0,aarav,India,Karnataka,Male,1971-04-23,Karnataka,gmail.com,,0,,,,,1339.0,low
+2538-OJLKX,2024-05-16,Premium,2024-06-15,Monthly,One year,2024-09-17,Switched provider,190.13,2932,79,UPI,Yes,1,aditya,India,Tamil Nadu,Male,2004-07-23,Tamil Nadu,gmail.com,2026-04-04,0,3.0,General,24.0,1.0,124.0,high
+2846-EHCWA,2025-01-01,Standard,2025-04-01,Quarterly,One year,,,1455.72,332,29,UPI,Yes,0,vivaan,India,Karnataka,Male,2000-10-12,Karnataka,gmail.com,2025-04-15,0,1.0,General,24.0,1.0,572.0,low
+6170-TDGMY,2025-11-05,Basic,2025-12-05,Monthly,Month-to-month,,,1185.82,658,40,UPI,Yes,0,pooja,India,Maharashtra,Female,1998-02-28,Maharashtra,gmail.com,2024-03-14,0,3.0,General,24.0,1.0,264.0,low
+9574-PEIUV,2022-07-09,Standard,2023-07-09,Yearly,Two year,,,154.24,4802,51,UPI,Yes,0,ananya,India,Haryana,Female,1977-09-01,Haryana,gmail.com,2024-09-25,0,1.0,General,24.0,1.0,1479.0,med
+1020-HWZCU,2025-12-24,Basic,2026-12-24,Yearly,Month-to-month,,,1396.29,2414,12,UPI,Yes,0,sonia,India,Punjab,Female,1988-09-11,Punjab,gmail.com,,0,,,,,215.0,low
+4523-JIWPS,2019-09-20,Standard,2020-09-19,Yearly,One year,2020-11-05,Price,1092.85,3808,87,UPI,Yes,1,neha,India,Maharashtra,Female,1993-04-24,Maharashtra,gmail.com,2024-11-18,0,3.0,General,24.0,1.0,412.0,high
+8296-CLVZZ,2025-06-14,Standard,2026-06-14,Yearly,Month-to-month,2026-06-16,Service issue,562.65,2210,82,UPI,Yes,1,arjun,India,UP,Male,1978-11-04,UP,gmail.com,,0,,,,,367.0,high
+6801-MZCNA,2019-09-04,Standard,2019-10-04,Monthly,One year,2019-11-23,Price,1086.39,104,76,UPI,Yes,1,pooja,India,Tamil Nadu,Female,1991-01-26,Tamil Nadu,gmail.com,2024-04-04,0,4.0,General,24.0,1.0,80.0,high
+1081-QIOKG,2022-06-18,Standard,2022-09-16,Quarterly,Two year,,,312.4,4007,16,UPI,Yes,0,ananya,India,UP,Female,1980-03-13,UP,gmail.com,,0,,,,,1500.0,low
+8736-TTGFH,2022-09-09,Standard,2022-10-09,Monthly,Month-to-month,,,1316.68,1120,35,UPI,Yes,0,nikhil,India,Maharashtra,Male,1994-05-03,Maharashtra,gmail.com,,0,,,,,1417.0,low
+6946-FYRUU,2021-06-12,Basic,2022-06-12,Yearly,Two year,,,1649.61,1887,33,UPI,Yes,0,meera,India,Karnataka,Female,1990-06-16,Karnataka,gmail.com,,0,,,,,1871.0,low
+9613-HYAMS,2021-12-14,Premium,2022-03-14,Quarterly,One year,,,1436.7,1563,32,UPI,Yes,0,kiran,India,Haryana,Male,1983-10-07,Haryana,gmail.com,,0,,,,,1686.0,low
+2145-OLBQW,2020-06-19,Premium,2020-09-17,Quarterly,One year,,,1471.02,3169,71,UPI,Yes,0,aditya,India,UP,Male,1992-12-28,UP,gmail.com,2026-03-07,0,2.0,General,24.0,1.0,2229.0,high
+3059-TQQEO,2025-06-02,Standard,2026-06-02,Yearly,Month-to-month,,,1156.93,4704,33,UPI,Yes,0,arjun,India,Karnataka,Male,1976-02-04,Karnataka,gmail.com,,0,,,,,420.0,low
+4061-IUVGZ,2021-06-02,Standard,2022-06-02,Yearly,Month-to-month,2022-07-07,Moved,1289.15,711,77,UPI,Yes,1,vivaan,India,Maharashtra,Male,1997-01-06,Maharashtra,gmail.com,2024-01-17,0,1.0,General,24.0,1.0,400.0,high
+4927-OLJWK,2021-06-14,Basic,2021-07-14,Monthly,Two year,,,102.74,2277,43,UPI,Yes,0,neha,India,Delhi,Female,1978-12-04,Delhi,gmail.com,2025-04-19,0,2.0,General,24.0,1.0,1869.0,low
+5646-EBEPE,2023-10-19,Premium,2023-11-18,Monthly,Two year,,,501.24,1226,54,UPI,Yes,0,kiran,India,Karnataka,Male,2001-02-05,Karnataka,gmail.com,2024-06-18,0,5.0,General,24.0,1.0,1012.0,med
+5552-SODJO,2022-05-13,Premium,2023-05-13,Yearly,Two year,,,360.57,4270,5,UPI,Yes,0,ananya,India,Delhi,Female,2001-04-02,Delhi,gmail.com,,0,,,,,1536.0,low
+9910-EJZBG,2022-11-14,Premium,2022-12-14,Monthly,Month-to-month,2023-01-14,Switched provider,1366.23,2830,88,UPI,Yes,1,neha,India,Karnataka,Female,2000-05-08,Karnataka,gmail.com,,0,,,,,61.0,high
+8010-MUUSH,2025-09-18,Premium,2025-12-17,Quarterly,One year,,,363.88,3434,44,UPI,Yes,0,ananya,India,Tamil Nadu,Female,1994-10-03,Tamil Nadu,gmail.com,2026-12-14,0,3.0,General,24.0,1.0,312.0,low
+6338-MFEKA,2023-04-01,Standard,2023-06-30,Quarterly,One year,2023-10-17,Moved,154.69,414,84,UPI,Yes,1,arjun,India,Delhi,Male,1998-11-15,Delhi,gmail.com,2024-08-04,0,4.0,General,24.0,1.0,199.0,high
+4890-QJJFT,2021-05-09,Standard,2021-06-08,Monthly,Month-to-month,2021-07-17,Moved,1051.32,178,85,UPI,Yes,1,nikhil,India,UP,Male,1996-01-05,UP,gmail.com,,0,,,,,69.0,high
+2455-GILYB,2021-09-22,Premium,2022-09-22,Yearly,Month-to-month,,,1046.93,716,19,UPI,Yes,0,nikhil,India,Tamil Nadu,Male,1981-03-25,Tamil Nadu,gmail.com,,0,,,,,1769.0,low
+2544-LIYOS,2023-12-08,Premium,2024-12-07,Yearly,One year,2025-01-25,Service issue,547.7,2427,79,UPI,Yes,1,rohit,India,Delhi,Male,2001-12-06,Delhi,gmail.com,2025-02-17,0,3.0,General,24.0,1.0,414.0,high
+4011-UBESH,2025-03-28,Premium,2026-03-28,Yearly,Month-to-month,,,208.26,2312,13,UPI,Yes,0,arjun,India,Rajasthan,Male,1977-08-13,Rajasthan,gmail.com,2026-08-07,0,2.0,General,24.0,1.0,486.0,low
+8409-FRTSG,2022-04-25,Premium,2022-07-24,Quarterly,Two year,,,907.08,4700,60,UPI,Yes,0,ananya,India,Haryana,Female,2000-01-03,Haryana,gmail.com,2024-12-12,0,2.0,General,24.0,1.0,1554.0,med
+6445-EALUJ,2021-03-04,Premium,2021-04-03,Monthly,Two year,2021-06-04,Price,1213.22,4469,79,UPI,Yes,1,meera,India,Delhi,Female,1992-06-16,Delhi,gmail.com,,0,,,,,92.0,high
+4402-NWRAF,2022-08-03,Standard,2022-11-01,Quarterly,One year,,,1021.7,4707,12,UPI,Yes,0,neha,India,Delhi,Female,1986-03-01,Delhi,gmail.com,,0,,,,,1454.0,low
+7973-XNPNK,2025-02-19,Premium,2025-03-21,Monthly,Month-to-month,2025-06-20,Price,1563.33,749,92,UPI,Yes,1,sneha,India,Punjab,Female,1993-12-09,Punjab,gmail.com,2024-07-16,0,5.0,General,24.0,1.0,121.0,high
+9859-NQARK,2025-06-01,Premium,2026-06-01,Yearly,Month-to-month,,,1464.22,2510,31,UPI,Yes,0,meera,India,Rajasthan,Female,1997-08-18,Rajasthan,gmail.com,,0,,,,,421.0,low
+1644-MVZOE,2020-09-13,Basic,2021-09-13,Yearly,Month-to-month,2021-10-28,Service issue,1339.71,2864,91,UPI,Yes,1,rohit,India,Maharashtra,Male,1983-04-23,Maharashtra,gmail.com,2025-07-14,0,4.0,General,24.0,1.0,410.0,high
+4768-ALWRG,2019-10-21,Basic,2019-11-20,Monthly,Month-to-month,2020-01-11,Moved,1362.99,2299,81,UPI,Yes,1,pooja,India,Karnataka,Female,1999-12-03,Karnataka,gmail.com,,0,,,,,82.0,high
+7310-DUFJE,2020-06-11,Premium,2020-09-09,Quarterly,Month-to-month,,,955.8,987,24,UPI,Yes,0,arjun,India,Delhi,Male,1970-10-16,Delhi,gmail.com,,0,,,,,2237.0,low
+3494-XXSJX,2020-05-21,Basic,2020-06-20,Monthly,Two year,,,1295.61,3151,16,UPI,Yes,0,kiran,India,Punjab,Male,1972-01-04,Punjab,gmail.com,2024-10-28,0,5.0,General,24.0,1.0,2258.0,low
+9795-UIRJC,2021-09-22,Basic,2022-09-22,Yearly,Two year,,,1997.93,2110,46,UPI,Yes,0,nikhil,India,Punjab,Male,1971-03-19,Punjab,gmail.com,2025-03-09,0,1.0,General,24.0,1.0,1769.0,low
+6664-QIUQC,2025-12-27,Standard,2026-01-26,Monthly,One year,2026-05-11,Price,1468.77,3050,97,UPI,Yes,1,ananya,India,Maharashtra,Female,1979-05-18,Maharashtra,gmail.com,2024-08-02,0,2.0,General,24.0,1.0,135.0,high
+9543-WZXAQ,2024-06-28,Premium,2024-09-26,Quarterly,Month-to-month,,,1448.14,122,44,UPI,Yes,0,pooja,India,Tamil Nadu,Female,1975-04-10,Tamil Nadu,gmail.com,,0,,,,,759.0,low
+5500-ZKWJN,2023-01-13,Standard,2023-02-12,Monthly,One year,,,757.38,3904,33,UPI,Yes,0,nikhil,India,Maharashtra,Male,1996-05-22,Maharashtra,gmail.com,,0,,,,,1291.0,low
+9422-BRHGL,2019-08-28,Basic,2019-11-26,Quarterly,Month-to-month,,,1717.62,3696,74,UPI,Yes,0,rohit,India,Tamil Nadu,Male,1974-05-25,Tamil Nadu,gmail.com,2024-09-28,0,5.0,General,24.0,1.0,2525.0,high
+6418-YTGXZ,2023-01-12,Basic,2024-01-12,Yearly,One year,,,1646.76,841,39,UPI,Yes,0,priya,India,Maharashtra,Female,1979-05-25,Maharashtra,gmail.com,2025-11-20,0,3.0,General,24.0,1.0,1292.0,low
+2910-NXNDN,2019-11-03,Standard,2020-02-01,Quarterly,Month-to-month,,,273.74,4570,9,UPI,Yes,0,pooja,India,Tamil Nadu,Female,1982-02-14,Tamil Nadu,gmail.com,2026-12-25,0,4.0,General,24.0,1.0,2458.0,low
+9520-NGQCU,2020-03-23,Premium,2020-04-22,Monthly,One year,,,1939.41,2280,8,UPI,Yes,0,vivaan,India,Karnataka,Male,1991-08-11,Karnataka,gmail.com,,0,,,,,2317.0,low
+6473-HFCPO,2021-11-04,Standard,2021-12-04,Monthly,One year,2022-03-10,Switched provider,1474.75,3864,93,UPI,Yes,1,sonia,India,Maharashtra,Female,1974-10-17,Maharashtra,gmail.com,,0,,,,,126.0,high
+5470-NGKFI,2019-03-22,Standard,2020-03-21,Yearly,Month-to-month,,,1697.17,4628,7,UPI,Yes,0,rahul,India,Haryana,Male,1978-09-07,Haryana,gmail.com,,0,,,,,2684.0,low
+7506-BGHGK,2025-04-13,Basic,2025-05-13,Monthly,Two year,,,1711.92,2306,20,UPI,Yes,0,sonia,India,Punjab,Female,1999-11-08,Punjab,gmail.com,2025-06-17,0,3.0,General,24.0,1.0,470.0,low
+4202-HKEAY,2025-01-04,Basic,2025-02-03,Monthly,Two year,2025-05-16,Moved,1740.84,2754,92,UPI,Yes,1,vivaan,India,Maharashtra,Male,2003-11-13,Maharashtra,gmail.com,2025-07-22,0,2.0,General,24.0,1.0,132.0,high
+7937-JHWMX,2019-04-24,Premium,2019-05-24,Monthly,Month-to-month,,,894.29,1758,4,UPI,Yes,0,sneha,India,Punjab,Female,1970-06-06,Punjab,gmail.com,2025-06-21,0,5.0,General,24.0,1.0,2651.0,low
+7416-FNJAJ,2021-02-09,Premium,2021-03-11,Monthly,Month-to-month,,,1409.11,1190,25,UPI,Yes,0,rohit,India,Tamil Nadu,Male,1981-11-06,Tamil Nadu,gmail.com,2025-08-06,0,4.0,General,24.0,1.0,1994.0,low
+7852-QEOZI,2024-09-17,Standard,2024-10-17,Monthly,Two year,,,1595.89,3678,4,UPI,Yes,0,rahul,India,Punjab,Male,1991-04-21,Punjab,gmail.com,,0,,,,,678.0,low
+7557-KRJYU,2020-12-02,Standard,2021-12-02,Yearly,Two year,2021-12-03,Service issue,213.43,2617,99,UPI,Yes,1,pooja,India,Tamil Nadu,Female,1979-03-06,Tamil Nadu,gmail.com,2026-11-11,0,5.0,General,24.0,1.0,366.0,high
+7767-CBIZT,2024-08-03,Premium,2025-08-03,Yearly,Month-to-month,2025-08-07,Service issue,1228.42,3936,79,UPI,Yes,1,priya,India,Maharashtra,Female,1970-01-23,Maharashtra,gmail.com,,0,,,,,369.0,high
+1725-ZCSTE,2019-01-07,Basic,2019-04-07,Quarterly,Two year,,,1585.73,177,31,UPI,Yes,0,arjun,India,Punjab,Male,1985-04-09,Punjab,gmail.com,2024-06-07,0,1.0,General,24.0,1.0,2758.0,low
+2325-ZYPLI,2021-08-17,Standard,2021-11-15,Quarterly,Month-to-month,,,1868.7,1673,30,UPI,Yes,0,ananya,India,Haryana,Female,1998-11-14,Haryana,gmail.com,,0,,,,,1805.0,low
+7043-AJSHI,2024-09-11,Basic,2024-10-11,Monthly,Month-to-month,,,1786.59,1801,23,UPI,Yes,0,priya,India,Maharashtra,Female,1997-01-24,Maharashtra,gmail.com,2024-07-16,0,4.0,General,24.0,1.0,684.0,low
+2594-PAFAS,2020-04-20,Premium,2020-07-19,Quarterly,One year,2020-09-10,Switched provider,1961.59,2264,78,UPI,Yes,1,sneha,India,Haryana,Female,1971-06-08,Haryana,gmail.com,2024-06-17,0,3.0,General,24.0,1.0,143.0,high
+4518-FRPBD,2021-10-04,Standard,2022-01-02,Quarterly,One year,,,632.15,1473,18,UPI,Yes,0,pooja,India,Rajasthan,Female,1994-09-07,Rajasthan,gmail.com,2025-09-14,0,5.0,General,24.0,1.0,1757.0,low
+4073-VJTCC,2021-04-13,Basic,2021-07-12,Quarterly,Month-to-month,2021-08-05,Service issue,988.76,3480,86,UPI,Yes,1,aarav,India,Haryana,Male,1982-12-09,Haryana,gmail.com,,0,,,,,114.0,high
+8603-NKYZH,2024-10-27,Basic,2025-10-27,Yearly,Month-to-month,,,137.85,446,59,UPI,Yes,0,sneha,India,Tamil Nadu,Female,1986-06-20,Tamil Nadu,gmail.com,2025-02-03,0,4.0,General,24.0,1.0,638.0,med
+7732-TFFRX,2019-11-19,Standard,2020-02-17,Quarterly,Two year,,,1505.89,4614,6,UPI,Yes,0,priya,India,Karnataka,Female,1988-05-16,Karnataka,gmail.com,,0,,,,,2442.0,low
+5819-BBUDJ,2021-10-01,Premium,2021-10-31,Monthly,One year,,,938.68,4070,8,UPI,Yes,0,ananya,India,Rajasthan,Female,1973-10-06,Rajasthan,gmail.com,2024-05-28,0,5.0,General,24.0,1.0,1760.0,low
+5929-UESBX,2021-02-12,Premium,2022-02-12,Yearly,Two year,,,1335.35,3916,56,UPI,Yes,0,rohit,India,Tamil Nadu,Male,1983-08-26,Tamil Nadu,gmail.com,2026-04-08,0,1.0,General,24.0,1.0,1991.0,med
+6174-OJPEP,2023-11-20,Basic,2024-11-19,Yearly,Two year,,,958.49,4456,61,UPI,Yes,0,sneha,India,Punjab,Female,1985-08-21,Punjab,gmail.com,2026-11-03,0,4.0,General,24.0,1.0,980.0,med
+9948-OQLRD,2020-03-13,Standard,2020-06-11,Quarterly,One year,,,1505.48,3274,18,UPI,Yes,0,sonia,India,Haryana,Female,1988-01-12,Haryana,gmail.com,2024-02-05,0,1.0,General,24.0,1.0,2327.0,low
+5781-LAZTQ,2022-09-02,Basic,2022-12-01,Quarterly,Two year,,,244.18,3532,48,UPI,Yes,0,aarav,India,Rajasthan,Male,1994-03-25,Rajasthan,gmail.com,2025-05-13,0,3.0,General,24.0,1.0,1424.0,low
+9114-KKTOL,2019-07-02,Standard,2019-08-01,Monthly,Two year,,,794.77,884,56,UPI,Yes,0,priya,India,Delhi,Female,1977-09-25,Delhi,gmail.com,2025-12-10,0,3.0,General,24.0,1.0,2582.0,med
+4340-NWTGE,2023-08-03,Basic,2023-11-01,Quarterly,Month-to-month,,,1561.51,2223,71,UPI,Yes,0,meera,India,Punjab,Female,1998-02-21,Punjab,gmail.com,,0,,,,,1089.0,high
+6794-CDCKE,2022-08-28,Standard,2022-09-27,Monthly,Two year,,,318.56,1359,1,UPI,Yes,0,pooja,India,Maharashtra,Female,1980-12-19,Maharashtra,gmail.com,,0,,,,,1429.0,low
+8685-HUPQY,2022-11-25,Premium,2023-11-25,Yearly,Month-to-month,2024-03-22,Service issue,834.37,2875,93,UPI,Yes,1,priya,India,Tamil Nadu,Female,1974-06-25,Tamil Nadu,gmail.com,,0,,,,,483.0,high
+7086-QULAF,2020-04-16,Standard,2020-07-15,Quarterly,Month-to-month,,,1467.74,167,48,UPI,Yes,0,aditi,India,Tamil Nadu,Female,1987-04-09,Tamil Nadu,gmail.com,,0,,,,,2293.0,low
+9696-VZFJU,2021-03-23,Premium,2022-03-23,Yearly,Month-to-month,2022-05-03,Switched provider,1776.24,4637,87,UPI,Yes,1,meera,India,Tamil Nadu,Female,1994-12-08,Tamil Nadu,gmail.com,2025-06-24,0,4.0,General,24.0,1.0,406.0,high
+6356-BSYIZ,2023-06-08,Basic,2023-07-08,Monthly,One year,,,840.74,1650,66,UPI,Yes,0,ananya,India,UP,Female,1980-04-22,UP,gmail.com,2026-10-11,0,2.0,General,24.0,1.0,1145.0,med
+1654-JWANV,2023-11-12,Basic,2024-11-11,Yearly,Two year,,,1090.54,3422,4,UPI,Yes,0,aarav,India,Punjab,Male,1986-09-11,Punjab,gmail.com,2026-12-26,0,2.0,General,24.0,1.0,988.0,low
+4385-FVIPN,2024-04-01,Basic,2024-06-30,Quarterly,Two year,2024-09-08,Switched provider,230.56,252,95,UPI,Yes,1,neha,India,Maharashtra,Female,2004-11-03,Maharashtra,gmail.com,2024-06-15,0,5.0,General,24.0,1.0,160.0,high
+4937-NRSBF,2021-01-25,Basic,2022-01-25,Yearly,Month-to-month,,,1670.36,1228,69,UPI,Yes,0,arjun,India,Karnataka,Male,1985-12-27,Karnataka,gmail.com,2026-06-10,0,3.0,General,24.0,1.0,2009.0,med
+4713-EWCZF,2019-02-21,Basic,2019-05-22,Quarterly,Month-to-month,,,613.33,4073,3,UPI,Yes,0,neha,India,Maharashtra,Female,1979-10-20,Maharashtra,gmail.com,2025-06-07,0,2.0,General,24.0,1.0,2713.0,low
+3400-BDJQY,2019-03-11,Premium,2019-04-10,Monthly,Two year,,,1888.87,4563,72,UPI,Yes,0,rahul,India,Haryana,Male,1991-08-08,Haryana,gmail.com,2024-05-19,0,4.0,General,24.0,1.0,2695.0,high
+6064-ZMSVW,2023-02-25,Basic,2024-02-25,Yearly,Two year,,,1251.09,3364,67,UPI,Yes,0,arjun,India,Haryana,Male,1983-03-23,Haryana,gmail.com,,0,,,,,1248.0,med
+7513-HJNEX,2020-11-22,Basic,2021-02-20,Quarterly,One year,,,1538.03,1726,14,UPI,Yes,0,vivaan,India,Karnataka,Male,2002-11-27,Karnataka,gmail.com,,0,,,,,2073.0,low
+7418-RXRCW,2024-08-04,Standard,2024-09-03,Monthly,Month-to-month,,,243.13,129,69,UPI,Yes,0,vivaan,India,Delhi,Male,1995-06-04,Delhi,gmail.com,2026-01-23,0,2.0,General,24.0,1.0,722.0,med
+2082-KWCSW,2019-11-16,Premium,2020-11-15,Yearly,One year,,,854.93,2326,4,UPI,Yes,0,arjun,India,UP,Male,1999-04-21,UP,gmail.com,,0,,,,,2445.0,low
+6369-BFPJS,2019-06-19,Premium,2019-07-19,Monthly,Month-to-month,,,1386.06,868,20,UPI,Yes,0,arjun,India,Rajasthan,Male,1974-10-22,Rajasthan,gmail.com,2025-09-13,0,1.0,General,24.0,1.0,2595.0,low
+9616-KGZWL,2023-08-15,Basic,2023-11-13,Quarterly,Two year,2024-02-11,Service issue,500.64,3328,76,UPI,Yes,1,rohit,India,Haryana,Male,2004-02-14,Haryana,gmail.com,2026-10-13,0,4.0,General,24.0,1.0,180.0,high
+7309-WHMXQ,2022-01-01,Standard,2022-01-31,Monthly,Month-to-month,2022-03-18,Moved,1372.85,2045,91,UPI,Yes,1,pooja,India,Punjab,Female,1997-10-20,Punjab,gmail.com,,0,,,,,76.0,high
+3478-BGLCX,2025-08-27,Basic,2025-11-25,Quarterly,Month-to-month,2026-03-18,Moved,1632.39,2422,79,UPI,Yes,1,rohit,India,Delhi,Male,1975-11-09,Delhi,gmail.com,2025-03-19,0,3.0,General,24.0,1.0,203.0,high
+2956-XNZSY,2019-04-08,Basic,2019-07-07,Quarterly,Month-to-month,,,1383.85,2957,4,UPI,Yes,0,sonia,India,UP,Female,1982-01-24,UP,gmail.com,2026-05-28,0,2.0,General,24.0,1.0,2667.0,low
+6438-HBQNA,2020-08-20,Basic,2020-09-19,Monthly,One year,2020-12-03,Price,1569.33,731,96,UPI,Yes,1,arjun,India,Rajasthan,Male,1979-07-15,Rajasthan,gmail.com,,0,,,,,105.0,high
+8018-VSPBV,2023-12-24,Basic,2024-01-23,Monthly,Two year,2024-05-19,Moved,1953.06,2995,76,UPI,Yes,1,aarav,India,Karnataka,Male,1994-08-24,Karnataka,gmail.com,2024-02-25,0,2.0,General,24.0,1.0,147.0,high
+7679-UONJF,2020-03-19,Standard,2020-04-18,Monthly,One year,,,1273.09,3674,2,UPI,Yes,0,vivaan,India,Rajasthan,Male,1981-06-03,Rajasthan,gmail.com,2026-09-14,0,2.0,General,24.0,1.0,2321.0,low
+7648-QJMPU,2022-07-28,Standard,2023-07-28,Yearly,One year,2023-11-15,Moved,194.49,1110,76,UPI,Yes,1,nikhil,India,Rajasthan,Male,1981-10-26,Rajasthan,gmail.com,2025-11-03,0,3.0,General,24.0,1.0,475.0,high
+3649-BAUMH,2021-05-26,Basic,2021-08-24,Quarterly,Month-to-month,2021-09-19,Moved,720.91,2705,95,UPI,Yes,1,kiran,India,Karnataka,Male,1987-07-09,Karnataka,gmail.com,,0,,,,,116.0,high
+8195-KFJVC,2025-06-13,Premium,2026-06-13,Yearly,Month-to-month,,,194.71,4072,52,UPI,Yes,0,neha,India,Haryana,Female,1992-09-17,Haryana,gmail.com,2026-04-19,0,3.0,General,24.0,1.0,409.0,med
+5916-POAYM,2019-02-01,Basic,2019-05-02,Quarterly,One year,,,890.88,462,33,UPI,Yes,0,vivaan,India,Tamil Nadu,Male,1993-10-28,Tamil Nadu,gmail.com,2026-02-05,0,5.0,General,24.0,1.0,2733.0,low
+2924-OSOVR,2021-11-06,Premium,2021-12-06,Monthly,Month-to-month,2022-03-23,Price,1526.64,384,90,UPI,Yes,1,rohit,India,UP,Male,1977-12-16,UP,gmail.com,2025-04-18,0,4.0,General,24.0,1.0,137.0,high
+9306-HKMEO,2024-09-25,Basic,2024-12-24,Quarterly,One year,,,725.79,3465,22,UPI,Yes,0,sneha,India,Haryana,Female,1985-06-25,Haryana,gmail.com,,0,,,,,670.0,low
+1941-NOZQV,2021-11-05,Basic,2022-02-03,Quarterly,One year,,,974.21,3343,73,UPI,Yes,0,vivaan,India,Delhi,Male,1994-07-11,Delhi,gmail.com,,0,,,,,1725.0,high
+3175-JKYWE,2024-02-18,Basic,2024-03-19,Monthly,One year,,,1174.39,4578,59,UPI,Yes,0,neha,India,Maharashtra,Female,1977-10-21,Maharashtra,gmail.com,2026-01-13,0,1.0,General,24.0,1.0,890.0,med
+8330-JGWGD,2022-01-22,Basic,2022-02-21,Monthly,Month-to-month,,,1649.81,2028,17,UPI,Yes,0,kiran,India,Delhi,Male,1992-10-22,Delhi,gmail.com,,0,,,,,1647.0,low
+6585-RUDMZ,2023-07-27,Standard,2023-10-25,Quarterly,One year,,,1441.27,2196,37,UPI,Yes,0,rahul,India,Rajasthan,Male,1986-02-27,Rajasthan,gmail.com,,0,,,,,1096.0,low
+4026-EJNDF,2025-03-25,Premium,2026-03-25,Yearly,Month-to-month,,,1932.24,1675,45,UPI,Yes,0,aditya,India,Maharashtra,Male,2002-06-05,Maharashtra,gmail.com,2025-02-11,0,5.0,General,24.0,1.0,489.0,low
+3364-KUKLU,2020-07-18,Basic,2020-10-16,Quarterly,Two year,,,1296.86,1514,75,UPI,Yes,0,meera,India,Rajasthan,Female,1995-08-20,Rajasthan,gmail.com,,0,,,,,2200.0,high
+1180-KGUFF,2025-04-01,Premium,2025-05-01,Monthly,Month-to-month,,,1813.65,4485,7,UPI,Yes,0,aditya,India,Haryana,Male,1993-06-16,Haryana,gmail.com,2025-01-14,0,5.0,General,24.0,1.0,482.0,low
+6996-KDCZD,2021-05-20,Standard,2022-05-20,Yearly,One year,,,1804.17,1539,53,UPI,Yes,0,meera,India,Rajasthan,Female,1994-11-03,Rajasthan,gmail.com,,0,,,,,1894.0,med
+2835-UFRPR,2022-12-28,Basic,2023-12-28,Yearly,Month-to-month,,,855.02,858,3,UPI,Yes,0,aditi,India,UP,Female,1998-02-20,UP,gmail.com,2026-09-05,0,5.0,General,24.0,1.0,1307.0,low
+9479-IXSOA,2021-03-10,Basic,2022-03-10,Yearly,Two year,,,932.31,3860,60,UPI,Yes,0,rohit,India,Rajasthan,Male,1982-09-08,Rajasthan,gmail.com,,0,,,,,1965.0,med
+6987-ZTEPP,2020-08-13,Basic,2020-11-11,Quarterly,One year,,,351.6,1685,6,UPI,Yes,0,meera,India,Haryana,Female,1992-02-21,Haryana,gmail.com,2026-09-28,0,5.0,General,24.0,1.0,2174.0,low
+2527-HYTOF,2022-08-05,Standard,2023-08-05,Yearly,Month-to-month,,,165.57,2294,66,UPI,Yes,0,priya,India,Rajasthan,Female,1972-02-11,Rajasthan,gmail.com,2026-06-24,0,1.0,General,24.0,1.0,1452.0,med
+9554-VHXNJ,2024-04-28,Standard,2025-04-28,Yearly,Month-to-month,,,1033.14,911,10,UPI,Yes,0,sonia,India,Maharashtra,Female,1981-11-14,Maharashtra,gmail.com,,0,,,,,820.0,low
+6838-EZHNM,2024-02-19,Standard,2024-03-20,Monthly,Two year,,,702.59,1230,57,UPI,Yes,0,sneha,India,Maharashtra,Female,1980-06-07,Maharashtra,gmail.com,2025-10-26,0,4.0,General,24.0,1.0,889.0,med
+9356-PBKIF,2025-10-03,Premium,2026-01-01,Quarterly,Month-to-month,,,329.25,3770,55,UPI,Yes,0,sonia,India,Maharashtra,Female,1970-04-20,Maharashtra,gmail.com,2026-11-16,0,3.0,General,24.0,1.0,297.0,med
+3306-PRMBM,2023-12-23,Basic,2024-12-22,Yearly,One year,,,1147.46,4234,21,UPI,Yes,0,arjun,India,Haryana,Male,2001-06-12,Haryana,gmail.com,,0,,,,,947.0,low
+9157-VEGNG,2021-06-01,Premium,2022-06-01,Yearly,One year,,,799.27,719,10,UPI,Yes,0,aditya,India,Delhi,Male,1979-01-17,Delhi,gmail.com,,0,,,,,1882.0,low
+9196-KPTCI,2021-01-03,Premium,2021-02-02,Monthly,Two year,,,1462.56,3800,37,UPI,Yes,0,neha,India,Haryana,Female,1972-03-27,Haryana,gmail.com,2024-04-17,0,2.0,General,24.0,1.0,2031.0,low
+6680-ZAQKY,2025-02-13,Basic,2025-03-15,Monthly,One year,,,483.54,2260,47,UPI,Yes,0,neha,India,Tamil Nadu,Female,2001-05-08,Tamil Nadu,gmail.com,,0,,,,,529.0,low
+9049-MUSKA,2019-04-10,Premium,2019-07-09,Quarterly,Month-to-month,2019-10-23,Service issue,214.95,1308,81,UPI,Yes,1,rahul,India,Haryana,Male,1981-07-24,Haryana,gmail.com,2024-12-13,0,5.0,General,24.0,1.0,196.0,high
+3303-LXRDY,2025-08-26,Premium,2025-09-25,Monthly,One year,2025-12-14,Price,1378.33,134,79,UPI,Yes,1,arjun,India,Tamil Nadu,Male,1991-11-04,Tamil Nadu,gmail.com,,0,,,,,110.0,high
+7451-EDMGR,2024-08-26,Standard,2024-09-25,Monthly,Two year,,,740.26,291,73,UPI,Yes,0,kiran,India,Maharashtra,Male,1983-03-15,Maharashtra,gmail.com,2026-02-07,0,1.0,General,24.0,1.0,700.0,high
+3587-CNTIE,2025-10-05,Premium,2025-11-04,Monthly,One year,,,1311.77,3734,52,UPI,Yes,0,ananya,India,Karnataka,Female,2003-11-02,Karnataka,gmail.com,2025-02-06,0,5.0,General,24.0,1.0,295.0,med
+9055-VFDNA,2021-01-24,Premium,2021-04-24,Quarterly,One year,2021-06-30,Moved,674.64,1251,79,UPI,Yes,1,sonia,India,Haryana,Female,1995-11-26,Haryana,gmail.com,2026-06-23,0,2.0,General,24.0,1.0,157.0,high
+7822-DJIUX,2025-08-21,Standard,2025-11-19,Quarterly,Month-to-month,,,1340.17,2462,26,UPI,Yes,0,meera,India,Tamil Nadu,Female,1992-12-28,Tamil Nadu,gmail.com,2025-09-04,0,3.0,General,24.0,1.0,340.0,low
+9862-LVUMD,2024-05-03,Premium,2024-08-01,Quarterly,Two year,2024-11-25,Moved,563.53,1675,79,UPI,Yes,1,aarav,India,Maharashtra,Male,1977-06-15,Maharashtra,gmail.com,,0,,,,,206.0,high
+4926-FGKEC,2022-10-21,Premium,2023-10-21,Yearly,One year,2024-01-12,Switched provider,1055.44,3027,90,UPI,Yes,1,kiran,India,Maharashtra,Male,1974-05-28,Maharashtra,gmail.com,2024-03-25,0,5.0,General,24.0,1.0,448.0,high
+5872-ONSCL,2023-04-17,Standard,2023-07-16,Quarterly,One year,2023-10-20,Service issue,505.75,2348,85,UPI,Yes,1,priya,India,Tamil Nadu,Female,2002-02-09,Tamil Nadu,gmail.com,2024-02-21,0,1.0,General,24.0,1.0,186.0,high
+8591-DFVHA,2021-03-14,Premium,2021-04-13,Monthly,One year,,,334.59,3852,4,UPI,Yes,0,meera,India,UP,Female,1985-08-02,UP,gmail.com,2025-05-07,0,1.0,General,24.0,1.0,1961.0,low
+3159-OTXIC,2020-09-04,Premium,2020-12-03,Quarterly,Month-to-month,,,418.91,3364,12,UPI,Yes,0,ananya,India,Karnataka,Female,1982-09-25,Karnataka,gmail.com,,0,,,,,2152.0,low
+1336-JFAVJ,2021-12-23,Basic,2022-12-23,Yearly,Two year,,,1492.86,2232,69,UPI,Yes,0,vivaan,India,Delhi,Male,1982-01-06,Delhi,gmail.com,2025-08-21,0,3.0,General,24.0,1.0,1677.0,med
+4943-JVMFI,2020-03-09,Standard,2020-04-08,Monthly,Two year,2020-07-01,Moved,1546.9,4961,79,UPI,Yes,1,sneha,India,Rajasthan,Female,1973-06-08,Rajasthan,gmail.com,,0,,,,,114.0,high
+3456-DJMKR,2024-02-20,Standard,2024-03-21,Monthly,One year,,,1325.71,2423,51,UPI,Yes,0,pooja,India,Haryana,Female,1991-02-23,Haryana,gmail.com,,0,,,,,888.0,med
+7685-EHBCK,2024-03-15,Premium,2025-03-15,Yearly,Month-to-month,,,1373.56,1091,6,UPI,Yes,0,rohit,India,Delhi,Male,2002-02-02,Delhi,gmail.com,,0,,,,,864.0,low
+6714-NZCPM,2019-04-11,Premium,2019-05-11,Monthly,Two year,,,1647.27,4876,17,UPI,Yes,0,kiran,India,UP,Male,2004-09-08,UP,gmail.com,2025-09-07,0,1.0,General,24.0,1.0,2664.0,low
+2461-MNGHP,2024-09-28,Basic,2024-10-28,Monthly,One year,,,833.38,4547,71,UPI,Yes,0,pooja,India,Maharashtra,Female,1976-08-26,Maharashtra,gmail.com,2026-05-07,0,4.0,General,24.0,1.0,667.0,high
+4580-DXRJA,2019-03-11,Basic,2020-03-10,Yearly,Month-to-month,,,650.15,591,46,UPI,Yes,0,rohit,India,Karnataka,Male,1991-08-15,Karnataka,gmail.com,2024-09-19,0,5.0,General,24.0,1.0,2695.0,low
+7750-JOYFW,2024-10-19,Standard,2025-01-17,Quarterly,Two year,,,1570.48,611,4,UPI,Yes,0,aditi,India,UP,Female,1995-03-28,UP,gmail.com,,0,,,,,646.0,low
+3524-GEZYX,2022-09-21,Premium,2023-09-21,Yearly,One year,,,226.65,1800,13,UPI,Yes,0,aditi,India,Haryana,Female,1974-07-21,Haryana,gmail.com,2026-04-15,0,2.0,General,24.0,1.0,1405.0,low
+6661-VLMPX,2022-07-19,Premium,2022-08-18,Monthly,Month-to-month,,,828.08,3338,60,UPI,Yes,0,rohit,India,Delhi,Male,1993-01-21,Delhi,gmail.com,2026-04-18,0,1.0,General,24.0,1.0,1469.0,med
+3576-OGKEQ,2025-12-20,Standard,2026-12-20,Yearly,Two year,2027-04-16,Service issue,171.85,972,89,UPI,Yes,1,ananya,India,Haryana,Female,1999-12-12,Haryana,gmail.com,,0,,,,,482.0,high
+9179-LINQZ,2019-01-05,Premium,2019-02-04,Monthly,One year,,,1945.01,1756,34,UPI,Yes,0,aditya,India,Rajasthan,Male,1970-10-15,Rajasthan,gmail.com,2026-04-10,0,1.0,General,24.0,1.0,2760.0,low
+4407-LSMCT,2025-11-23,Standard,2026-11-23,Yearly,Two year,2027-02-09,Price,1860.65,3034,82,UPI,Yes,1,neha,India,Delhi,Female,1998-08-17,Delhi,gmail.com,,0,,,,,443.0,high
+3413-BRJNO,2024-02-12,Basic,2024-03-13,Monthly,One year,,,126.55,3481,59,UPI,Yes,0,aditya,India,Tamil Nadu,Male,1986-04-07,Tamil Nadu,gmail.com,,0,,,,,896.0,med
+5550-HDBUA,2022-04-11,Standard,2022-05-11,Monthly,Month-to-month,,,442.11,759,7,UPI,Yes,0,pooja,India,UP,Female,2000-09-26,UP,gmail.com,,0,,,,,1568.0,low
+6287-GJVMQ,2025-01-08,Basic,2026-01-08,Yearly,Two year,,,1801.32,3822,4,UPI,Yes,0,aditi,India,Punjab,Female,1992-05-06,Punjab,gmail.com,2026-02-14,0,2.0,General,24.0,1.0,565.0,low
+2178-EVVGM,2024-03-11,Premium,2024-04-10,Monthly,Month-to-month,2024-05-12,Price,250.74,4249,100,UPI,Yes,1,sneha,India,Karnataka,Female,1988-11-17,Karnataka,gmail.com,,0,,,,,62.0,high
+7501-KGSUZ,2023-07-19,Basic,2023-08-18,Monthly,One year,,,889.73,239,52,UPI,Yes,0,nikhil,India,Maharashtra,Male,2004-02-26,Maharashtra,gmail.com,2026-02-18,0,4.0,General,24.0,1.0,1104.0,med
+1742-QGLOY,2023-07-01,Premium,2023-09-29,Quarterly,One year,2024-01-08,Price,880.09,444,93,UPI,Yes,1,aarav,India,Punjab,Male,1996-08-08,Punjab,gmail.com,,0,,,,,191.0,high
+7299-LGWSD,2024-02-09,Standard,2024-03-10,Monthly,Month-to-month,2024-03-19,Price,984.87,1365,91,UPI,Yes,1,arjun,India,Rajasthan,Male,1981-12-14,Rajasthan,gmail.com,2026-05-17,0,3.0,General,24.0,1.0,39.0,high
+4079-EXKJB,2025-11-14,Standard,2026-02-12,Quarterly,Two year,,,980.67,919,75,UPI,Yes,0,aditya,India,Karnataka,Male,2001-02-01,Karnataka,gmail.com,,0,,,,,255.0,high
+9005-FCHSF,2020-02-23,Basic,2021-02-22,Yearly,Two year,,,814.11,3747,48,UPI,Yes,0,aditi,India,Delhi,Female,1979-11-04,Delhi,gmail.com,2026-05-26,0,4.0,General,24.0,1.0,2346.0,low
+5378-BIYDW,2020-09-04,Basic,2021-09-04,Yearly,Two year,,,674.72,4335,67,UPI,Yes,0,rohit,India,Tamil Nadu,Male,1975-06-11,Tamil Nadu,gmail.com,,0,,,,,2152.0,med
+2141-WJTQS,2019-03-08,Premium,2019-06-06,Quarterly,Month-to-month,,,1683.47,3764,60,UPI,Yes,0,pooja,India,Maharashtra,Female,1987-06-27,Maharashtra,gmail.com,,0,,,,,2698.0,med
+7962-MHSLU,2021-04-07,Premium,2021-05-07,Monthly,One year,,,306.74,4258,25,UPI,Yes,0,kiran,India,Rajasthan,Male,1970-01-14,Rajasthan,gmail.com,2026-10-23,0,4.0,General,24.0,1.0,1937.0,low
+4228-OCRRL,2023-06-09,Premium,2024-06-08,Yearly,Month-to-month,,,1689.71,877,47,UPI,Yes,0,priya,India,Maharashtra,Female,1973-12-04,Maharashtra,gmail.com,2025-09-05,0,2.0,General,24.0,1.0,1144.0,low
+4181-LSOLL,2021-07-21,Basic,2021-10-19,Quarterly,Two year,,,1676.37,1720,34,UPI,Yes,0,nikhil,India,Karnataka,Male,1984-01-07,Karnataka,gmail.com,,0,,,,,1832.0,low
+3525-NVTKO,2020-05-26,Standard,2020-06-25,Monthly,Two year,2020-08-02,Price,1589.08,898,77,UPI,Yes,1,kiran,India,Punjab,Male,1989-07-13,Punjab,gmail.com,,0,,,,,68.0,high
+5652-ZXLWJ,2022-04-26,Standard,2023-04-26,Yearly,Month-to-month,,,1264.52,2052,44,UPI,Yes,0,meera,India,Maharashtra,Female,1981-05-24,Maharashtra,gmail.com,,0,,,,,1553.0,low
+3371-YIBXF,2025-04-16,Standard,2025-05-16,Monthly,Two year,,,1609.66,3297,40,UPI,Yes,0,aarav,India,Tamil Nadu,Male,1971-08-17,Tamil Nadu,gmail.com,,0,,,,,467.0,low
+5734-XYPAT,2022-04-23,Basic,2022-05-23,Monthly,Month-to-month,,,1170.18,3843,10,UPI,Yes,0,pooja,India,Delhi,Female,1986-12-07,Delhi,gmail.com,2024-04-15,0,4.0,General,24.0,1.0,1556.0,low
+5451-KQQTE,2021-10-15,Premium,2021-11-14,Monthly,Month-to-month,,,1220.63,4967,36,UPI,Yes,0,meera,India,Rajasthan,Female,1992-07-03,Rajasthan,gmail.com,,0,,,,,1746.0,low
+8188-KOPTH,2023-02-26,Premium,2023-03-28,Monthly,One year,,,1619.83,192,10,UPI,Yes,0,arjun,India,Haryana,Male,1997-12-10,Haryana,gmail.com,,0,,,,,1247.0,low
+8375-TLZAH,2020-04-26,Premium,2021-04-26,Yearly,Month-to-month,,,967.26,641,67,UPI,Yes,0,nikhil,India,Tamil Nadu,Male,1989-04-25,Tamil Nadu,gmail.com,2025-01-02,0,1.0,General,24.0,1.0,2283.0,med
+7740-CEEAY,2022-09-05,Premium,2022-10-05,Monthly,One year,,,636.49,3619,34,UPI,Yes,0,kiran,India,UP,Male,2001-05-25,UP,gmail.com,,0,,,,,1421.0,low
+1455-JTQGM,2023-10-02,Premium,2023-12-31,Quarterly,Month-to-month,,,1228.02,541,28,UPI,Yes,0,pooja,India,Delhi,Female,1998-10-02,Delhi,gmail.com,,0,,,,,1029.0,low
+3125-OQDIO,2021-02-12,Standard,2022-02-12,Yearly,One year,,,384.38,1052,11,UPI,Yes,0,neha,India,Karnataka,Female,1999-05-18,Karnataka,gmail.com,,0,,,,,1991.0,low
+9271-NPGBG,2021-05-02,Basic,2021-07-31,Quarterly,Month-to-month,,,1466.29,4590,38,UPI,Yes,0,pooja,India,Rajasthan,Female,1997-06-16,Rajasthan,gmail.com,,0,,,,,1912.0,low
+6186-XVRCF,2025-11-11,Premium,2025-12-11,Monthly,Month-to-month,,,562.66,2417,4,UPI,Yes,0,kiran,India,UP,Male,1971-11-23,UP,gmail.com,2024-05-13,0,1.0,General,24.0,1.0,258.0,low
+9553-ZRPQX,2019-06-18,Standard,2020-06-17,Yearly,Month-to-month,,,1681.82,3182,58,UPI,Yes,0,ananya,India,UP,Female,2001-09-11,UP,gmail.com,,0,,,,,2596.0,med
+6689-XFSVR,2024-04-10,Basic,2025-04-10,Yearly,One year,2025-04-30,Service issue,705.74,3816,93,UPI,Yes,1,neha,India,Karnataka,Female,1980-12-07,Karnataka,gmail.com,,0,,,,,385.0,high
+3598-OBNQO,2021-12-21,Premium,2022-01-20,Monthly,Month-to-month,,,994.07,2148,33,UPI,Yes,0,rohit,India,Karnataka,Male,1995-05-18,Karnataka,gmail.com,,0,,,,,1679.0,low
+1864-JJCGC,2023-06-03,Standard,2024-06-02,Yearly,One year,,,682.03,3250,74,UPI,Yes,0,sneha,India,Maharashtra,Female,1982-10-09,Maharashtra,gmail.com,2025-09-14,0,1.0,General,24.0,1.0,1150.0,high
+9241-VQDFI,2019-06-22,Premium,2019-09-20,Quarterly,One year,2019-11-09,Moved,441.77,4692,97,UPI,Yes,1,ananya,India,UP,Female,1980-08-23,UP,gmail.com,,0,,,,,140.0,high
+5308-DAIDN,2022-01-26,Standard,2022-04-26,Quarterly,Month-to-month,,,699.74,1255,16,UPI,Yes,0,meera,India,Delhi,Female,1999-07-08,Delhi,gmail.com,2024-06-01,0,3.0,General,24.0,1.0,1643.0,low
+7209-QZBVD,2022-12-05,Standard,2023-03-05,Quarterly,Two year,,,437.54,2189,72,UPI,Yes,0,meera,India,Maharashtra,Female,1979-02-05,Maharashtra,gmail.com,,0,,,,,1330.0,high
+9527-YUXSD,2023-07-14,Premium,2023-10-12,Quarterly,Two year,2024-01-06,Price,1560.05,3872,97,UPI,Yes,1,aarav,India,Rajasthan,Male,1972-11-02,Rajasthan,gmail.com,2024-02-13,0,3.0,General,24.0,1.0,176.0,high
+6204-MQPZG,2020-11-20,Basic,2021-02-18,Quarterly,Month-to-month,,,1892.23,719,25,UPI,Yes,0,kiran,India,Tamil Nadu,Male,1985-01-20,Tamil Nadu,gmail.com,,0,,,,,2075.0,low
+2157-XAYQR,2022-02-22,Standard,2022-05-23,Quarterly,Month-to-month,2022-07-18,Service issue,1971.33,739,76,UPI,Yes,1,meera,India,Haryana,Female,1983-05-21,Haryana,gmail.com,,0,,,,,146.0,high
+1135-FYZLV,2022-09-28,Premium,2022-10-28,Monthly,Month-to-month,2022-11-17,Switched provider,1069.53,4820,77,UPI,Yes,1,arjun,India,Tamil Nadu,Male,1988-02-12,Tamil Nadu,gmail.com,2024-11-03,0,5.0,General,24.0,1.0,50.0,high
+9933-KNWZL,2022-02-09,Basic,2022-03-11,Monthly,Month-to-month,,,845.71,3583,11,UPI,Yes,0,ananya,India,Maharashtra,Female,1994-02-01,Maharashtra,gmail.com,2025-04-05,0,3.0,General,24.0,1.0,1629.0,low
+6876-XOHCM,2020-03-05,Basic,2021-03-05,Yearly,Two year,,,647.42,171,10,UPI,Yes,0,aditya,India,Karnataka,Male,1971-06-12,Karnataka,gmail.com,2026-09-08,0,2.0,General,24.0,1.0,2335.0,low
+1670-VUPWI,2020-07-26,Standard,2020-10-24,Quarterly,Two year,,,1595.47,842,13,UPI,Yes,0,sonia,India,Haryana,Female,1970-02-18,Haryana,gmail.com,2025-05-18,0,3.0,General,24.0,1.0,2192.0,low
+3188-QAAZA,2020-03-06,Standard,2020-06-04,Quarterly,One year,,,902.03,3973,27,UPI,Yes,0,rahul,India,Rajasthan,Male,1980-09-23,Rajasthan,gmail.com,2024-02-27,0,5.0,General,24.0,1.0,2334.0,low
+3732-RFMSA,2019-08-06,Standard,2020-08-05,Yearly,Month-to-month,,,401.12,4268,28,UPI,Yes,0,rohit,India,UP,Male,1971-10-06,UP,gmail.com,2024-12-02,0,5.0,General,24.0,1.0,2547.0,low
+6661-WIZNL,2025-06-16,Standard,2025-07-16,Monthly,One year,,,107.54,3266,23,UPI,Yes,0,aditya,India,Delhi,Male,1994-12-01,Delhi,gmail.com,2026-12-01,0,5.0,General,24.0,1.0,406.0,low
+8599-QFTKV,2023-10-18,Premium,2024-10-17,Yearly,One year,,,129.18,1796,7,UPI,Yes,0,nikhil,India,Tamil Nadu,Male,1972-07-20,Tamil Nadu,gmail.com,,0,,,,,1013.0,low
+9591-VJFSE,2022-10-27,Premium,2023-10-27,Yearly,Month-to-month,,,1743.03,3697,38,UPI,Yes,0,neha,India,Haryana,Female,1991-08-10,Haryana,gmail.com,,0,,,,,1369.0,low
+3134-PMAQZ,2021-02-23,Premium,2021-05-24,Quarterly,Month-to-month,,,500.4,3918,40,UPI,Yes,0,rohit,India,Maharashtra,Male,1971-02-11,Maharashtra,gmail.com,,0,,,,,1980.0,low
+9333-YCDAO,2021-03-12,Basic,2021-06-10,Quarterly,Two year,,,1173.57,429,64,UPI,Yes,0,nikhil,India,Maharashtra,Male,1973-12-18,Maharashtra,gmail.com,,0,,,,,1963.0,med
+5767-FJHRV,2021-11-14,Basic,2021-12-14,Monthly,One year,,,529.4,3236,47,UPI,Yes,0,meera,India,UP,Female,1970-03-28,UP,gmail.com,,0,,,,,1716.0,low
+6683-EDEXI,2025-08-01,Basic,2025-08-31,Monthly,Two year,,,166.39,3542,20,UPI,Yes,0,kiran,India,Haryana,Male,2000-01-12,Haryana,gmail.com,,0,,,,,360.0,low
+1132-NNRBA,2020-04-12,Basic,2020-07-11,Quarterly,Two year,,,1423.96,939,53,UPI,Yes,0,rahul,India,Rajasthan,Male,1994-12-01,Rajasthan,gmail.com,,0,,,,,2297.0,med
+8653-WOZOX,2023-08-02,Basic,2023-09-01,Monthly,One year,2023-11-01,Switched provider,275.96,2247,99,UPI,Yes,1,vivaan,India,Delhi,Male,1998-03-12,Delhi,gmail.com,,0,,,,,91.0,high
+3559-SNPQB,2021-07-14,Basic,2021-08-13,Monthly,One year,,,422.85,446,27,UPI,Yes,0,priya,India,Delhi,Female,1991-10-01,Delhi,gmail.com,2026-03-18,0,3.0,General,24.0,1.0,1839.0,low
+3128-MWRWA,2023-10-08,Standard,2024-10-07,Yearly,Month-to-month,,,1428.9,2797,34,UPI,Yes,0,meera,India,Rajasthan,Female,2002-12-06,Rajasthan,gmail.com,2025-08-03,0,5.0,General,24.0,1.0,1023.0,low
+7105-FBQWS,2023-03-21,Basic,2024-03-20,Yearly,Two year,2024-06-30,Price,1520.28,2306,83,UPI,Yes,1,neha,India,Tamil Nadu,Female,1972-11-13,Tamil Nadu,gmail.com,,0,,,,,467.0,high
+8111-JYZUW,2023-10-25,Premium,2023-11-24,Monthly,One year,,,105.46,4139,62,UPI,Yes,0,arjun,India,Maharashtra,Male,1972-11-23,Maharashtra,gmail.com,2026-02-04,0,4.0,General,24.0,1.0,1006.0,med
+1170-HCKNE,2021-07-07,Premium,2021-08-06,Monthly,Two year,,,467.47,3767,68,UPI,Yes,0,meera,India,UP,Female,1970-10-08,UP,gmail.com,2025-02-27,0,4.0,General,24.0,1.0,1846.0,med
+4324-DIONQ,2024-12-14,Basic,2025-01-13,Monthly,One year,,,1489.07,1903,70,UPI,Yes,0,arjun,India,Haryana,Male,1982-09-16,Haryana,gmail.com,2024-12-16,0,1.0,General,24.0,1.0,590.0,high
+9900-OJEYF,2021-08-16,Basic,2021-11-14,Quarterly,One year,,,434.79,4481,45,UPI,Yes,0,vivaan,India,UP,Male,1998-02-02,UP,gmail.com,,0,,,,,1806.0,low
+1724-DZQUB,2022-06-25,Premium,2022-07-25,Monthly,Two year,,,835.66,3302,62,UPI,Yes,0,ananya,India,Haryana,Female,2000-10-09,Haryana,gmail.com,,0,,,,,1493.0,med
+6760-EMNTF,2022-02-02,Premium,2023-02-02,Yearly,Two year,,,1700.62,3404,51,UPI,Yes,0,aditi,India,Haryana,Female,1999-02-09,Haryana,gmail.com,,0,,,,,1636.0,med
+6570-RFMKG,2020-02-05,Basic,2020-05-05,Quarterly,Month-to-month,,,1485.7,4061,22,UPI,Yes,0,aditya,India,Punjab,Male,1975-07-18,Punjab,gmail.com,2024-09-20,0,2.0,General,24.0,1.0,2364.0,low
+8458-SNHQV,2025-03-03,Basic,2025-06-01,Quarterly,Two year,,,929.79,807,8,UPI,Yes,0,nikhil,India,Maharashtra,Male,1993-10-02,Maharashtra,gmail.com,,0,,,,,511.0,low
+8255-YBRYW,2021-12-18,Premium,2022-01-17,Monthly,Month-to-month,2022-05-15,Switched provider,252.71,2091,83,UPI,Yes,1,sonia,India,Punjab,Female,1971-03-28,Punjab,gmail.com,2025-10-17,0,1.0,General,24.0,1.0,148.0,high
+8161-BGTKW,2022-08-04,Premium,2022-09-03,Monthly,Month-to-month,,,1479.64,922,74,UPI,Yes,0,aarav,India,UP,Male,1999-02-03,UP,gmail.com,,0,,,,,1453.0,high
+2966-MZIRJ,2020-08-12,Premium,2021-08-12,Yearly,One year,,,1366.17,438,16,UPI,Yes,0,nikhil,India,Rajasthan,Male,1997-06-15,Rajasthan,gmail.com,2025-05-27,0,5.0,General,24.0,1.0,2175.0,low
+6720-VQICY,2024-02-20,Standard,2024-03-21,Monthly,One year,,,1291.07,3167,12,UPI,Yes,0,pooja,India,Punjab,Female,1994-10-12,Punjab,gmail.com,2024-06-08,0,2.0,General,24.0,1.0,888.0,low
+3788-WKSWL,2022-01-11,Premium,2023-01-11,Yearly,Month-to-month,2023-01-26,Moved,1878.1,1445,99,UPI,Yes,1,pooja,India,Haryana,Female,2004-11-19,Haryana,gmail.com,,0,,,,,380.0,high
+7030-ZOZMU,2020-01-26,Premium,2021-01-25,Yearly,Two year,,,1589.48,4153,8,UPI,Yes,0,kiran,India,Haryana,Male,1986-08-22,Haryana,gmail.com,2026-08-22,0,4.0,General,24.0,1.0,2374.0,low
+4200-YLYYD,2024-05-09,Basic,2024-08-07,Quarterly,Two year,,,248.06,1313,50,UPI,Yes,0,pooja,India,UP,Female,1990-03-28,UP,gmail.com,,0,,,,,809.0,med
+5316-ORUGR,2025-10-12,Premium,2026-10-12,Yearly,Two year,,,1440.83,4403,37,UPI,Yes,0,aarav,India,UP,Male,1990-02-05,UP,gmail.com,2024-07-27,0,2.0,General,24.0,1.0,288.0,low
+5561-BHGAE,2020-07-19,Premium,2020-10-17,Quarterly,Two year,,,1508.43,2130,54,UPI,Yes,0,aditya,India,UP,Male,1989-04-25,UP,gmail.com,,0,,,,,2199.0,med
+3639-VUIRC,2025-10-09,Basic,2025-11-08,Monthly,One year,,,945.07,1827,40,UPI,Yes,0,aditi,India,Rajasthan,Female,1985-03-16,Rajasthan,gmail.com,2026-01-21,0,2.0,General,24.0,1.0,291.0,low
+5175-DSBYQ,2020-06-07,Standard,2020-09-05,Quarterly,Month-to-month,,,625.98,2706,67,UPI,Yes,0,neha,India,Karnataka,Female,1975-01-21,Karnataka,gmail.com,,0,,,,,2241.0,med
+7594-EUFNJ,2019-12-02,Standard,2020-01-01,Monthly,Two year,,,1319.68,646,39,UPI,Yes,0,arjun,India,Rajasthan,Male,1979-03-10,Rajasthan,gmail.com,2025-01-24,0,4.0,General,24.0,1.0,2429.0,low
+5637-QPHEW,2022-05-05,Premium,2022-08-03,Quarterly,Two year,,,330.16,1823,56,UPI,Yes,0,sneha,India,Tamil Nadu,Female,2001-05-14,Tamil Nadu,gmail.com,,0,,,,,1544.0,med
+6661-QWEKR,2023-03-24,Basic,2023-04-23,Monthly,One year,,,1007.99,3197,3,UPI,Yes,0,kiran,India,Punjab,Male,1995-10-13,Punjab,gmail.com,2026-02-18,0,5.0,General,24.0,1.0,1221.0,low
+1512-XMBPK,2022-03-19,Standard,2022-06-17,Quarterly,Month-to-month,2022-10-15,Switched provider,1881.33,3854,91,UPI,Yes,1,ananya,India,Punjab,Female,1980-05-14,Punjab,gmail.com,,0,,,,,210.0,high
+7975-LFSYQ,2022-10-04,Premium,2023-01-02,Quarterly,Month-to-month,,,622.31,4512,56,UPI,Yes,0,aditya,India,Punjab,Male,1995-02-18,Punjab,gmail.com,2025-01-13,0,4.0,General,24.0,1.0,1392.0,med
+1573-YVGUV,2024-07-07,Standard,2024-10-05,Quarterly,Month-to-month,,,1757.11,2395,7,UPI,Yes,0,meera,India,Maharashtra,Female,2000-03-19,Maharashtra,gmail.com,,0,,,,,750.0,low
+6435-WETKQ,2021-07-05,Basic,2022-07-05,Yearly,One year,,,876.8,2812,52,UPI,Yes,0,aditi,India,Delhi,Female,1973-02-20,Delhi,gmail.com,,0,,,,,1848.0,med
+7698-MWUYF,2024-05-13,Basic,2025-05-13,Yearly,One year,2025-07-12,Switched provider,632.17,2454,85,UPI,Yes,1,sonia,India,UP,Female,2003-11-03,UP,gmail.com,,0,,,,,425.0,high
+3666-JSFYD,2019-05-21,Basic,2019-08-19,Quarterly,Month-to-month,,,931.22,670,40,UPI,Yes,0,rohit,India,Rajasthan,Male,1976-11-05,Rajasthan,gmail.com,2024-05-12,0,5.0,General,24.0,1.0,2624.0,low
+1473-VZYAL,2022-01-28,Basic,2023-01-28,Yearly,Month-to-month,,,1736.93,1773,28,UPI,Yes,0,nikhil,India,Punjab,Male,1970-12-27,Punjab,gmail.com,,0,,,,,1641.0,low
+5274-AEMTZ,2019-06-05,Premium,2019-07-05,Monthly,Month-to-month,,,163.38,2676,69,UPI,Yes,0,sonia,India,Maharashtra,Female,1978-12-23,Maharashtra,gmail.com,,0,,,,,2609.0,med
+3446-MBXNV,2023-08-06,Standard,2023-09-05,Monthly,One year,2023-10-22,Service issue,1681.65,1430,91,UPI,Yes,1,sneha,India,Maharashtra,Female,1984-02-22,Maharashtra,gmail.com,2024-01-24,0,4.0,General,24.0,1.0,77.0,high
+3175-GRQLK,2025-01-06,Premium,2025-04-06,Quarterly,Month-to-month,,,431.96,2603,8,UPI,Yes,0,nikhil,India,UP,Male,2001-05-24,UP,gmail.com,2025-07-27,0,1.0,General,24.0,1.0,567.0,low
+1079-XMXXH,2025-01-22,Premium,2025-04-22,Quarterly,One year,,,1749.75,296,50,UPI,Yes,0,kiran,India,UP,Male,1978-02-01,UP,gmail.com,2025-06-02,0,3.0,General,24.0,1.0,551.0,med
+7283-IXILA,2019-06-25,Standard,2020-06-24,Yearly,Two year,,,838.84,3933,52,UPI,Yes,0,pooja,India,Punjab,Female,1975-08-28,Punjab,gmail.com,,0,,,,,2589.0,med
+4360-QXZZM,2020-02-13,Premium,2020-03-14,Monthly,One year,,,983.04,1730,19,UPI,Yes,0,sneha,India,Punjab,Female,1977-06-23,Punjab,gmail.com,2024-04-12,0,2.0,General,24.0,1.0,2356.0,low
+3408-LZWNS,2024-07-15,Basic,2024-10-13,Quarterly,Two year,,,1044.21,2656,1,UPI,Yes,0,pooja,India,Karnataka,Female,1983-04-19,Karnataka,gmail.com,2024-12-05,0,2.0,General,24.0,1.0,742.0,low
+3071-UIHWF,2019-07-15,Premium,2020-07-14,Yearly,Two year,2020-10-12,Switched provider,329.3,2713,95,UPI,Yes,1,aditya,India,Karnataka,Male,1998-02-07,Karnataka,gmail.com,,0,,,,,455.0,high
+5325-SPPQQ,2025-07-16,Basic,2025-08-15,Monthly,Month-to-month,,,1530.58,4054,38,UPI,Yes,0,neha,India,UP,Female,1974-06-20,UP,gmail.com,,0,,,,,376.0,low
+8199-RBXTI,2019-11-02,Basic,2020-11-01,Yearly,Two year,,,351.37,2998,46,UPI,Yes,0,nikhil,India,Maharashtra,Male,1992-07-12,Maharashtra,gmail.com,2026-11-20,0,3.0,General,24.0,1.0,2459.0,low
+7316-VZBGO,2023-11-23,Premium,2023-12-23,Monthly,Two year,,,1152.37,476,49,UPI,Yes,0,neha,India,Karnataka,Female,2004-12-08,Karnataka,gmail.com,2026-01-07,0,4.0,General,24.0,1.0,977.0,low
+2546-HZGJC,2022-12-24,Standard,2023-03-24,Quarterly,Two year,2023-06-04,Service issue,1676.03,2657,86,UPI,Yes,1,rahul,India,Maharashtra,Male,1974-02-23,Maharashtra,gmail.com,,0,,,,,162.0,high
+6854-WDJWY,2021-12-10,Basic,2022-03-10,Quarterly,One year,,,1686.1,4573,72,UPI,Yes,0,aditya,India,Maharashtra,Male,1972-07-02,Maharashtra,gmail.com,2024-02-23,0,1.0,General,24.0,1.0,1690.0,high
+6048-GBXKJ,2023-07-08,Standard,2023-08-07,Monthly,Month-to-month,2023-11-26,Price,694.49,2572,95,UPI,Yes,1,arjun,India,Karnataka,Male,1985-05-06,Karnataka,gmail.com,,0,,,,,141.0,high
+8147-EYMIN,2023-07-10,Premium,2023-10-08,Quarterly,One year,,,512.49,2903,48,UPI,Yes,0,rahul,India,Maharashtra,Male,1974-06-02,Maharashtra,gmail.com,2026-06-01,0,1.0,General,24.0,1.0,1113.0,low
+4947-USMIX,2021-02-03,Premium,2022-02-03,Yearly,Two year,,,1374.25,2110,75,UPI,Yes,0,nikhil,India,Rajasthan,Male,1975-06-12,Rajasthan,gmail.com,2025-03-10,0,1.0,General,24.0,1.0,2000.0,high
+9615-IQCJJ,2019-10-25,Premium,2020-10-24,Yearly,Month-to-month,,,1974.0,2418,19,UPI,Yes,0,meera,India,Delhi,Female,1979-01-23,Delhi,gmail.com,2024-03-04,0,2.0,General,24.0,1.0,2467.0,low
+6180-RAWCZ,2023-01-03,Basic,2024-01-03,Yearly,Month-to-month,,,1691.98,3290,22,UPI,Yes,0,rahul,India,Haryana,Male,1982-03-28,Haryana,gmail.com,2024-06-18,0,2.0,General,24.0,1.0,1301.0,low
+4876-VHQPG,2019-11-09,Standard,2020-11-08,Yearly,Month-to-month,,,1638.34,2768,21,UPI,Yes,0,rahul,India,Punjab,Male,1996-12-18,Punjab,gmail.com,,0,,,,,2452.0,low
+2032-EYLYW,2023-08-23,Standard,2024-08-22,Yearly,One year,,,1779.56,2295,70,UPI,Yes,0,arjun,India,Karnataka,Male,1993-03-16,Karnataka,gmail.com,2025-03-22,0,4.0,General,24.0,1.0,1069.0,high
+8243-INEOC,2019-04-14,Standard,2019-07-13,Quarterly,One year,,,754.32,3158,18,UPI,Yes,0,aditi,India,Tamil Nadu,Female,2003-08-03,Tamil Nadu,gmail.com,,0,,,,,2661.0,low
+2474-POIKY,2019-04-09,Standard,2019-07-08,Quarterly,One year,,,1061.53,909,9,UPI,Yes,0,aarav,India,Rajasthan,Male,1973-08-20,Rajasthan,gmail.com,2024-08-07,0,4.0,General,24.0,1.0,2666.0,low
+9550-WCOWP,2025-05-20,Premium,2026-05-20,Yearly,Two year,,,1563.95,349,23,UPI,Yes,0,neha,India,Punjab,Female,1975-07-09,Punjab,gmail.com,2024-01-19,0,1.0,General,24.0,1.0,433.0,low
+8321-WBSLN,2025-06-03,Basic,2025-09-01,Quarterly,One year,,,744.16,3934,17,UPI,Yes,0,sneha,India,Maharashtra,Female,1989-02-20,Maharashtra,gmail.com,2024-05-27,0,1.0,General,24.0,1.0,419.0,low
+8197-NNLGO,2022-12-26,Basic,2023-01-25,Monthly,Month-to-month,,,514.65,4120,47,UPI,Yes,0,sonia,India,Punjab,Female,2000-04-07,Punjab,gmail.com,2024-03-03,0,5.0,General,24.0,1.0,1309.0,low
+1753-BJGCL,2020-09-07,Basic,2021-09-07,Yearly,One year,,,1719.52,2506,60,UPI,Yes,0,neha,India,Rajasthan,Female,1999-11-27,Rajasthan,gmail.com,2024-03-02,0,1.0,General,24.0,1.0,2149.0,med
+4545-FJJNC,2019-03-16,Basic,2019-04-15,Monthly,Two year,,,1319.37,967,21,UPI,Yes,0,rahul,India,Tamil Nadu,Male,1990-02-05,Tamil Nadu,gmail.com,,0,,,,,2690.0,low
+4413-LIMKR,2022-11-16,Basic,2023-11-16,Yearly,Two year,,,1723.44,3605,54,UPI,Yes,0,nikhil,India,Delhi,Male,1987-12-01,Delhi,gmail.com,,0,,,,,1349.0,med
+2725-SDZPL,2023-07-16,Standard,2024-07-15,Yearly,Two year,,,1052.04,1936,45,UPI,Yes,0,neha,India,Karnataka,Female,2001-08-21,Karnataka,gmail.com,,0,,,,,1107.0,low
+4144-UXCTU,2024-06-04,Premium,2025-06-04,Yearly,Two year,,,951.73,241,19,UPI,Yes,0,neha,India,Punjab,Female,1987-06-18,Punjab,gmail.com,,0,,,,,783.0,low
+5612-BIFEY,2023-08-27,Basic,2023-11-25,Quarterly,One year,2024-01-14,Service issue,466.46,1982,87,UPI,Yes,1,pooja,India,Punjab,Female,1983-04-27,Punjab,gmail.com,,0,,,,,140.0,high
+8093-AYUNM,2025-07-22,Premium,2025-10-20,Quarterly,One year,2025-11-05,Price,1402.59,4507,84,UPI,Yes,1,neha,India,Tamil Nadu,Female,1984-06-12,Tamil Nadu,gmail.com,,0,,,,,106.0,high
+2983-YAPCM,2019-03-25,Premium,2019-06-23,Quarterly,Month-to-month,,,923.1,200,72,UPI,Yes,0,pooja,India,Rajasthan,Female,1973-04-27,Rajasthan,gmail.com,2025-10-04,0,4.0,General,24.0,1.0,2681.0,high
+7437-YFTKQ,2020-04-17,Basic,2020-05-17,Monthly,Month-to-month,,,1878.23,2387,42,UPI,Yes,0,aditi,India,Punjab,Female,2004-03-05,Punjab,gmail.com,,0,,,,,2292.0,low
+3257-HEJRZ,2024-09-04,Basic,2024-12-03,Quarterly,Two year,,,289.94,289,23,UPI,Yes,0,sonia,India,Karnataka,Female,1971-12-06,Karnataka,gmail.com,2026-03-01,0,1.0,General,24.0,1.0,691.0,low
+8748-IAHKT,2023-10-20,Standard,2023-11-19,Monthly,Two year,,,981.72,1794,70,UPI,Yes,0,aditi,India,Rajasthan,Female,1975-07-12,Rajasthan,gmail.com,2024-06-03,0,3.0,General,24.0,1.0,1011.0,high
+9785-QWAPN,2024-05-02,Standard,2025-05-02,Yearly,Month-to-month,,,895.69,4838,8,UPI,Yes,0,arjun,India,Punjab,Male,2000-11-22,Punjab,gmail.com,,0,,,,,816.0,low
+2237-XTSYI,2024-01-06,Standard,2025-01-05,Yearly,Two year,,,364.92,2616,11,UPI,Yes,0,neha,India,Maharashtra,Female,1980-06-05,Maharashtra,gmail.com,,0,,,,,933.0,low
+1097-XIFUV,2019-04-17,Premium,2019-05-17,Monthly,Two year,2019-09-02,Service issue,1385.57,3578,77,UPI,Yes,1,nikhil,India,Delhi,Male,2001-12-05,Delhi,gmail.com,,0,,,,,138.0,high
+8294-PZDTC,2022-10-17,Standard,2022-11-16,Monthly,One year,,,802.41,3895,2,UPI,Yes,0,sneha,India,Rajasthan,Female,2003-04-06,Rajasthan,gmail.com,2026-08-04,0,2.0,General,24.0,1.0,1379.0,low
+4861-KAJOV,2019-11-08,Standard,2019-12-08,Monthly,One year,2020-01-07,Service issue,1857.5,2043,92,UPI,Yes,1,rahul,India,Karnataka,Male,2004-09-09,Karnataka,gmail.com,,0,,,,,60.0,high
+3004-RUHVS,2025-09-16,Premium,2026-09-16,Yearly,One year,,,1977.69,4277,45,UPI,Yes,0,sneha,India,Tamil Nadu,Female,1978-12-15,Tamil Nadu,gmail.com,,0,,,,,314.0,low
+5446-KXGND,2019-04-28,Premium,2019-07-27,Quarterly,One year,2019-08-09,Price,1480.5,2869,88,UPI,Yes,1,vivaan,India,Karnataka,Male,1981-10-20,Karnataka,gmail.com,,0,,,,,103.0,high
+4371-LAGZW,2025-12-23,Standard,2026-01-22,Monthly,Two year,,,1622.08,4415,68,UPI,Yes,0,rohit,India,UP,Male,1982-06-18,UP,gmail.com,2024-07-25,0,5.0,General,24.0,1.0,216.0,med
+4855-YDBAM,2024-02-24,Premium,2025-02-23,Yearly,Two year,,,1974.09,2664,5,UPI,Yes,0,sonia,India,Punjab,Female,1996-07-05,Punjab,gmail.com,2026-07-06,0,4.0,General,24.0,1.0,884.0,low
+3463-QUCMI,2023-05-09,Premium,2023-08-07,Quarterly,One year,,,1734.8,2432,62,UPI,Yes,0,kiran,India,Tamil Nadu,Male,1991-08-26,Tamil Nadu,gmail.com,2025-01-06,0,2.0,General,24.0,1.0,1175.0,med
+5406-TLOOX,2023-12-13,Premium,2024-12-12,Yearly,Two year,,,891.03,3263,68,UPI,Yes,0,priya,India,Tamil Nadu,Female,1993-04-02,Tamil Nadu,gmail.com,,0,,,,,957.0,med
+7983-ANDLI,2024-04-11,Basic,2024-05-11,Monthly,One year,,,1702.74,4948,56,UPI,Yes,0,aditi,India,Haryana,Female,1989-09-21,Haryana,gmail.com,2025-01-12,0,3.0,General,24.0,1.0,837.0,med
+9290-GOOHA,2022-04-15,Standard,2023-04-15,Yearly,Two year,2023-05-05,Switched provider,557.69,4566,90,UPI,Yes,1,aditya,India,Maharashtra,Male,1980-08-27,Maharashtra,gmail.com,,0,,,,,385.0,high
+7135-LIAFX,2021-04-28,Basic,2021-05-28,Monthly,Month-to-month,,,1858.05,1280,65,UPI,Yes,0,aditi,India,Maharashtra,Female,2002-06-23,Maharashtra,gmail.com,,0,,,,,1916.0,med
+1033-ADOQC,2025-01-09,Basic,2026-01-09,Yearly,Two year,,,677.27,2920,63,UPI,Yes,0,meera,India,UP,Female,1996-05-18,UP,gmail.com,,0,,,,,564.0,med
+4670-NDDCR,2024-01-07,Basic,2024-04-06,Quarterly,One year,,,777.11,650,39,UPI,Yes,0,nikhil,India,Delhi,Male,1993-11-05,Delhi,gmail.com,,0,,,,,932.0,low
+1504-AIUEU,2023-11-18,Premium,2024-02-16,Quarterly,Two year,,,910.53,688,30,UPI,Yes,0,rohit,India,Delhi,Male,1971-10-01,Delhi,gmail.com,2026-01-22,0,3.0,General,24.0,1.0,982.0,low
+2970-FVBSB,2019-10-05,Basic,2020-01-03,Quarterly,One year,2020-05-02,Moved,451.39,4757,84,UPI,Yes,1,aarav,India,Karnataka,Male,1985-04-11,Karnataka,gmail.com,,0,,,,,210.0,high
+3909-IWCIL,2023-11-03,Premium,2023-12-03,Monthly,Two year,2024-03-10,Service issue,1798.63,1377,81,UPI,Yes,1,kiran,India,Karnataka,Male,1987-02-08,Karnataka,gmail.com,2026-09-08,0,3.0,General,24.0,1.0,128.0,high
+9401-FQPSX,2023-06-17,Premium,2024-06-16,Yearly,One year,,,424.61,1866,8,UPI,Yes,0,aarav,India,UP,Male,1976-04-10,UP,gmail.com,2026-07-03,0,5.0,General,24.0,1.0,1136.0,low
+3493-BSXDN,2024-08-07,Basic,2024-11-05,Quarterly,Two year,2024-11-16,Price,1816.28,2273,86,UPI,Yes,1,kiran,India,Maharashtra,Male,1999-05-10,Maharashtra,gmail.com,,0,,,,,101.0,high
+6767-BXUJN,2019-04-21,Basic,2020-04-20,Yearly,Two year,,,1481.36,2743,52,UPI,Yes,0,arjun,India,Tamil Nadu,Male,1991-09-07,Tamil Nadu,gmail.com,,0,,,,,2654.0,med
+9740-OXAWI,2021-04-13,Premium,2021-07-12,Quarterly,One year,,,641.65,445,9,UPI,Yes,0,neha,India,Rajasthan,Female,1990-02-11,Rajasthan,gmail.com,2026-08-01,0,1.0,General,24.0,1.0,1931.0,low
+4632-NJGRV,2020-06-04,Premium,2020-09-02,Quarterly,Two year,,,437.34,517,44,UPI,Yes,0,vivaan,India,Maharashtra,Male,1977-11-06,Maharashtra,gmail.com,,0,,,,,2244.0,low
+5298-XGOUR,2021-08-16,Basic,2021-11-14,Quarterly,One year,,,938.5,1582,32,UPI,Yes,0,rahul,India,Haryana,Male,1995-11-11,Haryana,gmail.com,,0,,,,,1806.0,low
+3246-TSWVN,2022-12-11,Standard,2023-01-10,Monthly,One year,,,352.1,1651,36,UPI,Yes,0,nikhil,India,Haryana,Male,1972-12-21,Haryana,gmail.com,2026-01-14,0,5.0,General,24.0,1.0,1324.0,low
+4020-IVFAK,2020-08-08,Standard,2020-09-07,Monthly,Month-to-month,,,1353.1,1368,75,UPI,Yes,0,kiran,India,Rajasthan,Male,1998-05-04,Rajasthan,gmail.com,2025-08-22,0,1.0,General,24.0,1.0,2179.0,high
+1968-ZYDUJ,2020-10-09,Standard,2020-11-08,Monthly,Two year,,,578.16,692,48,UPI,Yes,0,aditya,India,Karnataka,Male,1975-11-10,Karnataka,gmail.com,,0,,,,,2117.0,low
+5992-HOCKE,2023-04-05,Premium,2023-05-05,Monthly,One year,2023-06-04,Moved,439.49,2691,89,UPI,Yes,1,meera,India,Tamil Nadu,Female,1994-06-15,Tamil Nadu,gmail.com,2026-05-16,0,3.0,General,24.0,1.0,60.0,high
+9601-IXFKS,2022-05-06,Standard,2022-06-05,Monthly,Month-to-month,,,652.69,3552,54,UPI,Yes,0,aditi,India,UP,Female,1996-12-16,UP,gmail.com,2025-04-12,0,3.0,General,24.0,1.0,1543.0,med
+6724-FRSQO,2022-11-24,Basic,2023-02-22,Quarterly,Month-to-month,,,1976.21,3818,68,UPI,Yes,0,priya,India,Maharashtra,Female,1971-02-27,Maharashtra,gmail.com,,0,,,,,1341.0,med
+5626-SWQTU,2024-05-08,Basic,2024-06-07,Monthly,Two year,,,966.84,3575,25,UPI,Yes,0,arjun,India,Rajasthan,Male,1994-06-27,Rajasthan,gmail.com,2025-08-21,0,1.0,General,24.0,1.0,810.0,low
+2983-JXXNG,2024-02-17,Standard,2024-05-17,Quarterly,One year,,,107.87,2779,64,UPI,Yes,0,kiran,India,Haryana,Male,2004-09-28,Haryana,gmail.com,2024-12-23,0,5.0,General,24.0,1.0,891.0,med
+1650-NGTOM,2024-05-11,Basic,2024-08-09,Quarterly,Two year,,,476.71,4464,21,UPI,Yes,0,pooja,India,Rajasthan,Female,1994-10-20,Rajasthan,gmail.com,,0,,,,,807.0,low
+4093-IPVLP,2025-05-18,Basic,2026-05-18,Yearly,One year,,,1953.66,1810,4,UPI,Yes,0,nikhil,India,Maharashtra,Male,1991-02-24,Maharashtra,gmail.com,,0,,,,,435.0,low
+3939-WBUVV,2025-05-26,Basic,2026-05-26,Yearly,One year,,,1914.44,635,58,UPI,Yes,0,kiran,India,Haryana,Male,1979-01-05,Haryana,gmail.com,2026-12-12,0,5.0,General,24.0,1.0,427.0,med
+4257-OUILY,2024-04-21,Basic,2024-07-20,Quarterly,One year,,,249.25,1587,43,UPI,Yes,0,rohit,India,Haryana,Male,1979-02-28,Haryana,gmail.com,2024-11-17,0,4.0,General,24.0,1.0,827.0,low
+7284-YUZFI,2020-05-26,Premium,2020-06-25,Monthly,One year,,,779.56,783,16,UPI,Yes,0,rahul,India,Delhi,Male,1977-07-09,Delhi,gmail.com,2024-07-12,0,5.0,General,24.0,1.0,2253.0,low
+6294-SGZFY,2021-07-24,Premium,2022-07-24,Yearly,Month-to-month,2022-09-27,Service issue,242.38,2074,87,UPI,Yes,1,ananya,India,Haryana,Female,1981-05-24,Haryana,gmail.com,,0,,,,,430.0,high
+4975-FNZST,2025-02-09,Basic,2025-05-10,Quarterly,Month-to-month,2025-07-17,Service issue,1920.33,2987,83,UPI,Yes,1,rohit,India,UP,Male,2004-12-14,UP,gmail.com,,0,,,,,158.0,high
+1269-ZWGBG,2019-05-12,Basic,2019-08-10,Quarterly,Two year,2019-09-07,Switched provider,1249.94,1776,99,UPI,Yes,1,meera,India,Tamil Nadu,Female,1980-03-27,Tamil Nadu,gmail.com,2024-09-22,0,4.0,General,24.0,1.0,118.0,high
+2130-ENGXA,2019-11-14,Basic,2020-02-12,Quarterly,Two year,,,1011.69,1922,62,UPI,Yes,0,neha,India,Delhi,Female,1981-07-11,Delhi,gmail.com,,0,,,,,2447.0,med
+8268-HMLTW,2019-08-01,Standard,2019-10-30,Quarterly,Two year,,,906.96,2484,16,UPI,Yes,0,rohit,India,Punjab,Male,1987-12-21,Punjab,gmail.com,2025-10-01,0,4.0,General,24.0,1.0,2552.0,low
+1860-SKIYR,2020-12-27,Standard,2021-01-26,Monthly,Month-to-month,,,1142.17,3435,58,UPI,Yes,0,aditya,India,Delhi,Male,1999-03-22,Delhi,gmail.com,,0,,,,,2038.0,med
+1073-WTEOW,2019-04-08,Standard,2019-07-07,Quarterly,Month-to-month,,,615.77,875,57,UPI,Yes,0,ananya,India,Tamil Nadu,Female,1998-06-26,Tamil Nadu,gmail.com,2024-09-25,0,5.0,General,24.0,1.0,2667.0,med
+9804-BKXET,2020-05-06,Standard,2020-06-05,Monthly,One year,,,1335.21,4160,71,UPI,Yes,0,rohit,India,UP,Male,1971-09-16,UP,gmail.com,2025-12-19,0,5.0,General,24.0,1.0,2273.0,high
+6426-LXFWY,2024-12-22,Premium,2025-12-22,Yearly,One year,,,673.32,1370,32,UPI,Yes,0,aarav,India,UP,Male,2002-03-06,UP,gmail.com,,0,,,,,582.0,low
+5606-YCWVY,2023-12-26,Standard,2024-01-25,Monthly,Month-to-month,,,1091.23,4498,73,UPI,Yes,0,aditi,India,UP,Female,1999-12-25,UP,gmail.com,,0,,,,,944.0,high
+9440-SQYJR,2022-01-17,Premium,2022-04-17,Quarterly,Two year,,,1390.1,3284,17,UPI,Yes,0,priya,India,UP,Female,2000-04-16,UP,gmail.com,,0,,,,,1652.0,low
+4225-TVFVV,2023-04-18,Standard,2023-05-18,Monthly,Month-to-month,,,917.32,2238,50,UPI,Yes,0,priya,India,Delhi,Female,1989-06-19,Delhi,gmail.com,2024-01-05,0,2.0,General,24.0,1.0,1196.0,med
+1467-ATLAT,2023-12-26,Standard,2024-01-25,Monthly,Two year,2024-05-11,Service issue,1232.17,4083,96,UPI,Yes,1,sonia,India,Tamil Nadu,Female,1982-11-07,Tamil Nadu,gmail.com,2025-06-05,0,1.0,General,24.0,1.0,137.0,high
+6611-KSXTW,2024-07-23,Premium,2025-07-23,Yearly,One year,,,604.48,4877,69,UPI,Yes,0,aditya,India,Delhi,Male,1991-08-12,Delhi,gmail.com,,0,,,,,734.0,med
+2687-EFGWW,2025-10-17,Premium,2026-01-15,Quarterly,One year,,,1170.73,4285,31,UPI,Yes,0,sonia,India,Tamil Nadu,Female,1972-03-18,Tamil Nadu,gmail.com,,0,,,,,283.0,low
+3542-PRLWO,2023-09-09,Basic,2023-12-08,Quarterly,Two year,,,1773.08,2559,15,UPI,Yes,0,aditi,India,Delhi,Female,1988-08-02,Delhi,gmail.com,,0,,,,,1052.0,low
+5653-XAJIC,2025-03-17,Standard,2026-03-17,Yearly,Month-to-month,,,1482.54,3925,63,UPI,Yes,0,aarav,India,UP,Male,1998-08-22,UP,gmail.com,,0,,,,,497.0,med
+7315-KUCMZ,2020-08-24,Premium,2020-09-23,Monthly,One year,,,1783.86,3671,30,UPI,Yes,0,sonia,India,Maharashtra,Female,2003-07-03,Maharashtra,gmail.com,,0,,,,,2163.0,low
+2806-NAPGD,2022-08-14,Basic,2022-09-13,Monthly,Two year,,,1410.4,3211,57,UPI,Yes,0,arjun,India,Punjab,Male,2004-03-06,Punjab,gmail.com,2025-11-19,0,4.0,General,24.0,1.0,1443.0,med
+1336-WWZIM,2024-02-23,Standard,2025-02-22,Yearly,Month-to-month,,,1599.66,2553,59,UPI,Yes,0,aarav,India,Delhi,Male,1998-05-06,Delhi,gmail.com,,0,,,,,885.0,med
+2928-SEWJE,2021-10-04,Standard,2022-10-04,Yearly,One year,,,1937.01,4512,67,UPI,Yes,0,neha,India,Delhi,Female,1976-01-23,Delhi,gmail.com,,0,,,,,1757.0,med
+6197-WVLII,2021-10-08,Premium,2022-10-08,Yearly,One year,,,411.99,4141,16,UPI,Yes,0,aarav,India,Rajasthan,Male,2000-09-01,Rajasthan,gmail.com,,0,,,,,1753.0,low
+9054-HLNQE,2022-01-18,Standard,2022-02-17,Monthly,One year,,,733.76,4559,11,UPI,Yes,0,aarav,India,Haryana,Male,1979-11-04,Haryana,gmail.com,,0,,,,,1651.0,low
+2556-EHBXZ,2023-03-15,Premium,2023-06-13,Quarterly,Two year,,,1283.48,3299,5,UPI,Yes,0,aarav,India,Maharashtra,Male,1972-06-10,Maharashtra,gmail.com,2026-05-07,0,4.0,General,24.0,1.0,1230.0,low
+3588-RNTOZ,2023-10-26,Basic,2024-10-25,Yearly,One year,,,405.83,1523,61,UPI,Yes,0,rohit,India,UP,Male,1980-08-22,UP,gmail.com,2026-08-17,0,2.0,General,24.0,1.0,1005.0,med
+7440-AOSUB,2021-08-23,Premium,2022-08-23,Yearly,Month-to-month,,,1960.61,2946,17,UPI,Yes,0,arjun,India,Haryana,Male,1987-05-14,Haryana,gmail.com,,0,,,,,1799.0,low
+6903-UHHXV,2019-11-18,Standard,2019-12-18,Monthly,Two year,,,984.16,309,22,UPI,Yes,0,nikhil,India,Tamil Nadu,Male,1973-09-22,Tamil Nadu,gmail.com,2024-02-20,0,5.0,General,24.0,1.0,2443.0,low
+5598-WQHYX,2019-10-02,Standard,2019-12-31,Quarterly,One year,,,1515.22,4915,37,UPI,Yes,0,pooja,India,Maharashtra,Female,1986-09-22,Maharashtra,gmail.com,,0,,,,,2490.0,low
+3091-UEWNI,2024-08-10,Basic,2025-08-10,Yearly,Month-to-month,2025-08-22,Moved,1593.14,920,94,UPI,Yes,1,meera,India,Karnataka,Female,1982-08-18,Karnataka,gmail.com,2024-04-11,0,1.0,General,24.0,1.0,377.0,high
+3642-EVKTZ,2025-01-03,Premium,2026-01-03,Yearly,Month-to-month,,,330.89,2316,24,UPI,Yes,0,sonia,India,Punjab,Female,1975-07-07,Punjab,gmail.com,2025-11-18,0,5.0,General,24.0,1.0,570.0,low
+5401-DMTFJ,2024-07-08,Standard,2025-07-08,Yearly,Month-to-month,2025-08-11,Price,703.73,407,85,UPI,Yes,1,nikhil,India,Haryana,Male,1996-05-12,Haryana,gmail.com,2024-09-07,0,5.0,General,24.0,1.0,399.0,high
+1944-ICKWK,2021-05-03,Standard,2021-08-01,Quarterly,Month-to-month,,,1752.0,3208,17,UPI,Yes,0,sonia,India,Punjab,Female,2004-02-21,Punjab,gmail.com,2026-06-20,0,3.0,General,24.0,1.0,1911.0,low
+8484-QKWKG,2023-07-05,Premium,2024-07-04,Yearly,Month-to-month,,,196.1,2495,25,UPI,Yes,0,aditya,India,Rajasthan,Male,1979-09-12,Rajasthan,gmail.com,,0,,,,,1118.0,low
+7814-NYLSQ,2023-11-10,Standard,2024-11-09,Yearly,Month-to-month,2024-12-23,Switched provider,1075.35,2593,93,UPI,Yes,1,ananya,India,Haryana,Female,1984-09-11,Haryana,gmail.com,2025-05-16,0,3.0,General,24.0,1.0,409.0,high
+6293-NFVYM,2023-01-09,Premium,2024-01-09,Yearly,Two year,,,1659.2,693,8,UPI,Yes,0,pooja,India,Rajasthan,Female,1984-12-22,Rajasthan,gmail.com,,0,,,,,1295.0,low
+1059-PBKRE,2022-01-22,Basic,2022-02-21,Monthly,Two year,,,1669.17,3649,19,UPI,Yes,0,rahul,India,Tamil Nadu,Male,1972-08-04,Tamil Nadu,gmail.com,2025-11-08,0,2.0,General,24.0,1.0,1647.0,low
+2354-RORSP,2021-04-11,Standard,2021-05-11,Monthly,One year,,,1307.96,3092,72,UPI,Yes,0,pooja,India,Punjab,Female,1972-05-04,Punjab,gmail.com,,0,,,,,1933.0,high
+5073-ADPNQ,2022-02-23,Basic,2022-03-25,Monthly,Month-to-month,,,1280.15,1231,44,UPI,Yes,0,neha,India,Tamil Nadu,Female,2004-09-10,Tamil Nadu,gmail.com,2026-11-28,0,5.0,General,24.0,1.0,1615.0,low
+3967-IVOQH,2020-10-03,Standard,2020-11-02,Monthly,Two year,2020-12-18,Price,1297.09,972,87,UPI,Yes,1,ananya,India,Haryana,Female,1989-04-06,Haryana,gmail.com,,0,,,,,76.0,high
+5017-LANKQ,2021-05-20,Premium,2021-08-18,Quarterly,One year,,,761.45,575,48,UPI,Yes,0,arjun,India,Delhi,Male,1994-06-22,Delhi,gmail.com,,0,,,,,1894.0,low
+2080-XHMKV,2021-02-27,Standard,2021-03-29,Monthly,Two year,2021-05-02,Price,453.27,1546,99,UPI,Yes,1,pooja,India,Rajasthan,Female,2003-11-16,Rajasthan,gmail.com,2024-07-24,0,2.0,General,24.0,1.0,64.0,high
+6794-TGTAB,2023-10-20,Standard,2024-10-19,Yearly,One year,,,905.11,4468,68,UPI,Yes,0,arjun,India,Rajasthan,Male,1983-12-08,Rajasthan,gmail.com,,0,,,,,1011.0,med
+2561-JRWIU,2019-08-26,Basic,2019-09-25,Monthly,One year,,,1499.18,624,62,UPI,Yes,0,aditi,India,Maharashtra,Female,1994-02-24,Maharashtra,gmail.com,,0,,,,,2527.0,med
+3455-FQNPN,2021-09-21,Premium,2021-10-21,Monthly,One year,,,685.39,1183,28,UPI,Yes,0,aditya,India,Punjab,Male,1970-07-26,Punjab,gmail.com,2025-08-04,0,4.0,General,24.0,1.0,1770.0,low
+6589-AVPUE,2021-04-28,Basic,2022-04-28,Yearly,Month-to-month,,,1394.92,2536,75,UPI,Yes,0,meera,India,Maharashtra,Female,1971-11-24,Maharashtra,gmail.com,2026-10-20,0,3.0,General,24.0,1.0,1916.0,high
+4159-XNPGT,2024-02-19,Standard,2025-02-18,Yearly,Two year,,,612.02,1356,7,UPI,Yes,0,rohit,India,Tamil Nadu,Male,1993-08-10,Tamil Nadu,gmail.com,,0,,,,,889.0,low
+2224-RMYQI,2022-05-04,Premium,2022-08-02,Quarterly,Month-to-month,,,509.9,4720,61,UPI,Yes,0,nikhil,India,Delhi,Male,1979-02-18,Delhi,gmail.com,2026-08-27,0,5.0,General,24.0,1.0,1545.0,med
+6749-RANVJ,2020-11-10,Standard,2020-12-10,Monthly,One year,2021-01-11,Price,1033.04,4337,92,UPI,Yes,1,kiran,India,Karnataka,Male,1985-07-02,Karnataka,gmail.com,2026-01-04,0,2.0,General,24.0,1.0,62.0,high
+9825-MRVNS,2024-07-10,Basic,2024-10-08,Quarterly,Two year,,,1515.23,4992,68,UPI,Yes,0,pooja,India,Karnataka,Female,1997-11-17,Karnataka,gmail.com,2026-06-22,0,3.0,General,24.0,1.0,747.0,med
+6925-YSRBY,2020-03-19,Basic,2021-03-19,Yearly,Month-to-month,,,1260.2,3192,75,UPI,Yes,0,arjun,India,Maharashtra,Male,1972-06-17,Maharashtra,gmail.com,,0,,,,,2321.0,high
+9025-VFINB,2020-10-14,Premium,2021-10-14,Yearly,Two year,,,1237.87,3302,22,UPI,Yes,0,sneha,India,Delhi,Female,1999-02-07,Delhi,gmail.com,,0,,,,,2112.0,low
+8750-ERYQO,2024-07-18,Basic,2024-10-16,Quarterly,Month-to-month,,,331.77,178,63,UPI,Yes,0,ananya,India,Delhi,Female,2003-09-16,Delhi,gmail.com,2026-02-15,0,5.0,General,24.0,1.0,739.0,med
+4113-YANSD,2019-04-01,Basic,2019-06-30,Quarterly,One year,2019-09-16,Moved,1868.7,204,80,UPI,Yes,1,pooja,India,Maharashtra,Female,1977-12-26,Maharashtra,gmail.com,2025-05-24,0,5.0,General,24.0,1.0,168.0,high
+1049-UNWUI,2020-05-21,Standard,2021-05-21,Yearly,Two year,,,952.85,2873,13,UPI,Yes,0,priya,India,Delhi,Female,1984-12-26,Delhi,gmail.com,,0,,,,,2258.0,low
+9551-OTDDQ,2020-02-28,Standard,2020-03-29,Monthly,Month-to-month,,,118.44,3627,69,UPI,Yes,0,neha,India,Tamil Nadu,Female,1983-02-07,Tamil Nadu,gmail.com,,0,,,,,2341.0,med
+9180-HAWDG,2025-02-24,Standard,2025-05-25,Quarterly,Two year,,,923.03,3654,54,UPI,Yes,0,rohit,India,Tamil Nadu,Male,1996-08-23,Tamil Nadu,gmail.com,,0,,,,,518.0,med
+1419-JERNF,2023-08-25,Premium,2023-09-24,Monthly,Two year,,,1949.03,1653,66,UPI,Yes,0,aarav,India,Tamil Nadu,Male,1996-05-22,Tamil Nadu,gmail.com,2024-09-02,0,5.0,General,24.0,1.0,1067.0,med
+7374-OCBHI,2024-06-13,Standard,2025-06-13,Yearly,Two year,,,583.24,1996,14,UPI,Yes,0,arjun,India,UP,Male,1975-03-08,UP,gmail.com,2025-10-04,0,5.0,General,24.0,1.0,774.0,low
+8237-GLQNW,2019-02-20,Basic,2020-02-20,Yearly,One year,2020-04-23,Service issue,195.72,275,98,UPI,Yes,1,nikhil,India,Haryana,Male,1971-08-17,Haryana,gmail.com,,0,,,,,428.0,high
+8570-HDMIQ,2020-09-09,Premium,2020-10-09,Monthly,One year,2020-11-11,Moved,324.69,3471,84,UPI,Yes,1,ananya,India,Haryana,Female,1973-01-23,Haryana,gmail.com,2024-11-01,0,2.0,General,24.0,1.0,63.0,high
+4153-YYOCB,2022-10-20,Basic,2023-01-18,Quarterly,Month-to-month,2023-03-26,Service issue,741.29,542,79,UPI,Yes,1,rahul,India,Tamil Nadu,Male,1988-03-04,Tamil Nadu,gmail.com,,0,,,,,157.0,high
+3793-TNHGD,2021-03-19,Basic,2021-04-18,Monthly,One year,,,943.79,3888,69,UPI,Yes,0,arjun,India,Karnataka,Male,2001-04-14,Karnataka,gmail.com,2026-04-07,0,2.0,General,24.0,1.0,1956.0,med
+1742-QBIMT,2021-03-03,Basic,2021-04-02,Monthly,Two year,,,1981.94,1433,70,UPI,Yes,0,sonia,India,Maharashtra,Female,1992-03-21,Maharashtra,gmail.com,,0,,,,,1972.0,high
+7074-ABXDS,2024-07-04,Basic,2025-07-04,Yearly,Two year,,,1846.36,2207,7,UPI,Yes,0,pooja,India,Haryana,Female,1970-06-15,Haryana,gmail.com,,0,,,,,753.0,low
+9650-RWURE,2021-06-25,Premium,2021-09-23,Quarterly,Two year,,,1562.86,1796,51,UPI,Yes,0,nikhil,India,Punjab,Male,2004-04-06,Punjab,gmail.com,,0,,,,,1858.0,med
+8433-ZYOFF,2024-02-28,Standard,2025-02-27,Yearly,One year,,,875.85,1190,20,UPI,Yes,0,priya,India,Punjab,Female,1987-08-18,Punjab,gmail.com,,0,,,,,880.0,low
+1329-DZOVS,2020-07-10,Standard,2020-10-08,Quarterly,Two year,2020-10-21,Price,816.43,4391,94,UPI,Yes,1,rahul,India,Haryana,Male,1983-02-16,Haryana,gmail.com,,0,,,,,103.0,high
+4401-FTXXJ,2024-06-23,Basic,2024-07-23,Monthly,One year,,,996.88,4367,21,UPI,Yes,0,aditi,India,UP,Female,1976-01-07,UP,gmail.com,,0,,,,,764.0,low
+2160-FEXBV,2024-08-19,Premium,2025-08-19,Yearly,Two year,,,986.71,3046,64,UPI,Yes,0,vivaan,India,Rajasthan,Male,1974-02-01,Rajasthan,gmail.com,2024-04-25,0,4.0,General,24.0,1.0,707.0,med
+9162-PMTRR,2025-09-09,Standard,2026-09-09,Yearly,One year,,,1889.03,2716,31,UPI,Yes,0,kiran,India,UP,Male,1993-06-03,UP,gmail.com,,0,,,,,321.0,low
+6193-KPNPR,2023-06-06,Standard,2023-09-04,Quarterly,Two year,,,1206.24,4926,71,UPI,Yes,0,priya,India,Tamil Nadu,Female,1972-01-19,Tamil Nadu,gmail.com,,0,,,,,1147.0,high
+6288-VTVCT,2025-08-13,Premium,2026-08-13,Yearly,Two year,,,1189.86,3478,70,UPI,Yes,0,nikhil,India,Haryana,Male,1972-12-16,Haryana,gmail.com,2024-08-15,0,2.0,General,24.0,1.0,348.0,high
+4131-GLWQX,2025-08-08,Basic,2026-08-08,Yearly,One year,,,1597.97,771,32,UPI,Yes,0,arjun,India,Haryana,Male,1976-12-06,Haryana,gmail.com,2025-08-20,0,4.0,General,24.0,1.0,353.0,low
+4410-HGXBX,2024-04-16,Basic,2024-05-16,Monthly,Month-to-month,,,479.69,267,31,UPI,Yes,0,vivaan,India,Delhi,Male,1995-08-27,Delhi,gmail.com,2024-01-01,0,5.0,General,24.0,1.0,832.0,low
+1085-NEOQS,2023-11-22,Basic,2023-12-22,Monthly,Two year,,,954.25,948,33,UPI,Yes,0,arjun,India,Rajasthan,Male,1976-05-16,Rajasthan,gmail.com,,0,,,,,978.0,low
+5010-ZRWZE,2024-11-15,Premium,2024-12-15,Monthly,One year,,,1942.96,3392,34,UPI,Yes,0,meera,India,Karnataka,Female,1975-08-07,Karnataka,gmail.com,,0,,,,,619.0,low
+8196-GPXEA,2021-09-24,Standard,2021-10-24,Monthly,Two year,2022-01-12,Service issue,1025.55,1301,87,UPI,Yes,1,ananya,India,Haryana,Female,2004-04-26,Haryana,gmail.com,2025-11-14,0,1.0,General,24.0,1.0,110.0,high
+4977-CIHPW,2021-05-17,Standard,2021-08-15,Quarterly,Month-to-month,,,1802.12,928,36,UPI,Yes,0,rahul,India,Delhi,Male,2001-03-23,Delhi,gmail.com,2025-04-07,0,5.0,General,24.0,1.0,1897.0,low
+9598-SCYPZ,2021-03-04,Standard,2021-06-02,Quarterly,Two year,2021-07-22,Moved,366.11,4064,95,UPI,Yes,1,aarav,India,Rajasthan,Male,1996-09-21,Rajasthan,gmail.com,,0,,,,,140.0,high
+5461-QFEUH,2025-12-28,Premium,2026-01-27,Monthly,Month-to-month,2026-04-09,Price,1774.58,3457,84,UPI,Yes,1,aarav,India,Punjab,Male,1970-02-13,Punjab,gmail.com,,0,,,,,102.0,high
+2657-GWXOZ,2023-11-09,Basic,2024-02-07,Quarterly,Two year,2024-05-09,Service issue,1200.22,4475,79,UPI,Yes,1,aditi,India,Delhi,Female,1984-07-20,Delhi,gmail.com,2026-06-02,0,5.0,General,24.0,1.0,182.0,high
+6864-JXUGK,2025-11-20,Premium,2026-02-18,Quarterly,Two year,,,1007.2,4233,46,UPI,Yes,0,vivaan,India,Delhi,Male,2000-05-05,Delhi,gmail.com,,0,,,,,249.0,low
+8682-NDWTS,2025-11-23,Basic,2026-11-23,Yearly,One year,,,1383.04,3908,5,UPI,Yes,0,ananya,India,UP,Female,1998-06-21,UP,gmail.com,,0,,,,,246.0,low
+5788-MACKP,2023-10-06,Standard,2024-01-04,Quarterly,Month-to-month,,,1781.31,4374,62,UPI,Yes,0,pooja,India,Tamil Nadu,Female,1984-12-23,Tamil Nadu,gmail.com,,0,,,,,1025.0,med
+3367-RUSOV,2022-03-04,Premium,2023-03-04,Yearly,Two year,2023-04-29,Moved,1918.42,2412,84,UPI,Yes,1,arjun,India,UP,Male,1983-10-19,UP,gmail.com,,0,,,,,421.0,high
+4980-KRAWY,2021-02-17,Basic,2021-05-18,Quarterly,Two year,,,1220.28,2528,6,UPI,Yes,0,aditi,India,Karnataka,Female,1971-08-10,Karnataka,gmail.com,2025-01-20,0,5.0,General,24.0,1.0,1986.0,low
+4684-NUTWX,2023-01-23,Basic,2023-04-23,Quarterly,Two year,,,452.64,4127,30,UPI,Yes,0,neha,India,UP,Female,1981-05-28,UP,gmail.com,2024-09-19,0,3.0,General,24.0,1.0,1281.0,low
+6047-YWKRK,2025-04-20,Basic,2026-04-20,Yearly,Month-to-month,2026-07-28,Switched provider,149.87,929,93,UPI,Yes,1,sneha,India,UP,Female,1989-03-19,UP,gmail.com,,0,,,,,464.0,high
+5267-AUEGV,2019-01-06,Standard,2019-04-06,Quarterly,One year,,,506.22,247,49,UPI,Yes,0,rahul,India,Maharashtra,Male,2001-04-08,Maharashtra,gmail.com,,0,,,,,2759.0,low
+7992-RZECS,2019-11-25,Premium,2019-12-25,Monthly,Two year,,,1774.92,965,32,UPI,Yes,0,kiran,India,Rajasthan,Male,1988-02-28,Rajasthan,gmail.com,,0,,,,,2436.0,low
+8948-ALYVB,2024-07-07,Standard,2025-07-07,Yearly,Month-to-month,,,124.9,4291,58,UPI,Yes,0,meera,India,Karnataka,Female,1986-03-13,Karnataka,gmail.com,,0,,,,,750.0,med
+6121-POULK,2022-03-10,Basic,2022-04-09,Monthly,One year,,,1759.52,520,73,UPI,Yes,0,nikhil,India,UP,Male,2002-11-04,UP,gmail.com,,0,,,,,1600.0,high
+5869-LWLOE,2025-06-19,Premium,2025-09-17,Quarterly,Month-to-month,2025-12-30,Switched provider,1457.52,3931,92,UPI,Yes,1,sonia,India,Rajasthan,Female,1971-09-06,Rajasthan,gmail.com,2026-07-11,0,4.0,General,24.0,1.0,194.0,high
+5179-XQTSF,2019-01-17,Basic,2019-02-16,Monthly,Two year,,,1687.91,4373,38,UPI,Yes,0,arjun,India,Haryana,Male,1991-09-22,Haryana,gmail.com,,0,,,,,2748.0,low
+5309-WYVDV,2025-11-26,Premium,2025-12-26,Monthly,One year,,,1577.55,3997,34,UPI,Yes,0,rahul,India,Maharashtra,Male,1981-01-20,Maharashtra,gmail.com,,0,,,,,243.0,low
+9098-VYLBA,2021-03-18,Standard,2021-06-16,Quarterly,Two year,,,126.12,1512,23,UPI,Yes,0,nikhil,India,UP,Male,1974-02-22,UP,gmail.com,,0,,,,,1957.0,low
+9228-VPIJM,2025-08-05,Standard,2025-11-03,Quarterly,Month-to-month,,,1463.94,716,75,UPI,Yes,0,aditya,India,Tamil Nadu,Male,1970-04-01,Tamil Nadu,gmail.com,,0,,,,,356.0,high
+1090-LQZTB,2023-10-22,Standard,2024-10-21,Yearly,Two year,,,1479.45,2154,12,UPI,Yes,0,priya,India,Maharashtra,Female,1994-01-27,Maharashtra,gmail.com,,0,,,,,1009.0,low
+4119-RBAYV,2021-01-22,Basic,2022-01-22,Yearly,Two year,,,1957.27,4806,60,UPI,Yes,0,priya,India,Delhi,Female,1975-12-28,Delhi,gmail.com,,0,,,,,2012.0,med
+9742-GGQWX,2019-07-07,Standard,2020-07-06,Yearly,Month-to-month,2020-08-05,Price,1394.51,1236,94,UPI,Yes,1,sneha,India,Delhi,Female,1988-12-09,Delhi,gmail.com,2026-11-28,0,1.0,General,24.0,1.0,395.0,high
+1282-WGKLM,2025-10-08,Premium,2025-11-07,Monthly,Two year,2026-02-14,Moved,644.47,4108,89,UPI,Yes,1,ananya,India,UP,Female,1974-01-04,UP,gmail.com,2026-08-21,0,2.0,General,24.0,1.0,129.0,high
+2455-ECNWO,2019-07-19,Premium,2019-10-17,Quarterly,Two year,2019-12-19,Service issue,1372.48,918,89,UPI,Yes,1,aditi,India,Tamil Nadu,Female,1991-09-05,Tamil Nadu,gmail.com,,0,,,,,153.0,high
+3774-ZOVLC,2025-11-25,Basic,2026-02-23,Quarterly,Two year,2026-04-29,Service issue,819.54,289,78,UPI,Yes,1,sonia,India,Karnataka,Female,1982-03-13,Karnataka,gmail.com,,0,,,,,155.0,high
+5651-RUFUC,2022-03-28,Basic,2023-03-28,Yearly,One year,2023-05-24,Service issue,1178.95,1801,96,UPI,Yes,1,vivaan,India,Haryana,Male,1979-05-02,Haryana,gmail.com,,0,,,,,422.0,high
+4658-PKGGM,2024-01-07,Standard,2024-04-06,Quarterly,One year,,,1586.89,4248,21,UPI,Yes,0,vivaan,India,Tamil Nadu,Male,1990-03-13,Tamil Nadu,gmail.com,,0,,,,,932.0,low
+2061-YWIBI,2024-09-15,Premium,2025-09-15,Yearly,Two year,,,634.07,905,26,UPI,Yes,0,sonia,India,Karnataka,Female,1988-07-05,Karnataka,gmail.com,2024-07-27,0,5.0,General,24.0,1.0,680.0,low
+7091-IZIYR,2025-03-09,Basic,2026-03-09,Yearly,Month-to-month,,,215.49,467,56,UPI,Yes,0,kiran,India,UP,Male,1998-08-10,UP,gmail.com,,0,,,,,505.0,med
+1263-SPRME,2019-10-18,Premium,2020-10-17,Yearly,One year,,,791.07,2744,67,UPI,Yes,0,pooja,India,Karnataka,Female,1985-04-06,Karnataka,gmail.com,,0,,,,,2474.0,med
+5351-KVUQR,2021-11-15,Basic,2022-11-15,Yearly,Month-to-month,2022-12-17,Service issue,704.73,1977,79,UPI,Yes,1,aditya,India,Maharashtra,Male,1999-03-03,Maharashtra,gmail.com,,0,,,,,397.0,high
+4123-DHUCU,2021-03-25,Standard,2021-04-24,Monthly,Month-to-month,,,170.07,2927,69,UPI,Yes,0,neha,India,Tamil Nadu,Female,2003-08-17,Tamil Nadu,gmail.com,2026-02-19,0,3.0,General,24.0,1.0,1950.0,med
+3431-PDOFJ,2022-02-14,Standard,2022-03-16,Monthly,One year,,,1602.58,4440,1,UPI,Yes,0,kiran,India,Haryana,Male,2000-12-22,Haryana,gmail.com,,0,,,,,1624.0,low
+6701-ICDUU,2019-02-03,Standard,2019-03-05,Monthly,One year,,,879.2,3996,27,UPI,Yes,0,meera,India,Haryana,Female,1990-12-16,Haryana,gmail.com,2024-09-18,0,4.0,General,24.0,1.0,2731.0,low
+1622-GTDHJ,2022-09-05,Standard,2022-12-04,Quarterly,Month-to-month,,,1484.11,185,23,UPI,Yes,0,aarav,India,Delhi,Male,2002-09-02,Delhi,gmail.com,,0,,,,,1421.0,low
+2371-HINIY,2021-08-15,Basic,2021-09-14,Monthly,Month-to-month,,,858.22,1090,16,UPI,Yes,0,pooja,India,UP,Female,2002-10-04,UP,gmail.com,2024-05-14,0,1.0,General,24.0,1.0,1807.0,low
+5987-EVHGY,2023-12-26,Standard,2024-01-25,Monthly,Two year,2024-02-25,Moved,523.67,2311,79,UPI,Yes,1,aditya,India,Maharashtra,Male,1980-12-05,Maharashtra,gmail.com,2026-09-16,0,3.0,General,24.0,1.0,61.0,high
+8410-IKBFW,2024-06-19,Standard,2025-06-19,Yearly,One year,,,202.95,398,61,UPI,Yes,0,arjun,India,Punjab,Male,2003-04-12,Punjab,gmail.com,,0,,,,,768.0,med
+6881-WEEEO,2025-04-01,Premium,2026-04-01,Yearly,Month-to-month,2026-05-26,Moved,440.25,1656,77,UPI,Yes,1,neha,India,Haryana,Female,1974-12-03,Haryana,gmail.com,2024-04-07,0,5.0,General,24.0,1.0,420.0,high
+9970-GLDLI,2019-12-06,Standard,2020-12-05,Yearly,Month-to-month,,,1896.9,3459,49,UPI,Yes,0,ananya,India,Maharashtra,Female,1996-09-03,Maharashtra,gmail.com,2026-07-10,0,5.0,General,24.0,1.0,2425.0,low
+2206-BXFAK,2021-12-18,Basic,2022-03-18,Quarterly,Two year,2022-05-29,Service issue,412.08,4411,83,UPI,Yes,1,aditya,India,Rajasthan,Male,1993-11-23,Rajasthan,gmail.com,2025-05-24,0,1.0,General,24.0,1.0,162.0,high
+1478-VKPNQ,2021-07-14,Premium,2021-10-12,Quarterly,One year,2022-01-05,Switched provider,1716.29,4095,83,UPI,Yes,1,sonia,India,Maharashtra,Female,1991-09-12,Maharashtra,gmail.com,2026-07-24,0,1.0,General,24.0,1.0,175.0,high
+6374-QTZGQ,2021-01-23,Standard,2021-02-22,Monthly,Two year,,,737.29,419,41,UPI,Yes,0,ananya,India,Maharashtra,Female,1973-09-14,Maharashtra,gmail.com,,0,,,,,2011.0,low
+4934-DIKQY,2023-02-26,Basic,2023-05-27,Quarterly,Two year,2023-07-22,Service issue,1394.38,839,87,UPI,Yes,1,sneha,India,Tamil Nadu,Female,1990-12-12,Tamil Nadu,gmail.com,2025-10-01,0,4.0,General,24.0,1.0,146.0,high
+2177-CCWDK,2025-10-16,Basic,2025-11-15,Monthly,Month-to-month,,,1446.78,1075,47,UPI,Yes,0,pooja,India,UP,Female,1991-06-23,UP,gmail.com,,0,,,,,284.0,low
+2797-QSOFX,2023-01-19,Premium,2023-02-18,Monthly,Month-to-month,,,1419.38,3056,16,UPI,Yes,0,sonia,India,Rajasthan,Female,1977-06-06,Rajasthan,gmail.com,2025-05-15,0,3.0,General,24.0,1.0,1285.0,low
+7871-LCIGX,2020-08-21,Standard,2021-08-21,Yearly,Month-to-month,,,1570.73,2609,7,UPI,Yes,0,kiran,India,Delhi,Male,1992-02-03,Delhi,gmail.com,,0,,,,,2166.0,low
+2328-LPFTJ,2020-05-10,Standard,2020-08-08,Quarterly,Two year,2020-09-23,Switched provider,1539.78,2573,79,UPI,Yes,1,nikhil,India,Punjab,Male,2001-04-04,Punjab,gmail.com,2024-11-05,0,3.0,General,24.0,1.0,136.0,high
+8514-VUGRB,2020-02-01,Premium,2021-01-31,Yearly,Month-to-month,2021-02-25,Switched provider,229.1,3040,81,UPI,Yes,1,nikhil,India,UP,Male,1992-11-13,UP,gmail.com,2025-04-03,0,3.0,General,24.0,1.0,390.0,high
+4710-PRPZH,2023-12-02,Premium,2024-01-01,Monthly,Month-to-month,2024-03-26,Service issue,106.57,2439,97,UPI,Yes,1,aditi,India,Rajasthan,Female,1994-02-27,Rajasthan,gmail.com,,0,,,,,115.0,high
+6718-TCCAE,2023-12-28,Standard,2024-03-27,Quarterly,Two year,,,607.15,1187,29,UPI,Yes,0,sneha,India,UP,Female,1979-05-11,UP,gmail.com,,0,,,,,942.0,low
+5190-CBVER,2023-03-01,Premium,2023-03-31,Monthly,One year,,,970.91,392,75,UPI,Yes,0,arjun,India,Karnataka,Male,1999-01-20,Karnataka,gmail.com,,0,,,,,1244.0,high
+8452-DAXKZ,2021-03-15,Standard,2021-04-14,Monthly,Two year,2021-05-21,Price,715.35,868,100,UPI,Yes,1,ananya,India,UP,Female,1972-02-11,UP,gmail.com,,0,,,,,67.0,high
+3848-ABTCK,2021-07-20,Standard,2021-08-19,Monthly,One year,,,1805.3,316,27,UPI,Yes,0,aarav,India,Maharashtra,Male,1974-03-26,Maharashtra,gmail.com,,0,,,,,1833.0,low
+4185-JSMAO,2023-10-03,Premium,2024-10-02,Yearly,Two year,,,1958.89,3204,53,UPI,Yes,0,aditya,India,Delhi,Male,1981-01-17,Delhi,gmail.com,2024-07-10,0,3.0,General,24.0,1.0,1028.0,med
+7933-HJAYN,2021-12-07,Basic,2022-01-06,Monthly,Month-to-month,,,477.61,2766,15,UPI,Yes,0,nikhil,India,Punjab,Male,1997-09-12,Punjab,gmail.com,,0,,,,,1693.0,low
+4575-BLKPV,2025-04-15,Basic,2025-05-15,Monthly,One year,,,523.23,482,66,UPI,Yes,0,sonia,India,Haryana,Female,1973-01-17,Haryana,gmail.com,2024-03-01,0,2.0,General,24.0,1.0,468.0,med
+5967-ONYOQ,2019-06-09,Standard,2019-07-09,Monthly,Month-to-month,,,1790.81,3555,25,UPI,Yes,0,kiran,India,Maharashtra,Male,1986-10-22,Maharashtra,gmail.com,,0,,,,,2605.0,low
+5855-JHFWZ,2019-04-22,Premium,2019-05-22,Monthly,Month-to-month,,,1308.91,3506,52,UPI,Yes,0,ananya,India,UP,Female,1981-07-15,UP,gmail.com,2026-01-25,0,1.0,General,24.0,1.0,2653.0,med
+7641-APIXR,2025-11-10,Premium,2026-02-08,Quarterly,Two year,,,874.02,1313,70,UPI,Yes,0,nikhil,India,Karnataka,Male,1986-06-20,Karnataka,gmail.com,,0,,,,,259.0,high
+7901-CDAJD,2024-07-15,Basic,2024-08-14,Monthly,Month-to-month,,,1218.22,1261,2,UPI,Yes,0,neha,India,Delhi,Female,1991-04-16,Delhi,gmail.com,,0,,,,,742.0,low
+2051-JVGOI,2022-04-24,Basic,2023-04-24,Yearly,Two year,,,267.75,3505,1,UPI,Yes,0,nikhil,India,UP,Male,1978-02-28,UP,gmail.com,2026-08-27,0,4.0,General,24.0,1.0,1555.0,low
+3872-VAFKV,2021-02-18,Basic,2022-02-18,Yearly,One year,,,1384.09,3471,47,UPI,Yes,0,aditya,India,Delhi,Male,1970-06-11,Delhi,gmail.com,2025-12-25,0,2.0,General,24.0,1.0,1985.0,low
+8669-NAIFL,2024-09-28,Standard,2025-09-28,Yearly,One year,,,502.8,4326,54,UPI,Yes,0,sonia,India,Maharashtra,Female,2003-03-08,Maharashtra,gmail.com,2026-08-06,0,5.0,General,24.0,1.0,667.0,med
+6726-HTLKA,2024-12-22,Standard,2025-03-22,Quarterly,Two year,,,1801.21,2975,65,UPI,Yes,0,priya,India,Karnataka,Female,1973-07-01,Karnataka,gmail.com,,0,,,,,582.0,med
+6372-BURXQ,2023-10-09,Standard,2024-10-08,Yearly,One year,,,1886.9,3629,59,UPI,Yes,0,priya,India,UP,Female,1976-09-05,UP,gmail.com,,0,,,,,1022.0,med
+4035-SNMYZ,2023-05-11,Standard,2023-06-10,Monthly,One year,,,1236.46,2664,19,UPI,Yes,0,aditya,India,Punjab,Male,2001-09-06,Punjab,gmail.com,,0,,,,,1173.0,low
+3788-UJSBO,2021-09-19,Premium,2021-12-18,Quarterly,Two year,,,371.64,1362,72,UPI,Yes,0,pooja,India,Maharashtra,Female,1975-05-14,Maharashtra,gmail.com,,0,,,,,1772.0,high
+5652-BXDVY,2024-01-26,Standard,2025-01-25,Yearly,One year,,,1385.48,1387,41,UPI,Yes,0,aditya,India,Delhi,Male,1974-10-28,Delhi,gmail.com,,0,,,,,913.0,low
+7267-XEFFK,2023-03-21,Basic,2023-06-19,Quarterly,One year,,,1472.7,2847,6,UPI,Yes,0,sonia,India,Karnataka,Female,1978-11-12,Karnataka,gmail.com,2024-02-27,0,2.0,General,24.0,1.0,1224.0,low
+9108-LFJEL,2019-12-12,Premium,2020-12-11,Yearly,Month-to-month,,,1877.65,4124,67,UPI,Yes,0,sonia,India,Punjab,Female,1977-02-09,Punjab,gmail.com,2026-12-14,0,1.0,General,24.0,1.0,2419.0,med
+3807-RZNES,2025-06-04,Basic,2025-07-04,Monthly,Two year,,,1066.37,2993,40,UPI,Yes,0,aditi,India,Haryana,Female,1994-01-28,Haryana,gmail.com,2025-04-25,0,3.0,General,24.0,1.0,418.0,low
+2850-VWKJD,2020-05-25,Basic,2020-06-24,Monthly,Month-to-month,,,1817.43,3524,4,UPI,Yes,0,ananya,India,Delhi,Female,1995-01-04,Delhi,gmail.com,,0,,,,,2254.0,low
+8963-FUTON,2025-01-20,Standard,2026-01-20,Yearly,One year,,,290.41,174,41,UPI,Yes,0,rohit,India,Karnataka,Male,1980-11-13,Karnataka,gmail.com,,0,,,,,553.0,low
+1469-CUTWN,2020-12-24,Premium,2021-12-24,Yearly,Two year,,,741.35,1981,68,UPI,Yes,0,sneha,India,UP,Female,1998-05-07,UP,gmail.com,2024-02-23,0,4.0,General,24.0,1.0,2041.0,med
+1928-ODDVQ,2024-07-17,Premium,2024-08-16,Monthly,One year,,,877.4,643,3,UPI,Yes,0,vivaan,India,Maharashtra,Male,1975-10-17,Maharashtra,gmail.com,,0,,,,,740.0,low
+9824-MUAVK,2025-03-10,Basic,2025-04-09,Monthly,Two year,,,668.16,2217,40,UPI,Yes,0,vivaan,India,Karnataka,Male,1978-02-13,Karnataka,gmail.com,2026-07-21,0,5.0,General,24.0,1.0,504.0,low
+4167-QFVCM,2020-06-28,Standard,2020-07-28,Monthly,Month-to-month,,,1576.39,2892,58,UPI,Yes,0,kiran,India,UP,Male,1976-06-20,UP,gmail.com,2025-12-14,0,5.0,General,24.0,1.0,2220.0,med
+7279-FRTRW,2020-07-19,Premium,2020-10-17,Quarterly,Month-to-month,,,969.4,2762,64,UPI,Yes,0,aditya,India,Rajasthan,Male,1971-06-08,Rajasthan,gmail.com,2026-12-27,0,4.0,General,24.0,1.0,2199.0,med
+3826-GRAZZ,2021-06-27,Standard,2021-09-25,Quarterly,Month-to-month,,,1829.92,4786,65,UPI,Yes,0,sonia,India,Rajasthan,Female,1975-03-23,Rajasthan,gmail.com,,0,,,,,1856.0,med
+5301-PWXRV,2019-04-14,Basic,2020-04-13,Yearly,Two year,,,1471.53,1713,11,UPI,Yes,0,nikhil,India,UP,Male,1988-12-06,UP,gmail.com,,0,,,,,2661.0,low
+2306-ZDWDH,2022-05-15,Basic,2022-08-13,Quarterly,Month-to-month,,,1483.94,1700,3,UPI,Yes,0,neha,India,Maharashtra,Female,1998-06-07,Maharashtra,gmail.com,2025-05-23,0,2.0,General,24.0,1.0,1534.0,low
+6785-OWOXM,2021-11-02,Premium,2022-11-02,Yearly,One year,,,735.5,376,31,UPI,Yes,0,kiran,India,UP,Male,2001-09-05,UP,gmail.com,2025-04-27,0,4.0,General,24.0,1.0,1728.0,low
+6835-NXHPA,2023-05-06,Premium,2023-08-04,Quarterly,Month-to-month,,,1733.05,2314,8,UPI,Yes,0,ananya,India,Rajasthan,Female,1995-02-20,Rajasthan,gmail.com,,0,,,,,1178.0,low
+8626-GHVGR,2025-08-20,Basic,2026-08-20,Yearly,One year,,,226.04,2773,24,UPI,Yes,0,meera,India,Tamil Nadu,Female,1988-12-28,Tamil Nadu,gmail.com,2025-02-07,0,3.0,General,24.0,1.0,341.0,low
+9581-AVSQO,2019-01-23,Basic,2020-01-23,Yearly,Two year,,,606.33,445,5,UPI,Yes,0,rohit,India,Maharashtra,Male,2002-11-10,Maharashtra,gmail.com,,0,,,,,2742.0,low
+7109-LAGZH,2021-12-05,Standard,2022-03-05,Quarterly,Month-to-month,2022-06-14,Moved,165.6,3498,93,UPI,Yes,1,sonia,India,Maharashtra,Female,1985-07-24,Maharashtra,gmail.com,,0,,,,,191.0,high
+9545-XHJDX,2022-12-03,Standard,2023-12-03,Yearly,Two year,2024-03-25,Moved,1522.66,2679,87,UPI,Yes,1,aarav,India,UP,Male,1978-04-10,UP,gmail.com,,0,,,,,478.0,high
+9052-FPVWE,2024-09-05,Premium,2025-09-05,Yearly,One year,,,1581.37,2919,29,UPI,Yes,0,priya,India,Rajasthan,Female,1992-03-24,Rajasthan,gmail.com,2025-10-21,0,5.0,General,24.0,1.0,690.0,low
+8240-WNKIU,2025-09-19,Premium,2025-10-19,Monthly,One year,,,681.84,2902,68,UPI,Yes,0,meera,India,UP,Female,2000-02-06,UP,gmail.com,2025-04-17,0,2.0,General,24.0,1.0,311.0,med
+5778-IDWSC,2025-06-10,Standard,2026-06-10,Yearly,Two year,,,841.05,4410,41,UPI,Yes,0,pooja,India,Karnataka,Female,1997-08-05,Karnataka,gmail.com,2026-09-28,0,2.0,General,24.0,1.0,412.0,low
+1681-MSKLF,2023-06-21,Basic,2023-09-19,Quarterly,Two year,,,669.0,1983,52,UPI,Yes,0,arjun,India,Tamil Nadu,Male,2003-08-26,Tamil Nadu,gmail.com,2024-04-18,0,3.0,General,24.0,1.0,1132.0,med
+4526-URDVG,2023-09-03,Standard,2023-12-02,Quarterly,Two year,,,130.1,4056,18,UPI,Yes,0,vivaan,India,Delhi,Male,1991-11-21,Delhi,gmail.com,,0,,,,,1058.0,low
+1442-NDSLY,2025-01-10,Standard,2026-01-10,Yearly,One year,,,1964.3,397,40,UPI,Yes,0,priya,India,Delhi,Female,1986-09-17,Delhi,gmail.com,2025-02-09,0,1.0,General,24.0,1.0,563.0,low
+7600-MRHQZ,2021-09-08,Premium,2021-12-07,Quarterly,Two year,,,238.76,3501,30,UPI,Yes,0,rohit,India,Delhi,Male,1970-08-11,Delhi,gmail.com,,0,,,,,1783.0,low
+9547-AJVDK,2023-03-22,Premium,2024-03-21,Yearly,Month-to-month,,,1982.18,2953,26,UPI,Yes,0,nikhil,India,Punjab,Male,1978-03-23,Punjab,gmail.com,2026-04-09,0,5.0,General,24.0,1.0,1223.0,low
+4200-YSEWL,2021-11-04,Basic,2022-11-04,Yearly,One year,2022-12-19,Service issue,1419.38,1867,80,UPI,Yes,1,priya,India,Delhi,Female,1978-03-17,Delhi,gmail.com,2024-12-02,0,5.0,General,24.0,1.0,410.0,high
+9992-NYMOF,2024-01-08,Standard,2025-01-07,Yearly,Month-to-month,,,1995.28,2512,37,UPI,Yes,0,rahul,India,UP,Male,1973-01-02,UP,gmail.com,,0,,,,,931.0,low
+5760-WRZRO,2024-01-05,Standard,2024-04-04,Quarterly,One year,,,1149.38,1691,9,UPI,Yes,0,priya,India,Delhi,Female,2003-01-15,Delhi,gmail.com,,0,,,,,934.0,low
+4646-QKCMT,2023-12-23,Basic,2024-03-22,Quarterly,One year,,,235.71,2592,27,UPI,Yes,0,ananya,India,Punjab,Female,1971-03-18,Punjab,gmail.com,2025-03-16,0,1.0,General,24.0,1.0,947.0,low
+9461-OAAZU,2021-08-03,Premium,2021-09-02,Monthly,Month-to-month,,,776.05,3311,56,UPI,Yes,0,priya,India,Maharashtra,Female,2002-06-26,Maharashtra,gmail.com,2025-01-20,0,4.0,General,24.0,1.0,1819.0,med
+3444-TOJIQ,2020-03-15,Premium,2020-06-13,Quarterly,One year,,,509.14,896,27,UPI,Yes,0,arjun,India,Rajasthan,Male,1974-04-24,Rajasthan,gmail.com,2024-04-19,0,1.0,General,24.0,1.0,2325.0,low
+7920-BEBFL,2024-07-23,Premium,2024-08-22,Monthly,Month-to-month,,,272.13,672,55,UPI,Yes,0,aditya,India,Tamil Nadu,Male,1999-09-13,Tamil Nadu,gmail.com,2026-03-02,0,1.0,General,24.0,1.0,734.0,med
+2463-JFYZJ,2019-09-08,Basic,2019-10-08,Monthly,Month-to-month,,,413.67,328,40,UPI,Yes,0,aarav,India,Maharashtra,Male,1976-04-21,Maharashtra,gmail.com,,0,,,,,2514.0,low
+5184-HPFLP,2023-02-21,Basic,2024-02-21,Yearly,One year,2024-05-23,Moved,415.83,1663,89,UPI,Yes,1,meera,India,Delhi,Female,1991-06-23,Delhi,gmail.com,2024-03-23,0,5.0,General,24.0,1.0,457.0,high
+7734-EBPAL,2025-02-20,Premium,2025-05-21,Quarterly,Month-to-month,2025-07-29,Price,1741.45,3787,94,UPI,Yes,1,ananya,India,Karnataka,Female,1976-01-21,Karnataka,gmail.com,,0,,,,,159.0,high
+8725-UWEWE,2021-03-24,Premium,2021-04-23,Monthly,One year,2021-07-12,Moved,1508.5,1718,95,UPI,Yes,1,nikhil,India,Delhi,Male,2004-10-24,Delhi,gmail.com,2024-07-23,0,1.0,General,24.0,1.0,110.0,high
+1622-EMOQI,2025-07-07,Standard,2025-08-06,Monthly,Two year,,,1546.13,1267,35,UPI,Yes,0,aditi,India,Punjab,Female,2003-04-13,Punjab,gmail.com,,0,,,,,385.0,low
+3970-ZQEKC,2021-09-24,Standard,2021-12-23,Quarterly,Month-to-month,,,1888.09,3876,57,UPI,Yes,0,neha,India,Maharashtra,Female,2003-08-22,Maharashtra,gmail.com,2026-06-11,0,3.0,General,24.0,1.0,1767.0,med
+8813-MOKHU,2019-12-11,Premium,2020-01-10,Monthly,Month-to-month,,,1133.6,4771,66,UPI,Yes,0,ananya,India,Haryana,Female,1991-08-16,Haryana,gmail.com,,0,,,,,2420.0,med
+5812-QGOIR,2024-03-20,Standard,2024-04-19,Monthly,Month-to-month,,,1745.09,3652,6,UPI,Yes,0,aarav,India,Tamil Nadu,Male,1980-04-20,Tamil Nadu,gmail.com,,0,,,,,859.0,low
+7308-UEVJQ,2024-11-19,Standard,2025-11-19,Yearly,One year,,,1917.01,510,33,UPI,Yes,0,pooja,India,Rajasthan,Female,1999-08-02,Rajasthan,gmail.com,,0,,,,,615.0,low
+7556-JCRMF,2019-01-13,Standard,2020-01-13,Yearly,Month-to-month,2020-01-18,Moved,313.88,2381,93,UPI,Yes,1,rohit,India,Tamil Nadu,Male,2003-08-28,Tamil Nadu,gmail.com,2025-07-18,0,1.0,General,24.0,1.0,370.0,high
+1085-MQNBB,2022-06-04,Basic,2022-09-02,Quarterly,One year,,,419.81,3429,55,UPI,Yes,0,aditi,India,UP,Female,1978-02-02,UP,gmail.com,,0,,,,,1514.0,med
+9746-TLZXT,2020-07-03,Basic,2020-10-01,Quarterly,One year,,,1991.02,364,53,UPI,Yes,0,arjun,India,Rajasthan,Male,1987-01-18,Rajasthan,gmail.com,,0,,,,,2215.0,med
+1365-LDJZZ,2019-04-15,Basic,2019-07-14,Quarterly,Two year,,,1751.22,1762,16,UPI,Yes,0,neha,India,Punjab,Female,1977-12-02,Punjab,gmail.com,2026-10-02,0,2.0,General,24.0,1.0,2660.0,low
+9485-VLHTV,2021-07-02,Basic,2021-09-30,Quarterly,Two year,,,753.05,1999,65,UPI,Yes,0,vivaan,India,Maharashtra,Male,1975-05-05,Maharashtra,gmail.com,2026-12-06,0,2.0,General,24.0,1.0,1851.0,med
+2853-XQFQW,2024-04-12,Premium,2025-04-12,Yearly,One year,2025-06-12,Price,1436.38,2952,90,UPI,Yes,1,aarav,India,UP,Male,1989-01-13,UP,gmail.com,,0,,,,,426.0,high
+4639-JOZHT,2019-09-17,Premium,2019-10-17,Monthly,Month-to-month,,,1717.42,2355,39,UPI,Yes,0,aditya,India,Maharashtra,Male,1996-04-28,Maharashtra,gmail.com,,0,,,,,2505.0,low
+2980-XCUTZ,2021-07-22,Standard,2021-08-21,Monthly,Two year,,,849.89,4133,51,UPI,Yes,0,sonia,India,Tamil Nadu,Female,1983-04-26,Tamil Nadu,gmail.com,2024-09-16,0,4.0,General,24.0,1.0,1831.0,med
+2878-VUBEU,2024-11-18,Premium,2024-12-18,Monthly,Month-to-month,2025-02-22,Price,703.93,3762,92,UPI,Yes,1,meera,India,Haryana,Female,1972-02-25,Haryana,gmail.com,2026-11-11,0,4.0,General,24.0,1.0,96.0,high
+1996-WFRYW,2024-01-11,Standard,2024-02-10,Monthly,Month-to-month,,,239.26,2973,11,UPI,Yes,0,priya,India,Maharashtra,Female,2001-10-18,Maharashtra,gmail.com,2025-07-10,0,4.0,General,24.0,1.0,928.0,low
+5789-VYWYH,2019-05-16,Basic,2019-08-14,Quarterly,Month-to-month,,,1111.59,2159,63,UPI,Yes,0,arjun,India,Karnataka,Male,1996-02-03,Karnataka,gmail.com,2025-04-04,0,1.0,General,24.0,1.0,2629.0,med
+6809-RLXRE,2021-09-01,Premium,2021-10-01,Monthly,One year,,,1543.71,2460,69,UPI,Yes,0,nikhil,India,Rajasthan,Male,1978-11-26,Rajasthan,gmail.com,,0,,,,,1790.0,med
+2242-PQSMF,2023-10-09,Standard,2024-01-07,Quarterly,Two year,,,1457.59,4182,61,UPI,Yes,0,aarav,India,Maharashtra,Male,1993-02-26,Maharashtra,gmail.com,,0,,,,,1022.0,med
+4776-IEINP,2022-06-15,Standard,2022-09-13,Quarterly,Two year,,,139.62,2945,49,UPI,Yes,0,rohit,India,Maharashtra,Male,1974-08-13,Maharashtra,gmail.com,,0,,,,,1503.0,low
+5415-IQHDK,2020-08-23,Premium,2020-09-22,Monthly,One year,,,1799.7,492,64,UPI,Yes,0,kiran,India,Delhi,Male,1970-01-21,Delhi,gmail.com,,0,,,,,2164.0,med
+1843-GZMPR,2020-06-14,Basic,2020-07-14,Monthly,Two year,2020-11-07,Price,1753.05,4958,96,UPI,Yes,1,neha,India,Maharashtra,Female,1997-09-26,Maharashtra,gmail.com,,0,,,,,146.0,high
+5762-GJXRC,2019-12-26,Premium,2020-03-25,Quarterly,Month-to-month,,,111.15,2253,71,UPI,Yes,0,rahul,India,UP,Male,2004-10-13,UP,gmail.com,2026-09-10,0,4.0,General,24.0,1.0,2405.0,high
+2429-VRSAE,2022-12-09,Basic,2023-03-09,Quarterly,One year,,,945.64,3725,34,UPI,Yes,0,vivaan,India,Haryana,Male,1979-06-24,Haryana,gmail.com,2025-06-25,0,4.0,General,24.0,1.0,1326.0,low
+8034-DFTPG,2024-07-17,Standard,2025-07-17,Yearly,Two year,,,1998.93,2810,7,UPI,Yes,0,vivaan,India,UP,Male,1979-12-21,UP,gmail.com,,0,,,,,740.0,low
+5131-HAFZV,2025-03-02,Standard,2025-04-01,Monthly,One year,,,1899.42,3755,16,UPI,Yes,0,ananya,India,Karnataka,Female,1974-12-02,Karnataka,gmail.com,,0,,,,,512.0,low
+9253-SMDDY,2023-06-03,Standard,2023-07-03,Monthly,One year,,,575.06,798,73,UPI,Yes,0,aarav,India,Haryana,Male,1983-10-11,Haryana,gmail.com,,0,,,,,1150.0,high
+7972-JNDNY,2024-03-17,Standard,2024-06-15,Quarterly,Two year,,,900.31,4223,18,UPI,Yes,0,rohit,India,Tamil Nadu,Male,1985-08-24,Tamil Nadu,gmail.com,,0,,,,,862.0,low
+8290-QUUHW,2024-04-03,Basic,2024-07-02,Quarterly,One year,,,304.36,4099,7,UPI,Yes,0,kiran,India,Karnataka,Male,1971-10-05,Karnataka,gmail.com,,0,,,,,845.0,low
+5994-CZNDA,2023-08-07,Basic,2024-08-06,Yearly,Two year,2024-11-23,Switched provider,659.12,4539,88,UPI,Yes,1,vivaan,India,Maharashtra,Male,1992-02-19,Maharashtra,gmail.com,,0,,,,,474.0,high
+2170-BHYSP,2024-12-16,Basic,2025-12-16,Yearly,One year,,,1826.33,850,42,UPI,Yes,0,ananya,India,Tamil Nadu,Female,1977-10-16,Tamil Nadu,gmail.com,,0,,,,,588.0,low
+9781-YGLEN,2019-07-21,Standard,2019-10-19,Quarterly,Month-to-month,,,1680.45,1664,19,UPI,Yes,0,sonia,India,UP,Female,1971-10-01,UP,gmail.com,,0,,,,,2563.0,low
+3748-USUQB,2024-10-27,Basic,2025-10-27,Yearly,One year,,,1506.71,1172,69,UPI,Yes,0,kiran,India,Delhi,Male,1979-03-27,Delhi,gmail.com,2024-03-20,0,1.0,General,24.0,1.0,638.0,med
+6557-KJEEV,2020-01-15,Premium,2020-02-14,Monthly,One year,,,1889.64,1701,5,UPI,Yes,0,vivaan,India,Haryana,Male,1986-09-27,Haryana,gmail.com,2024-06-06,0,3.0,General,24.0,1.0,2385.0,low
+7790-EPYZA,2025-12-07,Basic,2026-01-06,Monthly,Month-to-month,,,1171.85,353,5,UPI,Yes,0,aarav,India,Haryana,Male,1993-02-10,Haryana,gmail.com,,0,,,,,232.0,low
+1733-VJSRL,2024-04-14,Standard,2024-05-14,Monthly,Two year,,,211.47,1026,63,UPI,Yes,0,aditya,India,Haryana,Male,2002-07-13,Haryana,gmail.com,,0,,,,,834.0,med
+1467-ABVUY,2021-03-18,Premium,2021-04-17,Monthly,Two year,,,450.96,2359,36,UPI,Yes,0,sonia,India,Punjab,Female,1989-09-23,Punjab,gmail.com,,0,,,,,1957.0,low
+5474-AJEHV,2024-07-27,Standard,2024-08-26,Monthly,Month-to-month,,,1900.12,4266,58,UPI,Yes,0,vivaan,India,Rajasthan,Male,1987-07-20,Rajasthan,gmail.com,,0,,,,,730.0,med
+2570-YYLUD,2023-09-04,Premium,2023-10-04,Monthly,Two year,2023-10-06,Service issue,1683.16,1694,78,UPI,Yes,1,pooja,India,UP,Female,1995-11-15,UP,gmail.com,,0,,,,,32.0,high
+2785-SNVJL,2022-10-28,Standard,2022-11-27,Monthly,Month-to-month,,,362.42,3885,68,UPI,Yes,0,sonia,India,Karnataka,Female,1994-11-20,Karnataka,gmail.com,,0,,,,,1368.0,med
+6025-KSCDT,2021-01-13,Premium,2021-02-12,Monthly,Month-to-month,,,829.6,504,12,UPI,Yes,0,aditi,India,UP,Female,1991-04-13,UP,gmail.com,2024-08-23,0,5.0,General,24.0,1.0,2021.0,low
+2528-NZVFM,2022-11-21,Standard,2023-02-19,Quarterly,One year,2023-03-18,Service issue,247.78,595,87,UPI,Yes,1,sneha,India,Karnataka,Female,1996-02-17,Karnataka,gmail.com,,0,,,,,117.0,high
+6288-EAMKM,2024-06-08,Premium,2025-06-08,Yearly,One year,,,641.63,3028,44,UPI,Yes,0,sonia,India,Maharashtra,Female,1981-08-28,Maharashtra,gmail.com,2024-11-23,0,5.0,General,24.0,1.0,779.0,low
+9722-MBQDB,2021-07-03,Standard,2021-08-02,Monthly,One year,,,798.04,2409,31,UPI,Yes,0,ananya,India,UP,Female,1988-08-22,UP,gmail.com,,0,,,,,1850.0,low
+6548-QXZHE,2025-01-26,Basic,2025-02-25,Monthly,One year,,,735.02,1104,46,UPI,Yes,0,ananya,India,Rajasthan,Female,1978-08-04,Rajasthan,gmail.com,,0,,,,,547.0,low
+7450-DUDYR,2021-09-26,Standard,2021-12-25,Quarterly,Month-to-month,2022-01-07,Switched provider,269.52,4794,99,UPI,Yes,1,vivaan,India,Delhi,Male,1986-04-25,Delhi,gmail.com,2026-09-12,0,3.0,General,24.0,1.0,103.0,high
+7480-WQPZF,2025-04-14,Standard,2025-07-13,Quarterly,One year,,,1768.3,4800,4,UPI,Yes,0,nikhil,India,Punjab,Male,1992-05-20,Punjab,gmail.com,2024-08-26,0,2.0,General,24.0,1.0,469.0,low
+7001-CLGEZ,2023-07-13,Premium,2023-08-12,Monthly,One year,,,1499.89,4850,31,UPI,Yes,0,rahul,India,Rajasthan,Male,1999-02-03,Rajasthan,gmail.com,,0,,,,,1110.0,low
+3367-DICMU,2025-10-25,Basic,2026-10-25,Yearly,Month-to-month,,,412.59,1962,24,UPI,Yes,0,rohit,India,Delhi,Male,1976-09-14,Delhi,gmail.com,2026-04-16,0,4.0,General,24.0,1.0,275.0,low
+6254-FBSMF,2019-07-26,Basic,2019-10-24,Quarterly,Month-to-month,,,1867.25,3114,65,UPI,Yes,0,aarav,India,Delhi,Male,1979-12-13,Delhi,gmail.com,,0,,,,,2558.0,med
+6358-DMXPW,2023-07-08,Premium,2023-10-06,Quarterly,Month-to-month,2023-11-12,Moved,674.87,4198,85,UPI,Yes,1,neha,India,UP,Female,1997-06-07,UP,gmail.com,,0,,,,,127.0,high
+2835-RPVWY,2021-04-24,Basic,2021-05-24,Monthly,One year,,,1198.44,4967,47,UPI,Yes,0,sonia,India,UP,Female,1994-03-04,UP,gmail.com,2026-12-25,0,2.0,General,24.0,1.0,1920.0,low
+7878-GAZLD,2025-06-17,Basic,2025-07-17,Monthly,One year,,,1647.66,372,73,UPI,Yes,0,aditi,India,UP,Female,1977-04-25,UP,gmail.com,2024-06-16,0,2.0,General,24.0,1.0,405.0,high
+2659-AEBIV,2019-09-18,Basic,2019-12-17,Quarterly,Month-to-month,2020-03-28,Service issue,1395.53,415,92,UPI,Yes,1,sonia,India,Maharashtra,Female,1995-10-06,Maharashtra,gmail.com,,0,,,,,192.0,high
+6738-BUTXJ,2024-12-21,Basic,2025-03-21,Quarterly,One year,,,1122.53,3431,43,UPI,Yes,0,ananya,India,Punjab,Female,1989-08-21,Punjab,gmail.com,,0,,,,,583.0,low
+8886-BHRZI,2023-08-12,Premium,2023-11-10,Quarterly,Two year,,,1287.41,4098,26,UPI,Yes,0,nikhil,India,Karnataka,Male,1990-03-27,Karnataka,gmail.com,,0,,,,,1080.0,low
+3402-NRUFR,2023-05-22,Basic,2023-06-21,Monthly,Two year,2023-10-02,Service issue,1222.7,4593,93,UPI,Yes,1,aarav,India,Rajasthan,Male,1990-09-18,Rajasthan,gmail.com,,0,,,,,133.0,high
+7180-VMHJW,2022-11-21,Standard,2022-12-21,Monthly,One year,,,708.92,2673,40,UPI,Yes,0,vivaan,India,Haryana,Male,1995-04-25,Haryana,gmail.com,,0,,,,,1344.0,low
+1583-LDEOE,2024-01-10,Standard,2025-01-09,Yearly,Month-to-month,,,663.54,1778,53,UPI,Yes,0,sneha,India,Rajasthan,Female,2001-01-28,Rajasthan,gmail.com,,0,,,,,929.0,med
+1597-YDRTY,2020-07-05,Basic,2020-08-04,Monthly,Two year,,,1488.1,3442,31,UPI,Yes,0,rahul,India,UP,Male,1983-05-02,UP,gmail.com,2025-12-21,0,3.0,General,24.0,1.0,2213.0,low
+8698-WFBIO,2021-08-11,Basic,2021-09-10,Monthly,Two year,,,1787.75,3204,42,UPI,Yes,0,vivaan,India,UP,Male,1973-04-16,UP,gmail.com,,0,,,,,1811.0,low
+2599-WRDJC,2025-06-13,Basic,2026-06-13,Yearly,One year,,,947.91,172,54,UPI,Yes,0,neha,India,Maharashtra,Female,1984-09-21,Maharashtra,gmail.com,2025-08-12,0,1.0,General,24.0,1.0,409.0,med
+8255-MDMAW,2022-11-24,Premium,2023-02-22,Quarterly,One year,,,103.08,2436,11,UPI,Yes,0,ananya,India,Rajasthan,Female,2001-02-28,Rajasthan,gmail.com,,0,,,,,1341.0,low
+4193-WPFFB,2023-12-26,Premium,2024-01-25,Monthly,Two year,,,168.26,1696,46,UPI,Yes,0,aditi,India,Haryana,Female,1990-09-28,Haryana,gmail.com,,0,,,,,944.0,low
+8255-RDFYL,2025-08-16,Basic,2025-11-14,Quarterly,Two year,,,426.8,1476,75,UPI,Yes,0,meera,India,Tamil Nadu,Female,1984-09-10,Tamil Nadu,gmail.com,,0,,,,,345.0,high
+4230-QEYTF,2022-11-05,Premium,2022-12-05,Monthly,Two year,,,1671.79,3063,67,UPI,Yes,0,priya,India,Maharashtra,Female,1992-02-01,Maharashtra,gmail.com,2026-06-16,0,4.0,General,24.0,1.0,1360.0,med
+2339-AOAZC,2024-07-09,Standard,2024-10-07,Quarterly,Two year,,,610.23,823,72,UPI,Yes,0,ananya,India,Karnataka,Female,1982-06-17,Karnataka,gmail.com,2024-03-07,0,5.0,General,24.0,1.0,748.0,high
+4837-PMYBS,2019-12-18,Premium,2020-03-17,Quarterly,One year,,,564.19,2337,39,UPI,Yes,0,rohit,India,UP,Male,1982-06-14,UP,gmail.com,,0,,,,,2413.0,low
+1858-XGVNF,2025-09-20,Basic,2025-10-20,Monthly,Two year,2025-12-27,Service issue,1911.21,2427,96,UPI,Yes,1,sneha,India,Delhi,Female,1987-12-16,Delhi,gmail.com,,0,,,,,98.0,high
+3485-YAGAW,2024-11-04,Standard,2025-11-04,Yearly,Month-to-month,,,1531.24,639,13,UPI,Yes,0,arjun,India,Maharashtra,Male,1974-10-04,Maharashtra,gmail.com,2025-12-11,0,2.0,General,24.0,1.0,630.0,low
+1812-ZNRVD,2020-06-01,Premium,2020-08-30,Quarterly,Month-to-month,,,1504.36,337,66,UPI,Yes,0,rahul,India,Maharashtra,Male,1970-12-22,Maharashtra,gmail.com,,0,,,,,2247.0,med
+1397-JECFY,2024-04-23,Basic,2025-04-23,Yearly,One year,,,104.11,4395,38,UPI,Yes,0,vivaan,India,UP,Male,1975-10-14,UP,gmail.com,,0,,,,,825.0,low
+9034-YZTFP,2025-02-08,Basic,2026-02-08,Yearly,Two year,,,1239.13,3707,66,UPI,Yes,0,aarav,India,Maharashtra,Male,1974-12-10,Maharashtra,gmail.com,,0,,,,,534.0,med
+5416-KRIKT,2023-12-17,Basic,2024-03-16,Quarterly,Month-to-month,,,1074.76,1817,43,UPI,Yes,0,aarav,India,Maharashtra,Male,1972-08-27,Maharashtra,gmail.com,,0,,,,,953.0,low
+9613-WBFQV,2022-03-01,Standard,2022-03-31,Monthly,One year,,,1738.77,2691,35,UPI,Yes,0,vivaan,India,UP,Male,2004-08-12,UP,gmail.com,,0,,,,,1609.0,low
+7699-GECDI,2019-08-23,Premium,2020-08-22,Yearly,One year,,,157.27,2416,35,UPI,Yes,0,nikhil,India,Tamil Nadu,Male,1982-02-13,Tamil Nadu,gmail.com,2026-11-07,0,1.0,General,24.0,1.0,2530.0,low
+3326-GIIIW,2019-11-26,Premium,2020-02-24,Quarterly,One year,,,432.66,4573,42,UPI,Yes,0,pooja,India,Tamil Nadu,Female,1978-08-28,Tamil Nadu,gmail.com,2024-02-12,0,2.0,General,24.0,1.0,2435.0,low
+1113-HLWCK,2023-02-09,Premium,2023-03-11,Monthly,Two year,,,788.19,4312,48,UPI,Yes,0,sneha,India,Rajasthan,Female,1976-12-27,Rajasthan,gmail.com,,0,,,,,1264.0,low
+5827-VZENP,2020-05-22,Premium,2020-06-21,Monthly,Two year,,,958.1,300,66,UPI,Yes,0,priya,India,Rajasthan,Female,2001-04-08,Rajasthan,gmail.com,2025-11-11,0,3.0,General,24.0,1.0,2257.0,med
+3203-BAYJF,2022-10-12,Basic,2023-10-12,Yearly,Month-to-month,,,498.25,1498,24,UPI,Yes,0,nikhil,India,Rajasthan,Male,1992-12-01,Rajasthan,gmail.com,2025-11-02,0,1.0,General,24.0,1.0,1384.0,low
+2255-SUXEI,2021-03-23,Standard,2021-04-22,Monthly,Month-to-month,,,142.31,3413,29,UPI,Yes,0,aditya,India,Rajasthan,Male,1979-04-01,Rajasthan,gmail.com,2025-03-25,0,3.0,General,24.0,1.0,1952.0,low
+7576-MTEJK,2021-03-05,Premium,2022-03-05,Yearly,Month-to-month,,,990.81,3154,58,UPI,Yes,0,nikhil,India,Haryana,Male,1974-05-12,Haryana,gmail.com,,0,,,,,1970.0,med
+8280-CXZZH,2025-05-15,Basic,2025-06-14,Monthly,One year,2025-07-15,Switched provider,132.6,185,87,UPI,Yes,1,ananya,India,Haryana,Female,1995-08-21,Haryana,gmail.com,2026-01-11,0,4.0,General,24.0,1.0,61.0,high
+6293-OJTVS,2020-09-10,Standard,2020-12-09,Quarterly,Month-to-month,,,178.84,4809,71,UPI,Yes,0,ananya,India,UP,Female,1978-04-17,UP,gmail.com,2025-11-28,0,1.0,General,24.0,1.0,2146.0,high
+9005-KAVWL,2019-08-13,Basic,2020-08-12,Yearly,Month-to-month,,,1016.43,1226,67,UPI,Yes,0,kiran,India,UP,Male,1991-05-06,UP,gmail.com,2025-04-09,0,2.0,General,24.0,1.0,2540.0,med
+7516-MBEFU,2021-07-04,Premium,2021-08-03,Monthly,One year,,,467.24,3004,56,UPI,Yes,0,aditi,India,Punjab,Female,1999-03-13,Punjab,gmail.com,,0,,,,,1849.0,med
+4878-DVWDG,2025-04-15,Premium,2026-04-15,Yearly,One year,,,1200.68,2939,5,UPI,Yes,0,aditya,India,Maharashtra,Male,2002-03-24,Maharashtra,gmail.com,2024-07-10,0,2.0,General,24.0,1.0,468.0,low
+2864-NSROS,2022-12-19,Premium,2023-03-19,Quarterly,Month-to-month,2023-04-28,Switched provider,515.15,1985,98,UPI,Yes,1,kiran,India,UP,Male,1971-06-06,UP,gmail.com,,0,,,,,130.0,high
+6717-POFIG,2023-05-19,Standard,2023-08-17,Quarterly,Two year,2023-09-30,Switched provider,1460.73,2239,95,UPI,Yes,1,nikhil,India,Delhi,Male,1971-11-07,Delhi,gmail.com,2026-01-14,0,1.0,General,24.0,1.0,134.0,high
+6281-TIJJN,2024-01-03,Standard,2025-01-02,Yearly,One year,,,1422.05,1989,21,UPI,Yes,0,rahul,India,Karnataka,Male,1977-01-15,Karnataka,gmail.com,,0,,,,,936.0,low
+1378-GZKCY,2021-12-06,Standard,2022-03-06,Quarterly,Month-to-month,,,1057.56,4270,18,UPI,Yes,0,neha,India,Tamil Nadu,Female,1989-11-15,Tamil Nadu,gmail.com,2026-04-20,0,4.0,General,24.0,1.0,1694.0,low
+9898-TRLCI,2019-03-06,Basic,2020-03-05,Yearly,Month-to-month,,,786.16,936,59,UPI,Yes,0,rahul,India,Punjab,Male,1970-01-04,Punjab,gmail.com,2024-04-23,0,1.0,General,24.0,1.0,2700.0,med
+2229-FZRWH,2023-01-19,Basic,2024-01-19,Yearly,Two year,,,1147.33,1223,38,UPI,Yes,0,nikhil,India,Punjab,Male,1973-07-12,Punjab,gmail.com,,0,,,,,1285.0,low
+8130-RXQKW,2021-08-03,Premium,2021-09-02,Monthly,One year,2021-10-07,Price,939.31,4385,98,UPI,Yes,1,aditi,India,Delhi,Female,1971-03-28,Delhi,gmail.com,,0,,,,,65.0,high
+8693-GDESK,2023-02-13,Basic,2024-02-13,Yearly,One year,,,1865.67,3568,61,UPI,Yes,0,pooja,India,Rajasthan,Female,1976-06-22,Rajasthan,gmail.com,2024-03-12,0,3.0,General,24.0,1.0,1260.0,med
+1003-LUQXL,2020-08-26,Standard,2020-09-25,Monthly,Month-to-month,,,1348.71,3910,40,UPI,Yes,0,aarav,India,Rajasthan,Male,1978-05-11,Rajasthan,gmail.com,,0,,,,,2161.0,low
+8900-AAXGG,2020-03-01,Basic,2020-03-31,Monthly,One year,,,1560.9,3151,26,UPI,Yes,0,rohit,India,Punjab,Male,1994-08-14,Punjab,gmail.com,2024-02-21,0,3.0,General,24.0,1.0,2339.0,low
+5076-KRHMG,2021-08-02,Basic,2021-10-31,Quarterly,Two year,,,861.8,4287,3,UPI,Yes,0,vivaan,India,Tamil Nadu,Male,1997-07-20,Tamil Nadu,gmail.com,,0,,,,,1820.0,low
+5474-KELAB,2025-10-07,Premium,2026-01-05,Quarterly,Two year,,,1386.42,3230,71,UPI,Yes,0,aditi,India,Punjab,Female,1995-06-26,Punjab,gmail.com,2024-04-17,0,2.0,General,24.0,1.0,293.0,high
+9861-OKYEF,2020-03-23,Standard,2020-06-21,Quarterly,Month-to-month,,,855.16,458,18,UPI,Yes,0,pooja,India,UP,Female,1973-05-07,UP,gmail.com,,0,,,,,2317.0,low
+6053-JZDUT,2021-06-10,Standard,2021-07-10,Monthly,Two year,,,1610.51,1822,67,UPI,Yes,0,vivaan,India,Tamil Nadu,Male,1997-11-05,Tamil Nadu,gmail.com,2026-03-01,0,2.0,General,24.0,1.0,1873.0,med
+3514-KRRJC,2025-01-25,Premium,2026-01-25,Yearly,Two year,,,1194.42,2242,27,UPI,Yes,0,aarav,India,Rajasthan,Male,1995-06-18,Rajasthan,gmail.com,,0,,,,,548.0,low
+3102-HACJD,2025-05-06,Standard,2026-05-06,Yearly,Two year,,,134.38,4186,23,UPI,Yes,0,vivaan,India,UP,Male,1977-02-22,UP,gmail.com,,0,,,,,447.0,low
+2324-OIEAT,2025-04-27,Premium,2026-04-27,Yearly,One year,2026-08-25,Service issue,1096.93,905,83,UPI,Yes,1,priya,India,Rajasthan,Female,1987-04-23,Rajasthan,gmail.com,2026-10-13,0,2.0,General,24.0,1.0,485.0,high
+3897-AUCIP,2023-11-28,Standard,2024-02-26,Quarterly,Month-to-month,,,1682.21,487,46,UPI,Yes,0,arjun,India,UP,Male,1993-12-20,UP,gmail.com,2024-02-08,0,5.0,General,24.0,1.0,972.0,low
+1710-NRUHK,2023-02-08,Premium,2023-05-09,Quarterly,One year,,,436.18,4543,20,UPI,Yes,0,aditya,India,Rajasthan,Male,1998-08-18,Rajasthan,gmail.com,2025-11-09,0,2.0,General,24.0,1.0,1265.0,low
+9523-KRILE,2025-11-09,Standard,2026-02-07,Quarterly,One year,,,1203.86,2194,12,UPI,Yes,0,rohit,India,Haryana,Male,2000-09-11,Haryana,gmail.com,2025-07-15,0,2.0,General,24.0,1.0,260.0,low
+9711-CLSJN,2023-12-26,Standard,2024-01-25,Monthly,Two year,,,446.62,4984,7,UPI,Yes,0,aarav,India,Tamil Nadu,Male,1997-09-10,Tamil Nadu,gmail.com,2026-05-20,0,1.0,General,24.0,1.0,944.0,low
+4942-XHRYG,2021-10-24,Basic,2022-01-22,Quarterly,Month-to-month,,,600.83,1389,35,UPI,Yes,0,arjun,India,Tamil Nadu,Male,2000-02-18,Tamil Nadu,gmail.com,2024-09-18,0,3.0,General,24.0,1.0,1737.0,low
+4290-EAJSG,2022-11-02,Standard,2023-01-31,Quarterly,Two year,,,1861.92,4390,15,UPI,Yes,0,priya,India,Delhi,Female,2000-03-18,Delhi,gmail.com,,0,,,,,1363.0,low
+2640-SBZVE,2021-10-09,Standard,2022-10-09,Yearly,Two year,,,1890.09,549,65,UPI,Yes,0,arjun,India,Tamil Nadu,Male,1988-07-24,Tamil Nadu,gmail.com,,0,,,,,1752.0,med
+8430-XDHIB,2020-11-15,Standard,2020-12-15,Monthly,Month-to-month,,,1905.17,671,53,UPI,Yes,0,meera,India,Rajasthan,Female,1975-08-11,Rajasthan,gmail.com,2025-05-14,0,4.0,General,24.0,1.0,2080.0,med
+8358-JXVWS,2023-12-05,Premium,2024-01-04,Monthly,Month-to-month,,,461.35,895,39,UPI,Yes,0,vivaan,India,Karnataka,Male,1979-02-08,Karnataka,gmail.com,2025-10-17,0,3.0,General,24.0,1.0,965.0,low
+1624-NEPXF,2019-06-19,Standard,2019-07-19,Monthly,Two year,,,1019.12,1560,61,UPI,Yes,0,neha,India,UP,Female,1990-04-27,UP,gmail.com,,0,,,,,2595.0,med
+6332-KBHDV,2020-12-27,Basic,2021-03-27,Quarterly,Two year,2021-05-28,Switched provider,798.38,1998,84,UPI,Yes,1,rohit,India,Karnataka,Male,1970-01-19,Karnataka,gmail.com,2025-01-05,0,2.0,General,24.0,1.0,152.0,high
+7897-BECKS,2023-03-26,Premium,2024-03-25,Yearly,One year,2024-04-09,Moved,868.63,2739,90,UPI,Yes,1,nikhil,India,Tamil Nadu,Male,1971-11-02,Tamil Nadu,gmail.com,,0,,,,,380.0,high
+9424-ENUJO,2020-01-02,Standard,2020-04-01,Quarterly,Two year,2020-07-28,Switched provider,1033.65,2175,78,UPI,Yes,1,aditi,India,UP,Female,1998-04-13,UP,gmail.com,2024-12-25,0,1.0,General,24.0,1.0,208.0,high
+2850-KNRMI,2019-11-13,Basic,2020-02-11,Quarterly,Two year,,,1956.92,2248,36,UPI,Yes,0,rohit,India,Punjab,Male,1983-06-05,Punjab,gmail.com,,0,,,,,2448.0,low
+8518-CQLID,2019-09-04,Basic,2020-09-03,Yearly,One year,,,1982.9,2751,22,UPI,Yes,0,aarav,India,Tamil Nadu,Male,1991-11-17,Tamil Nadu,gmail.com,,0,,,,,2518.0,low
+3829-KDGUY,2020-05-27,Standard,2020-06-26,Monthly,Month-to-month,,,428.72,4827,29,UPI,Yes,0,rohit,India,UP,Male,1987-04-21,UP,gmail.com,,0,,,,,2252.0,low
+1616-WXMRA,2024-09-18,Basic,2025-09-18,Yearly,Two year,,,1334.45,1336,48,UPI,Yes,0,neha,India,Rajasthan,Female,2001-08-27,Rajasthan,gmail.com,,0,,,,,677.0,low
+7403-KQPAH,2024-11-03,Standard,2025-02-01,Quarterly,Month-to-month,,,697.14,4781,32,UPI,Yes,0,pooja,India,Haryana,Female,1991-08-15,Haryana,gmail.com,,0,,,,,631.0,low
+4883-QZVHM,2024-06-03,Standard,2024-09-01,Quarterly,One year,2024-11-22,Price,1592.13,4400,79,UPI,Yes,1,vivaan,India,UP,Male,2002-05-07,UP,gmail.com,,0,,,,,172.0,high
+4678-NJCYW,2022-08-09,Premium,2022-09-08,Monthly,Month-to-month,2022-12-14,Price,1552.93,1490,82,UPI,Yes,1,kiran,India,Karnataka,Male,1982-09-01,Karnataka,gmail.com,2026-07-15,0,4.0,General,24.0,1.0,127.0,high
+6323-IPGWO,2021-01-13,Standard,2021-04-13,Quarterly,Two year,2021-06-23,Switched provider,1581.9,1755,84,UPI,Yes,1,aditi,India,Haryana,Female,1976-06-17,Haryana,gmail.com,,0,,,,,161.0,high
+3318-TTKRL,2023-11-12,Standard,2024-02-10,Quarterly,Two year,,,360.39,2260,39,UPI,Yes,0,neha,India,Tamil Nadu,Female,1992-12-04,Tamil Nadu,gmail.com,2024-12-25,0,1.0,General,24.0,1.0,988.0,low
+3719-UZYVP,2023-08-25,Basic,2024-08-24,Yearly,One year,,,1512.42,2520,65,UPI,Yes,0,rahul,India,Karnataka,Male,1982-01-26,Karnataka,gmail.com,2026-02-04,0,5.0,General,24.0,1.0,1067.0,med
+2398-OCYNZ,2020-11-12,Standard,2020-12-12,Monthly,Month-to-month,,,1032.51,643,28,UPI,Yes,0,rohit,India,Karnataka,Male,1994-02-23,Karnataka,gmail.com,2025-12-28,0,3.0,General,24.0,1.0,2083.0,low
+3170-DYZAN,2020-11-26,Premium,2020-12-26,Monthly,Month-to-month,2021-04-10,Moved,1728.7,1281,76,UPI,Yes,1,ananya,India,UP,Female,2000-08-05,UP,gmail.com,2024-02-18,0,2.0,General,24.0,1.0,135.0,high
+8079-TLMST,2025-12-03,Premium,2026-12-03,Yearly,Month-to-month,,,887.36,565,52,UPI,Yes,0,aditi,India,Delhi,Female,1973-06-11,Delhi,gmail.com,,0,,,,,236.0,med
+6115-DILTF,2020-05-22,Standard,2020-08-20,Quarterly,One year,,,1730.6,4590,25,UPI,Yes,0,aditi,India,Maharashtra,Female,1976-05-07,Maharashtra,gmail.com,,0,,,,,2257.0,low
+4226-VNSGO,2023-08-18,Standard,2023-09-17,Monthly,Month-to-month,,,1191.51,1850,73,UPI,Yes,0,meera,India,Punjab,Female,1996-11-03,Punjab,gmail.com,,0,,,,,1074.0,high
+9703-KEKWX,2019-01-21,Standard,2019-02-20,Monthly,One year,,,147.33,467,8,UPI,Yes,0,sonia,India,Delhi,Female,1989-04-15,Delhi,gmail.com,2025-05-24,0,2.0,General,24.0,1.0,2744.0,low
+8428-ZDWQN,2020-09-20,Premium,2020-10-20,Monthly,Month-to-month,,,1169.95,2886,44,UPI,Yes,0,priya,India,Tamil Nadu,Female,1995-10-27,Tamil Nadu,gmail.com,,0,,,,,2136.0,low
+1027-EUYHD,2019-02-28,Premium,2020-02-28,Yearly,Two year,,,355.69,742,67,UPI,Yes,0,aditya,India,UP,Male,2003-09-12,UP,gmail.com,2026-07-18,0,2.0,General,24.0,1.0,2706.0,med
+3877-AHQLC,2020-03-02,Standard,2020-04-01,Monthly,Two year,2020-04-22,Moved,286.9,1608,91,UPI,Yes,1,rohit,India,Karnataka,Male,1973-11-08,Karnataka,gmail.com,,0,,,,,51.0,high
+5770-WFVEA,2019-05-15,Basic,2020-05-14,Yearly,Two year,,,1653.12,3630,34,UPI,Yes,0,priya,India,UP,Female,2002-03-21,UP,gmail.com,2026-11-26,0,1.0,General,24.0,1.0,2630.0,low
+7531-PEHJT,2025-04-18,Standard,2026-04-18,Yearly,Two year,,,1616.67,2167,41,UPI,Yes,0,priya,India,Maharashtra,Female,1985-10-03,Maharashtra,gmail.com,2024-05-28,0,2.0,General,24.0,1.0,465.0,low
+3688-PQCBG,2025-09-05,Basic,2025-10-05,Monthly,One year,,,1906.16,255,27,UPI,Yes,0,arjun,India,Delhi,Male,2003-04-27,Delhi,gmail.com,,0,,,,,325.0,low
+4184-EEUKO,2020-10-16,Standard,2021-10-16,Yearly,Two year,2021-12-04,Price,1773.27,2666,91,UPI,Yes,1,sneha,India,Karnataka,Female,1987-03-15,Karnataka,gmail.com,,0,,,,,414.0,high
+3733-MDVCY,2019-01-27,Basic,2019-02-26,Monthly,Two year,2019-06-16,Moved,1615.42,4864,91,UPI,Yes,1,rahul,India,Punjab,Male,2004-05-04,Punjab,gmail.com,2024-02-09,0,5.0,General,24.0,1.0,140.0,high
+8282-TPJKH,2022-10-05,Premium,2023-10-05,Yearly,Two year,,,1045.93,981,24,UPI,Yes,0,aditi,India,Delhi,Female,1980-12-14,Delhi,gmail.com,2025-02-25,0,3.0,General,24.0,1.0,1391.0,low
+8104-IGKGY,2022-09-07,Basic,2023-09-07,Yearly,Two year,,,1252.71,1027,2,UPI,Yes,0,ananya,India,UP,Female,1981-06-12,UP,gmail.com,2024-07-14,0,2.0,General,24.0,1.0,1419.0,low
+7340-ZWXBY,2022-04-20,Premium,2023-04-20,Yearly,Two year,2023-07-15,Service issue,965.47,4314,90,UPI,Yes,1,aarav,India,Rajasthan,Male,1972-08-27,Rajasthan,gmail.com,,0,,,,,451.0,high
+1043-WVFCE,2024-05-03,Standard,2024-06-02,Monthly,Two year,,,1960.51,1374,43,UPI,Yes,0,rahul,India,Maharashtra,Male,1979-01-23,Maharashtra,gmail.com,2026-09-08,0,4.0,General,24.0,1.0,815.0,low
+9549-UQVKX,2024-07-26,Premium,2024-08-25,Monthly,Month-to-month,,,847.22,1490,61,UPI,Yes,0,kiran,India,UP,Male,1993-06-06,UP,gmail.com,,0,,,,,731.0,med
+8507-KUIZR,2019-10-05,Standard,2019-11-04,Monthly,Two year,,,1331.35,104,10,UPI,Yes,0,aarav,India,Haryana,Male,1989-06-27,Haryana,gmail.com,2026-03-11,0,4.0,General,24.0,1.0,2487.0,low
+2497-KYNKA,2022-01-27,Premium,2023-01-27,Yearly,Month-to-month,,,922.31,1264,35,UPI,Yes,0,rohit,India,Punjab,Male,1973-06-05,Punjab,gmail.com,,0,,,,,1642.0,low
+5050-HNPLP,2023-08-21,Basic,2023-09-20,Monthly,Month-to-month,,,1636.25,4855,27,UPI,Yes,0,aarav,India,Karnataka,Male,2003-01-26,Karnataka,gmail.com,,0,,,,,1071.0,low
+6693-SUJXI,2025-07-13,Basic,2025-08-12,Monthly,One year,,,1072.64,618,8,UPI,Yes,0,nikhil,India,Rajasthan,Male,2004-11-07,Rajasthan,gmail.com,2025-08-08,0,4.0,General,24.0,1.0,379.0,low
+2764-KLIOG,2020-09-24,Standard,2020-12-23,Quarterly,One year,2021-01-01,Moved,116.38,967,78,UPI,Yes,1,ananya,India,Rajasthan,Female,1973-10-15,Rajasthan,gmail.com,2024-11-03,0,3.0,General,24.0,1.0,99.0,high
+6806-MRVIU,2023-01-23,Basic,2024-01-23,Yearly,Two year,,,140.22,1772,73,UPI,Yes,0,arjun,India,Rajasthan,Male,2003-11-01,Rajasthan,gmail.com,2024-10-10,0,3.0,General,24.0,1.0,1281.0,high
+4536-OKUTN,2022-11-06,Standard,2023-02-04,Quarterly,One year,,,1429.72,3106,69,UPI,Yes,0,kiran,India,Delhi,Male,1997-06-12,Delhi,gmail.com,2024-08-25,0,4.0,General,24.0,1.0,1359.0,med
+8221-TWFBP,2025-09-01,Premium,2025-10-01,Monthly,Two year,,,1637.37,2073,17,UPI,Yes,0,nikhil,India,UP,Male,1972-05-18,UP,gmail.com,2026-06-03,0,4.0,General,24.0,1.0,329.0,low
+9756-SRNKA,2023-12-26,Basic,2024-01-25,Monthly,Two year,,,336.93,1094,48,UPI,Yes,0,aditya,India,Karnataka,Male,1976-01-17,Karnataka,gmail.com,,0,,,,,944.0,low
+6472-HUKSR,2019-12-23,Standard,2020-01-22,Monthly,Month-to-month,,,389.14,3274,62,UPI,Yes,0,meera,India,Delhi,Female,1985-01-13,Delhi,gmail.com,2025-05-23,0,3.0,General,24.0,1.0,2408.0,med
+3016-KPDMP,2023-04-28,Standard,2023-05-28,Monthly,Month-to-month,,,917.57,3676,57,UPI,Yes,0,rahul,India,Tamil Nadu,Male,1996-03-14,Tamil Nadu,gmail.com,,0,,,,,1186.0,med
+6020-QIINS,2020-08-15,Standard,2021-08-15,Yearly,Two year,2021-12-08,Service issue,615.58,4724,83,UPI,Yes,1,aditi,India,Tamil Nadu,Female,1970-11-19,Tamil Nadu,gmail.com,,0,,,,,480.0,high
+4521-MTVEZ,2020-02-08,Standard,2021-02-07,Yearly,Two year,,,528.99,482,15,UPI,Yes,0,ananya,India,Punjab,Female,1992-10-18,Punjab,gmail.com,,0,,,,,2361.0,low
+8642-MHITX,2022-06-15,Standard,2023-06-15,Yearly,One year,,,875.62,3235,42,UPI,Yes,0,neha,India,Maharashtra,Female,1974-07-05,Maharashtra,gmail.com,,0,,,,,1503.0,low
+8990-ILTWB,2022-02-25,Premium,2022-03-27,Monthly,Month-to-month,,,306.65,4466,14,UPI,Yes,0,pooja,India,Punjab,Female,1988-11-26,Punjab,gmail.com,,0,,,,,1613.0,low
+4502-OHMZT,2020-08-03,Premium,2020-09-02,Monthly,Two year,,,992.28,2754,17,UPI,Yes,0,neha,India,Karnataka,Female,1990-09-20,Karnataka,gmail.com,,0,,,,,2184.0,low
+9434-QVGJU,2022-10-18,Basic,2022-11-17,Monthly,Two year,2023-01-22,Service issue,520.84,799,94,UPI,Yes,1,aditya,India,Karnataka,Male,1990-05-20,Karnataka,gmail.com,2024-08-08,0,5.0,General,24.0,1.0,96.0,high
+9049-ZJJNH,2023-11-03,Basic,2023-12-03,Monthly,One year,2024-01-10,Price,1860.29,4472,80,UPI,Yes,1,neha,India,Karnataka,Female,1973-08-02,Karnataka,gmail.com,2026-11-22,0,2.0,General,24.0,1.0,68.0,high
+3518-DGSEL,2020-12-23,Standard,2021-12-23,Yearly,One year,,,452.37,658,72,UPI,Yes,0,vivaan,India,Rajasthan,Male,1979-06-15,Rajasthan,gmail.com,2025-09-28,0,1.0,General,24.0,1.0,2042.0,high
+6308-XXJXA,2019-01-27,Standard,2019-04-27,Quarterly,Month-to-month,,,1418.87,2677,26,UPI,Yes,0,meera,India,Maharashtra,Female,1997-02-09,Maharashtra,gmail.com,,0,,,,,2738.0,low
+3563-UJDLB,2021-08-19,Standard,2022-08-19,Yearly,Two year,,,143.43,1849,11,UPI,Yes,0,priya,India,Karnataka,Female,1979-05-10,Karnataka,gmail.com,2025-12-02,0,3.0,General,24.0,1.0,1803.0,low
+4274-YTLVT,2021-02-06,Premium,2022-02-06,Yearly,One year,2022-05-23,Moved,1291.3,2400,77,UPI,Yes,1,vivaan,India,Punjab,Male,2002-03-26,Punjab,gmail.com,,0,,,,,471.0,high
+1788-NEFRF,2020-07-04,Premium,2020-08-03,Monthly,Two year,,,1215.42,4075,56,UPI,Yes,0,meera,India,Tamil Nadu,Female,1973-09-28,Tamil Nadu,gmail.com,,0,,,,,2214.0,med
+3035-UKIZP,2020-01-12,Basic,2021-01-11,Yearly,Two year,,,1274.96,3530,22,UPI,Yes,0,rahul,India,Punjab,Male,1991-07-08,Punjab,gmail.com,,0,,,,,2388.0,low
+1280-QYVGN,2025-10-25,Basic,2026-10-25,Yearly,One year,2027-01-22,Moved,1476.09,4117,77,UPI,Yes,1,rohit,India,Punjab,Male,1988-10-17,Punjab,gmail.com,,0,,,,,454.0,high
+8023-RHYLD,2022-01-23,Standard,2022-04-23,Quarterly,Month-to-month,,,827.04,909,73,UPI,Yes,0,kiran,India,Maharashtra,Male,1999-02-23,Maharashtra,gmail.com,2026-07-25,0,3.0,General,24.0,1.0,1646.0,high
+6689-CCUAY,2023-07-01,Premium,2024-06-30,Yearly,Month-to-month,,,822.63,1345,34,UPI,Yes,0,kiran,India,Maharashtra,Male,2000-04-26,Maharashtra,gmail.com,2025-01-20,0,1.0,General,24.0,1.0,1122.0,low
+2639-KVDBK,2024-01-27,Premium,2025-01-26,Yearly,Two year,,,453.39,3280,53,UPI,Yes,0,ananya,India,UP,Female,1991-06-09,UP,gmail.com,,0,,,,,912.0,med
+4431-UBDNQ,2023-05-13,Standard,2023-06-12,Monthly,Month-to-month,2023-10-02,Switched provider,301.44,1757,92,UPI,Yes,1,aditi,India,Tamil Nadu,Female,1976-06-19,Tamil Nadu,gmail.com,2024-12-24,0,2.0,General,24.0,1.0,142.0,high
+2344-FPDSA,2022-03-04,Standard,2022-06-02,Quarterly,Month-to-month,,,193.14,3601,46,UPI,Yes,0,rahul,India,Karnataka,Male,1976-12-25,Karnataka,gmail.com,2026-07-23,0,4.0,General,24.0,1.0,1606.0,low
+3562-PHJQE,2024-03-13,Premium,2025-03-13,Yearly,Month-to-month,,,464.52,1000,15,UPI,Yes,0,sneha,India,Punjab,Female,1980-03-25,Punjab,gmail.com,,0,,,,,866.0,low
+5977-VEMTG,2023-11-26,Premium,2024-02-24,Quarterly,Month-to-month,2024-03-27,Service issue,250.39,4348,83,UPI,Yes,1,aarav,India,Karnataka,Male,1972-10-01,Karnataka,gmail.com,,0,,,,,122.0,high
+8759-LJKDV,2024-06-03,Basic,2024-07-03,Monthly,Month-to-month,,,139.5,242,16,UPI,Yes,0,arjun,India,Punjab,Male,1974-11-20,Punjab,gmail.com,,0,,,,,784.0,low
+5050-EBPOU,2022-06-20,Standard,2023-06-20,Yearly,One year,,,605.81,144,10,UPI,Yes,0,sonia,India,Tamil Nadu,Female,1975-08-04,Tamil Nadu,gmail.com,,0,,,,,1498.0,low
+7732-IVGRJ,2023-09-02,Standard,2024-09-01,Yearly,Month-to-month,2024-10-27,Service issue,1058.14,1943,97,UPI,Yes,1,sonia,India,Karnataka,Female,1998-02-10,Karnataka,gmail.com,,0,,,,,421.0,high
+7362-BHUHM,2025-05-24,Basic,2026-05-24,Yearly,One year,,,267.74,2337,24,UPI,Yes,0,arjun,India,Karnataka,Male,2003-12-24,Karnataka,gmail.com,,0,,,,,429.0,low
+6389-QJBCM,2023-02-14,Premium,2023-03-16,Monthly,One year,2023-04-07,Price,355.91,2007,96,UPI,Yes,1,pooja,India,Delhi,Female,1989-09-21,Delhi,gmail.com,,0,,,,,52.0,high
+8660-XIZLR,2023-12-08,Premium,2024-03-07,Quarterly,Two year,,,881.87,2772,47,UPI,Yes,0,meera,India,Maharashtra,Female,1996-04-23,Maharashtra,gmail.com,,0,,,,,962.0,low
+2592-FSQIJ,2019-07-27,Basic,2019-08-26,Monthly,One year,,,1942.31,2587,58,UPI,Yes,0,arjun,India,Delhi,Male,1992-08-11,Delhi,gmail.com,2024-01-07,0,3.0,General,24.0,1.0,2557.0,med
+3344-BNXJJ,2025-10-03,Basic,2025-11-02,Monthly,Two year,,,709.23,4097,48,UPI,Yes,0,kiran,India,UP,Male,2000-12-25,UP,gmail.com,2025-03-16,0,5.0,General,24.0,1.0,297.0,low
+7729-HVGUU,2024-09-05,Basic,2024-12-04,Quarterly,Two year,,,862.43,4996,2,UPI,Yes,0,priya,India,UP,Female,1983-05-08,UP,gmail.com,,0,,,,,690.0,low
+6548-VUYSP,2021-04-09,Premium,2021-07-08,Quarterly,Two year,2021-08-15,Moved,1103.18,2997,93,UPI,Yes,1,kiran,India,Karnataka,Male,2000-12-20,Karnataka,gmail.com,2025-06-04,0,2.0,General,24.0,1.0,128.0,high
+2723-ZJJXI,2019-11-18,Basic,2019-12-18,Monthly,Month-to-month,,,1261.47,615,61,UPI,Yes,0,aditi,India,Maharashtra,Female,2003-06-06,Maharashtra,gmail.com,2025-02-14,0,5.0,General,24.0,1.0,2443.0,med
+2737-RPIPC,2023-10-06,Standard,2024-01-04,Quarterly,One year,,,180.38,1180,33,UPI,Yes,0,ananya,India,Tamil Nadu,Female,1989-08-04,Tamil Nadu,gmail.com,,0,,,,,1025.0,low
+1986-ZIXPG,2023-01-13,Basic,2023-02-12,Monthly,One year,,,739.46,3091,7,UPI,Yes,0,sonia,India,Haryana,Female,2004-04-06,Haryana,gmail.com,2026-06-11,0,3.0,General,24.0,1.0,1291.0,low
+3276-WNWQO,2023-07-03,Premium,2023-08-02,Monthly,One year,,,819.84,112,23,UPI,Yes,0,priya,India,Haryana,Female,1976-02-26,Haryana,gmail.com,2025-02-13,0,5.0,General,24.0,1.0,1120.0,low
+3766-WLGAJ,2024-03-03,Standard,2025-03-03,Yearly,One year,,,1426.79,3995,55,UPI,Yes,0,rahul,India,Punjab,Male,1981-08-14,Punjab,gmail.com,,0,,,,,876.0,med
+6365-GKRBY,2022-01-10,Standard,2022-02-09,Monthly,Two year,2022-02-10,Service issue,340.63,3574,98,UPI,Yes,1,meera,India,Maharashtra,Female,1996-04-04,Maharashtra,gmail.com,,0,,,,,31.0,high
+6214-PMZQA,2019-03-26,Standard,2019-06-24,Quarterly,One year,,,850.68,820,75,UPI,Yes,0,pooja,India,Punjab,Female,2001-05-24,Punjab,gmail.com,2024-07-23,0,5.0,General,24.0,1.0,2680.0,high
+7603-MKFPZ,2022-02-19,Standard,2022-05-20,Quarterly,Month-to-month,,,659.91,4552,25,UPI,Yes,0,arjun,India,Haryana,Male,1988-02-16,Haryana,gmail.com,,0,,,,,1619.0,low
+3762-VIKKS,2022-07-19,Standard,2022-10-17,Quarterly,One year,,,1266.92,4131,36,UPI,Yes,0,vivaan,India,Delhi,Male,1972-03-28,Delhi,gmail.com,,0,,,,,1469.0,low
+2655-FXXKN,2023-11-04,Standard,2023-12-04,Monthly,One year,,,465.77,1886,54,UPI,Yes,0,neha,India,Delhi,Female,1977-12-02,Delhi,gmail.com,,0,,,,,996.0,med
+9396-QIVZX,2021-12-09,Standard,2022-01-08,Monthly,Two year,2022-02-09,Service issue,475.64,2339,84,UPI,Yes,1,aarav,India,Karnataka,Male,1987-03-16,Karnataka,gmail.com,,0,,,,,62.0,high
+6615-YLCRX,2025-02-23,Premium,2025-05-24,Quarterly,Month-to-month,2025-07-11,Moved,1090.43,4561,100,UPI,Yes,1,sonia,India,Tamil Nadu,Female,1994-09-22,Tamil Nadu,gmail.com,2026-07-09,0,2.0,General,24.0,1.0,138.0,high
+8090-SVGJT,2022-03-13,Premium,2023-03-13,Yearly,One year,2023-05-12,Service issue,1750.78,3006,84,UPI,Yes,1,sonia,India,Haryana,Female,1975-01-02,Haryana,gmail.com,2026-07-12,0,1.0,General,24.0,1.0,425.0,high
+6779-OXUEK,2024-02-10,Premium,2024-05-10,Quarterly,Two year,,,518.28,4654,27,UPI,Yes,0,kiran,India,Punjab,Male,1993-06-25,Punjab,gmail.com,2026-08-28,0,1.0,General,24.0,1.0,898.0,low
+6199-DIIKJ,2020-03-07,Basic,2021-03-07,Yearly,Month-to-month,,,293.55,3340,3,UPI,Yes,0,kiran,India,Rajasthan,Male,1984-06-25,Rajasthan,gmail.com,2026-03-08,0,1.0,General,24.0,1.0,2333.0,low
+9303-LGDAX,2021-07-08,Standard,2022-07-08,Yearly,One year,,,1780.01,4036,63,UPI,Yes,0,sneha,India,Tamil Nadu,Female,1986-02-19,Tamil Nadu,gmail.com,,0,,,,,1845.0,med
+2898-BFGJE,2022-07-26,Premium,2022-08-25,Monthly,One year,,,836.08,1369,12,UPI,Yes,0,vivaan,India,Tamil Nadu,Male,1971-08-07,Tamil Nadu,gmail.com,,0,,,,,1462.0,low
+6782-ZQBBB,2019-09-14,Basic,2020-09-13,Yearly,One year,,,1160.54,3798,69,UPI,Yes,0,nikhil,India,Karnataka,Male,1989-09-05,Karnataka,gmail.com,2025-07-13,0,3.0,General,24.0,1.0,2508.0,med
+4457-DKJAZ,2025-02-12,Premium,2025-05-13,Quarterly,One year,2025-06-15,Price,447.82,4782,76,UPI,Yes,1,meera,India,UP,Female,1986-10-27,UP,gmail.com,,0,,,,,123.0,high
+5859-CCCTD,2020-02-18,Standard,2021-02-17,Yearly,One year,2021-06-12,Price,669.61,3931,88,UPI,Yes,1,vivaan,India,Delhi,Male,1994-06-07,Delhi,gmail.com,,0,,,,,480.0,high
+8412-VWLME,2025-10-24,Premium,2026-01-22,Quarterly,One year,,,196.38,2167,2,UPI,Yes,0,rohit,India,Delhi,Male,1976-11-13,Delhi,gmail.com,2025-06-13,0,3.0,General,24.0,1.0,276.0,low
+2707-JNMRE,2019-11-10,Basic,2020-02-08,Quarterly,One year,,,746.29,2082,7,UPI,Yes,0,priya,India,UP,Female,2004-02-20,UP,gmail.com,,0,,,,,2451.0,low
+4910-OCVPF,2022-03-21,Premium,2022-04-20,Monthly,Two year,2022-08-03,Moved,772.41,2860,94,UPI,Yes,1,arjun,India,Delhi,Male,1990-02-09,Delhi,gmail.com,2026-08-16,0,4.0,General,24.0,1.0,135.0,high
+9434-ELFCA,2020-12-13,Standard,2021-01-12,Monthly,One year,,,1268.54,3334,60,UPI,Yes,0,aditi,India,Punjab,Female,1992-03-03,Punjab,gmail.com,2024-11-19,0,2.0,General,24.0,1.0,2052.0,med
+2381-SRRSC,2021-04-08,Premium,2021-07-07,Quarterly,Month-to-month,2021-10-26,Service issue,315.78,2314,84,UPI,Yes,1,meera,India,Tamil Nadu,Female,1997-01-27,Tamil Nadu,gmail.com,2025-11-01,0,3.0,General,24.0,1.0,201.0,high
+4456-KGBDI,2025-10-01,Standard,2025-12-30,Quarterly,Two year,,,1507.88,843,7,UPI,Yes,0,neha,India,UP,Female,1975-09-01,UP,gmail.com,2025-02-25,0,1.0,General,24.0,1.0,299.0,low
+6887-ZAECM,2024-08-18,Basic,2025-08-18,Yearly,One year,,,100.54,4848,30,UPI,Yes,0,meera,India,Delhi,Female,1988-09-02,Delhi,gmail.com,2025-01-09,0,4.0,General,24.0,1.0,708.0,low
+6396-VVRRG,2021-06-22,Basic,2022-06-22,Yearly,One year,2022-07-27,Switched provider,1319.7,3186,96,UPI,Yes,1,rahul,India,Rajasthan,Male,2001-05-18,Rajasthan,gmail.com,2024-09-26,0,3.0,General,24.0,1.0,400.0,high
+5970-BUJOJ,2024-02-27,Standard,2024-03-28,Monthly,One year,,,1437.68,3124,44,UPI,Yes,0,sneha,India,Karnataka,Female,1990-09-19,Karnataka,gmail.com,,0,,,,,881.0,low
+9972-ZDUQW,2024-03-09,Standard,2024-04-08,Monthly,Two year,,,876.43,281,53,UPI,Yes,0,sneha,India,UP,Female,1987-03-21,UP,gmail.com,,0,,,,,870.0,med
+2941-YPGMN,2025-10-14,Basic,2026-10-14,Yearly,One year,,,370.36,2516,55,UPI,Yes,0,priya,India,Delhi,Female,2001-05-28,Delhi,gmail.com,2025-10-27,0,3.0,General,24.0,1.0,286.0,med
+3636-RFCPI,2025-09-22,Basic,2025-10-22,Monthly,Two year,,,1346.3,3132,69,UPI,Yes,0,ananya,India,Maharashtra,Female,1989-06-21,Maharashtra,gmail.com,2026-03-03,0,1.0,General,24.0,1.0,308.0,med
+6133-DKKMF,2021-04-04,Basic,2021-05-04,Monthly,Two year,,,1532.59,1214,61,UPI,Yes,0,arjun,India,Punjab,Male,1990-05-16,Punjab,gmail.com,,0,,,,,1940.0,med
+3633-GFCMV,2025-01-26,Premium,2025-02-25,Monthly,One year,,,1824.6,1699,54,UPI,Yes,0,sonia,India,Haryana,Female,1987-04-03,Haryana,gmail.com,2026-03-01,0,4.0,General,24.0,1.0,547.0,med
+4244-XVGBH,2022-09-25,Standard,2022-10-25,Monthly,Month-to-month,2023-01-25,Service issue,590.48,4443,99,UPI,Yes,1,aarav,India,Delhi,Male,1993-11-07,Delhi,gmail.com,,0,,,,,122.0,high
+5206-WOPZE,2023-02-26,Standard,2023-03-28,Monthly,Month-to-month,2023-07-19,Moved,182.31,4794,100,UPI,Yes,1,rohit,India,Delhi,Male,1975-06-03,Delhi,gmail.com,,0,,,,,143.0,high
+1959-EAYDD,2023-01-01,Premium,2023-04-01,Quarterly,Month-to-month,,,546.08,3139,62,UPI,Yes,0,aditi,India,Karnataka,Female,1976-06-19,Karnataka,gmail.com,2024-02-04,0,4.0,General,24.0,1.0,1303.0,med
+1676-CQOSZ,2023-12-25,Standard,2024-01-24,Monthly,Two year,,,1377.59,2196,54,UPI,Yes,0,kiran,India,Rajasthan,Male,2003-05-07,Rajasthan,gmail.com,2024-05-03,0,2.0,General,24.0,1.0,945.0,med
+7288-HVXBN,2023-10-18,Basic,2024-10-17,Yearly,Month-to-month,2025-01-02,Service issue,1236.95,2962,98,UPI,Yes,1,nikhil,India,Rajasthan,Male,1975-09-02,Rajasthan,gmail.com,,0,,,,,442.0,high
+1247-IYMXV,2019-11-12,Premium,2020-11-11,Yearly,Month-to-month,,,1673.24,4774,3,UPI,Yes,0,aarav,India,Maharashtra,Male,1977-04-15,Maharashtra,gmail.com,2024-07-08,0,1.0,General,24.0,1.0,2449.0,low
+3328-XUCRG,2019-06-03,Premium,2020-06-02,Yearly,One year,,,1376.39,3553,21,UPI,Yes,0,aarav,India,UP,Male,2000-10-09,UP,gmail.com,,0,,,,,2611.0,low
+2903-VJTZQ,2022-03-24,Premium,2023-03-24,Yearly,Two year,,,1575.71,1767,74,UPI,Yes,0,arjun,India,Tamil Nadu,Male,1992-05-06,Tamil Nadu,gmail.com,2026-10-22,0,1.0,General,24.0,1.0,1586.0,high
+5327-VSZFV,2025-08-16,Standard,2025-11-14,Quarterly,Month-to-month,,,1622.64,2322,1,UPI,Yes,0,pooja,India,Delhi,Female,1979-03-02,Delhi,gmail.com,2025-11-24,0,2.0,General,24.0,1.0,345.0,low
+3421-UVVIE,2024-02-19,Basic,2024-05-19,Quarterly,Two year,2024-07-05,Price,786.52,944,92,UPI,Yes,1,rahul,India,Maharashtra,Male,1991-07-07,Maharashtra,gmail.com,,0,,,,,137.0,high
+7460-UNDHF,2020-02-23,Premium,2020-05-23,Quarterly,One year,,,797.03,3980,36,UPI,Yes,0,arjun,India,UP,Male,1990-11-20,UP,gmail.com,2024-08-02,0,1.0,General,24.0,1.0,2346.0,low
+4761-HORAC,2022-07-05,Premium,2023-07-05,Yearly,Two year,,,154.95,3314,30,UPI,Yes,0,sonia,India,Delhi,Female,1993-05-13,Delhi,gmail.com,2024-08-11,0,2.0,General,24.0,1.0,1483.0,low
+3681-HSZUY,2020-05-08,Standard,2020-06-07,Monthly,One year,,,1473.44,1114,2,UPI,Yes,0,aarav,India,Rajasthan,Male,1983-01-25,Rajasthan,gmail.com,2026-09-27,0,1.0,General,24.0,1.0,2271.0,low
+1610-LJFFA,2023-11-04,Basic,2023-12-04,Monthly,Month-to-month,2024-03-04,Switched provider,490.44,2410,76,UPI,Yes,1,rahul,India,Karnataka,Male,1979-09-19,Karnataka,gmail.com,,0,,,,,121.0,high
+9376-YNYSF,2024-08-09,Premium,2025-08-09,Yearly,Two year,,,1369.68,4779,69,UPI,Yes,0,rahul,India,Tamil Nadu,Male,1975-02-06,Tamil Nadu,gmail.com,2026-02-08,0,4.0,General,24.0,1.0,717.0,med
+3519-HSQDP,2022-08-06,Premium,2022-09-05,Monthly,One year,2023-01-03,Service issue,744.46,1175,98,UPI,Yes,1,pooja,India,Tamil Nadu,Female,1981-05-28,Tamil Nadu,gmail.com,,0,,,,,150.0,high
+2044-EVFEQ,2023-06-26,Basic,2023-09-24,Quarterly,One year,,,860.25,3019,9,UPI,Yes,0,vivaan,India,UP,Male,1987-12-16,UP,gmail.com,,0,,,,,1127.0,low
+1130-CBCDO,2019-07-07,Premium,2019-10-05,Quarterly,One year,,,1468.29,3443,10,UPI,Yes,0,priya,India,Delhi,Female,2001-05-19,Delhi,gmail.com,2026-05-14,0,1.0,General,24.0,1.0,2577.0,low
+2276-VAYZS,2023-11-01,Basic,2024-01-30,Quarterly,Two year,2024-05-24,Price,1521.65,1108,86,UPI,Yes,1,nikhil,India,UP,Male,1982-07-07,UP,gmail.com,2026-07-26,0,2.0,General,24.0,1.0,205.0,high
+9760-ZTYLR,2020-12-22,Premium,2021-12-22,Yearly,One year,,,103.04,389,28,UPI,Yes,0,neha,India,Delhi,Female,1976-05-27,Delhi,gmail.com,2024-10-28,0,2.0,General,24.0,1.0,2043.0,low
+3557-PEJVO,2025-08-26,Premium,2026-08-26,Yearly,One year,,,1367.4,4108,55,UPI,Yes,0,rahul,India,UP,Male,2001-10-24,UP,gmail.com,,0,,,,,335.0,med
+2467-BOILP,2020-11-09,Premium,2021-02-07,Quarterly,One year,2021-04-26,Switched provider,1252.73,244,89,UPI,Yes,1,sneha,India,Rajasthan,Female,1991-12-11,Rajasthan,gmail.com,2024-05-03,0,3.0,General,24.0,1.0,168.0,high
+9648-TYJOZ,2022-12-01,Basic,2022-12-31,Monthly,Two year,,,1871.14,3026,17,UPI,Yes,0,meera,India,Haryana,Female,1971-06-12,Haryana,gmail.com,2025-12-13,0,2.0,General,24.0,1.0,1334.0,low
+9882-MTUDN,2025-08-01,Basic,2025-08-31,Monthly,One year,,,1480.65,2462,71,UPI,Yes,0,nikhil,India,Maharashtra,Male,2001-05-19,Maharashtra,gmail.com,2025-12-02,0,4.0,General,24.0,1.0,360.0,high
+3757-KPIKC,2019-12-25,Basic,2020-01-24,Monthly,One year,,,1372.85,4329,13,UPI,Yes,0,aarav,India,Punjab,Male,1998-02-15,Punjab,gmail.com,,0,,,,,2406.0,low
+8599-SRHAU,2025-11-07,Premium,2025-12-07,Monthly,One year,2026-02-01,Service issue,1908.67,3571,96,UPI,Yes,1,aditya,India,Delhi,Male,1982-09-11,Delhi,gmail.com,,0,,,,,86.0,high
+6182-FKGGH,2021-11-07,Premium,2022-02-05,Quarterly,Two year,,,945.92,4512,56,UPI,Yes,0,rahul,India,Punjab,Male,1996-05-06,Punjab,gmail.com,2024-04-02,0,1.0,General,24.0,1.0,1723.0,med
+7028-PDGBL,2019-04-12,Standard,2019-07-11,Quarterly,Two year,2019-09-06,Switched provider,217.44,224,90,UPI,Yes,1,aditi,India,Haryana,Female,2000-09-13,Haryana,gmail.com,2025-04-13,0,1.0,General,24.0,1.0,147.0,high
+1819-GXHTX,2019-01-03,Premium,2019-02-02,Monthly,Month-to-month,,,436.35,2807,17,UPI,Yes,0,rahul,India,Karnataka,Male,1989-04-04,Karnataka,gmail.com,2024-08-19,0,4.0,General,24.0,1.0,2762.0,low
+9878-PVIKA,2019-08-06,Standard,2020-08-05,Yearly,Two year,,,768.56,3946,2,UPI,Yes,0,aditya,India,UP,Male,1986-10-02,UP,gmail.com,,0,,,,,2547.0,low
+5623-CXUHR,2021-09-22,Standard,2021-10-22,Monthly,Two year,,,846.71,4252,49,UPI,Yes,0,aarav,India,UP,Male,1984-05-12,UP,gmail.com,,0,,,,,1769.0,low
+9252-CCKYB,2020-08-23,Basic,2020-09-22,Monthly,One year,,,1146.48,681,33,UPI,Yes,0,sneha,India,Karnataka,Female,1973-04-18,Karnataka,gmail.com,,0,,,,,2164.0,low
+3790-GEXWC,2020-01-25,Basic,2020-04-24,Quarterly,Two year,,,820.32,1266,40,UPI,Yes,0,vivaan,India,Tamil Nadu,Male,2004-06-05,Tamil Nadu,gmail.com,2024-08-10,0,1.0,General,24.0,1.0,2375.0,low
+6332-WGFUZ,2021-08-09,Premium,2022-08-09,Yearly,Two year,,,207.68,3482,25,UPI,Yes,0,neha,India,Tamil Nadu,Female,1979-01-01,Tamil Nadu,gmail.com,,0,,,,,1813.0,low
+3707-AIZDO,2022-06-14,Premium,2022-09-12,Quarterly,Month-to-month,,,1593.65,770,69,UPI,Yes,0,neha,India,Tamil Nadu,Female,1990-09-28,Tamil Nadu,gmail.com,,0,,,,,1504.0,med
+6530-IDPUD,2023-01-21,Basic,2023-02-20,Monthly,Two year,,,1083.46,597,25,UPI,Yes,0,neha,India,Haryana,Female,1990-01-15,Haryana,gmail.com,,0,,,,,1283.0,low
+8085-QGZBX,2024-04-28,Premium,2025-04-28,Yearly,Month-to-month,,,1094.02,4296,35,UPI,Yes,0,aarav,India,UP,Male,1994-10-03,UP,gmail.com,2024-12-18,0,1.0,General,24.0,1.0,820.0,low
+4825-PYNVW,2019-10-12,Basic,2019-11-11,Monthly,Month-to-month,,,711.51,3897,18,UPI,Yes,0,aditya,India,Maharashtra,Male,1993-12-21,Maharashtra,gmail.com,2024-03-06,0,5.0,General,24.0,1.0,2480.0,low
+9833-YUPHF,2021-09-11,Basic,2021-10-11,Monthly,One year,,,583.67,2660,18,UPI,Yes,0,pooja,India,Maharashtra,Female,1977-11-25,Maharashtra,gmail.com,2026-09-02,0,4.0,General,24.0,1.0,1780.0,low
+3339-QWJBV,2021-11-26,Premium,2022-11-26,Yearly,Two year,2023-01-28,Service issue,1257.46,2863,100,UPI,Yes,1,aarav,India,Haryana,Male,1973-02-20,Haryana,gmail.com,2025-08-16,0,4.0,General,24.0,1.0,428.0,high
+3969-AZALO,2023-05-22,Basic,2024-05-21,Yearly,Month-to-month,2024-08-31,Moved,1568.17,4110,79,UPI,Yes,1,aditya,India,Punjab,Male,2002-08-09,Punjab,gmail.com,2024-01-18,0,4.0,General,24.0,1.0,467.0,high
+8564-ZFCXA,2025-10-26,Basic,2025-11-25,Monthly,One year,,,1624.22,910,44,UPI,Yes,0,nikhil,India,Tamil Nadu,Male,1973-01-01,Tamil Nadu,gmail.com,,0,,,,,274.0,low
+1204-BMUKM,2024-02-04,Premium,2024-05-04,Quarterly,Two year,2024-06-19,Service issue,1086.0,4788,79,UPI,Yes,1,aditi,India,Karnataka,Female,1977-12-08,Karnataka,gmail.com,,0,,,,,136.0,high
+9406-EPPCI,2024-02-15,Basic,2025-02-14,Yearly,Month-to-month,,,1425.11,3968,58,UPI,Yes,0,rahul,India,Haryana,Male,1979-04-18,Haryana,gmail.com,,0,,,,,893.0,med
+4410-QFBJJ,2023-11-23,Standard,2024-02-21,Quarterly,One year,2024-05-08,Price,770.11,3542,98,UPI,Yes,1,kiran,India,Karnataka,Male,1978-09-14,Karnataka,gmail.com,,0,,,,,167.0,high
+8835-QZSQS,2019-02-12,Premium,2019-05-13,Quarterly,Two year,,,1980.0,4081,42,UPI,Yes,0,vivaan,India,Rajasthan,Male,2004-02-16,Rajasthan,gmail.com,,0,,,,,2722.0,low
+7943-YYULJ,2020-05-04,Standard,2020-08-02,Quarterly,One year,2020-10-02,Moved,796.04,633,76,UPI,Yes,1,ananya,India,Delhi,Female,1989-10-18,Delhi,gmail.com,,0,,,,,151.0,high
+3433-BPCSI,2020-06-21,Premium,2020-09-19,Quarterly,Two year,,,1228.39,3241,73,UPI,Yes,0,aditya,India,Delhi,Male,1999-10-25,Delhi,gmail.com,,0,,,,,2227.0,high
+4870-OELFU,2019-03-17,Basic,2019-06-15,Quarterly,One year,,,1103.97,1557,11,UPI,Yes,0,kiran,India,UP,Male,1994-01-06,UP,gmail.com,2025-03-13,0,2.0,General,24.0,1.0,2689.0,low
+2800-MQZET,2023-01-28,Basic,2023-04-28,Quarterly,One year,,,1742.5,1344,35,UPI,Yes,0,kiran,India,Punjab,Male,1978-07-02,Punjab,gmail.com,,0,,,,,1276.0,low
+4167-UUCYY,2023-02-18,Standard,2023-05-19,Quarterly,One year,2023-09-05,Moved,1329.26,1678,90,UPI,Yes,1,pooja,India,Rajasthan,Female,1978-02-14,Rajasthan,gmail.com,2025-01-23,0,3.0,General,24.0,1.0,199.0,high
+6581-JVULW,2023-09-05,Standard,2024-09-04,Yearly,Month-to-month,,,1297.53,4677,30,UPI,Yes,0,sneha,India,Tamil Nadu,Female,2004-12-14,Tamil Nadu,gmail.com,,0,,,,,1056.0,low
+7865-XELZI,2021-07-24,Standard,2021-10-22,Quarterly,Month-to-month,,,406.14,483,31,UPI,Yes,0,priya,India,Maharashtra,Female,1994-03-01,Maharashtra,gmail.com,,0,,,,,1829.0,low
+4475-VMCUU,2024-05-19,Premium,2024-08-17,Quarterly,Month-to-month,,,815.5,4671,42,UPI,Yes,0,meera,India,Punjab,Female,2002-04-06,Punjab,gmail.com,2025-06-17,0,1.0,General,24.0,1.0,799.0,low
+8554-GTVSA,2025-06-19,Standard,2025-07-19,Monthly,Month-to-month,,,653.51,773,72,UPI,Yes,0,arjun,India,Haryana,Male,1990-03-06,Haryana,gmail.com,,0,,,,,403.0,high
+4215-UJIXE,2019-03-23,Standard,2019-04-22,Monthly,One year,2019-07-26,Price,1253.4,2713,98,UPI,Yes,1,rohit,India,Delhi,Male,2004-06-09,Delhi,gmail.com,2026-06-12,0,5.0,General,24.0,1.0,125.0,high
+4691-NHJUI,2023-02-08,Basic,2024-02-08,Yearly,Month-to-month,,,102.26,2325,73,UPI,Yes,0,sonia,India,UP,Female,2001-07-08,UP,gmail.com,2026-07-20,0,5.0,General,24.0,1.0,1265.0,high
+4133-NAFJQ,2025-07-16,Standard,2025-08-15,Monthly,Month-to-month,,,1711.27,556,19,UPI,Yes,0,sonia,India,Punjab,Female,2001-11-20,Punjab,gmail.com,,0,,,,,376.0,low
+4639-BLNES,2022-03-25,Premium,2023-03-25,Yearly,Two year,,,1011.66,274,70,UPI,Yes,0,nikhil,India,Punjab,Male,1982-02-26,Punjab,gmail.com,,0,,,,,1585.0,high
+9819-BEWZJ,2022-01-23,Basic,2022-02-22,Monthly,Month-to-month,,,1179.48,1525,26,UPI,Yes,0,rahul,India,Rajasthan,Male,2000-12-06,Rajasthan,gmail.com,2024-10-24,0,4.0,General,24.0,1.0,1646.0,low
+8989-MWYAQ,2024-08-05,Basic,2024-11-03,Quarterly,Two year,,,704.9,3568,62,UPI,Yes,0,aarav,India,UP,Male,1979-01-22,UP,gmail.com,2024-09-17,0,4.0,General,24.0,1.0,721.0,med
+1335-RXTZQ,2025-10-12,Basic,2025-11-11,Monthly,One year,,,163.48,3638,16,UPI,Yes,0,kiran,India,Karnataka,Male,2004-12-05,Karnataka,gmail.com,2024-09-13,0,1.0,General,24.0,1.0,288.0,low
+8575-JHIUK,2023-01-28,Premium,2024-01-28,Yearly,Month-to-month,2024-03-03,Service issue,1915.96,3275,79,UPI,Yes,1,aditya,India,Maharashtra,Male,1987-07-24,Maharashtra,gmail.com,,0,,,,,400.0,high
+6321-SVEYQ,2024-06-11,Basic,2024-07-11,Monthly,One year,,,102.24,3490,23,UPI,Yes,0,arjun,India,Rajasthan,Male,2002-11-15,Rajasthan,gmail.com,,0,,,,,776.0,low
+1324-XYRMA,2024-03-04,Premium,2025-03-04,Yearly,Two year,,,1598.45,2355,60,UPI,Yes,0,pooja,India,Karnataka,Female,1971-11-08,Karnataka,gmail.com,,0,,,,,875.0,med
+1139-IJEPC,2023-06-07,Premium,2024-06-06,Yearly,One year,,,453.31,3460,73,UPI,Yes,0,neha,India,Delhi,Female,1971-05-10,Delhi,gmail.com,,0,,,,,1146.0,high
+6621-OOOLR,2019-03-05,Basic,2020-03-04,Yearly,Month-to-month,,,1778.86,4618,8,UPI,Yes,0,rohit,India,Haryana,Male,1980-09-11,Haryana,gmail.com,2025-05-06,0,4.0,General,24.0,1.0,2701.0,low
+8634-CBVAI,2024-07-26,Basic,2025-07-26,Yearly,Two year,,,1981.0,1181,6,UPI,Yes,0,neha,India,UP,Female,2001-07-16,UP,gmail.com,2026-05-15,0,3.0,General,24.0,1.0,731.0,low
+6938-KHHPR,2019-11-05,Premium,2020-11-04,Yearly,Two year,,,875.38,3535,70,UPI,Yes,0,sneha,India,UP,Female,1986-01-03,UP,gmail.com,2026-10-08,0,3.0,General,24.0,1.0,2456.0,high
+4117-HXITI,2020-12-14,Basic,2021-03-14,Quarterly,One year,,,712.93,4848,61,UPI,Yes,0,arjun,India,Rajasthan,Male,1973-12-12,Rajasthan,gmail.com,,0,,,,,2051.0,med
+4183-CZSXG,2025-09-26,Basic,2026-09-26,Yearly,Two year,2026-10-07,Price,1752.13,4583,79,UPI,Yes,1,rahul,India,Karnataka,Male,1987-10-05,Karnataka,gmail.com,,0,,,,,376.0,high
+1090-CBKZK,2024-01-20,Basic,2024-02-19,Monthly,Month-to-month,,,1143.54,2924,13,UPI,Yes,0,meera,India,Rajasthan,Female,1991-06-23,Rajasthan,gmail.com,2026-05-03,0,1.0,General,24.0,1.0,919.0,low
+7278-RBBXD,2025-01-05,Premium,2025-02-04,Monthly,Two year,,,1144.36,3670,41,UPI,Yes,0,nikhil,India,Delhi,Male,2004-09-25,Delhi,gmail.com,2024-12-10,0,2.0,General,24.0,1.0,568.0,low
+1164-MKSNC,2021-07-18,Standard,2021-10-16,Quarterly,One year,,,1758.01,4146,43,UPI,Yes,0,aditya,India,Tamil Nadu,Male,1972-11-24,Tamil Nadu,gmail.com,2024-06-10,0,5.0,General,24.0,1.0,1835.0,low
+9658-FHZZI,2022-11-21,Standard,2022-12-21,Monthly,Month-to-month,,,1737.71,3249,46,UPI,Yes,0,pooja,India,Haryana,Female,1996-01-23,Haryana,gmail.com,2025-02-26,0,1.0,General,24.0,1.0,1344.0,low
+5411-DEQWP,2019-01-15,Premium,2019-04-15,Quarterly,Two year,,,1250.09,3309,71,UPI,Yes,0,rahul,India,Punjab,Male,1982-01-28,Punjab,gmail.com,,0,,,,,2750.0,high
+6766-FAERR,2023-12-08,Standard,2024-03-07,Quarterly,Month-to-month,,,521.25,2583,55,UPI,Yes,0,neha,India,UP,Female,1999-02-04,UP,gmail.com,,0,,,,,962.0,med
+3196-MRASY,2022-05-07,Premium,2022-06-06,Monthly,Two year,,,1480.43,2113,73,UPI,Yes,0,neha,India,Haryana,Female,1974-11-17,Haryana,gmail.com,2025-11-19,0,1.0,General,24.0,1.0,1542.0,high
+6705-OWWEM,2024-04-25,Premium,2024-05-25,Monthly,Month-to-month,,,1543.86,4627,66,UPI,Yes,0,pooja,India,Punjab,Female,1993-04-24,Punjab,gmail.com,2024-12-21,0,1.0,General,24.0,1.0,823.0,med
+5505-INNLF,2024-01-22,Standard,2025-01-21,Yearly,One year,,,1890.74,1903,18,UPI,Yes,0,meera,India,UP,Female,1990-12-23,UP,gmail.com,2026-12-04,0,1.0,General,24.0,1.0,917.0,low
+8355-DOKBY,2024-11-06,Standard,2024-12-06,Monthly,One year,2025-03-14,Switched provider,1532.71,170,78,UPI,Yes,1,nikhil,India,Haryana,Male,1982-02-02,Haryana,gmail.com,2026-04-26,0,2.0,General,24.0,1.0,128.0,high
+3854-UHXBY,2022-01-07,Premium,2022-02-06,Monthly,Month-to-month,,,823.25,2964,18,UPI,Yes,0,ananya,India,Tamil Nadu,Female,1988-07-02,Tamil Nadu,gmail.com,,0,,,,,1662.0,low
+2962-DHGPT,2019-06-21,Basic,2020-06-20,Yearly,Two year,,,350.19,1634,48,UPI,Yes,0,meera,India,Maharashtra,Female,1983-06-21,Maharashtra,gmail.com,2024-11-21,0,4.0,General,24.0,1.0,2593.0,low
+1934-BGDFU,2025-05-11,Premium,2025-08-09,Quarterly,One year,,,1342.36,4762,55,UPI,Yes,0,arjun,India,Karnataka,Male,1983-11-06,Karnataka,gmail.com,,0,,,,,442.0,med
+1453-OTESA,2020-03-26,Standard,2020-06-24,Quarterly,One year,,,940.67,2763,23,UPI,Yes,0,neha,India,Tamil Nadu,Female,1998-04-17,Tamil Nadu,gmail.com,,0,,,,,2314.0,low
+5671-VAYKS,2019-02-01,Premium,2020-02-01,Yearly,Two year,,,688.87,2283,36,UPI,Yes,0,pooja,India,Rajasthan,Female,1990-04-08,Rajasthan,gmail.com,,0,,,,,2733.0,low
+6089-KLHBX,2022-05-02,Basic,2023-05-02,Yearly,Two year,,,1630.1,4583,1,UPI,Yes,0,nikhil,India,Rajasthan,Male,1978-01-23,Rajasthan,gmail.com,,0,,,,,1547.0,low
+8196-UZPXH,2022-06-12,Standard,2022-09-10,Quarterly,Two year,2022-12-19,Switched provider,1236.51,4669,78,UPI,Yes,1,ananya,India,Haryana,Female,1981-02-13,Haryana,gmail.com,2026-03-16,0,2.0,General,24.0,1.0,190.0,high
+4886-OYLWY,2019-09-03,Premium,2019-10-03,Monthly,Two year,,,885.53,1508,32,UPI,Yes,0,aditya,India,Maharashtra,Male,1997-09-21,Maharashtra,gmail.com,,0,,,,,2519.0,low
+7471-OBCIZ,2021-08-17,Standard,2021-09-16,Monthly,Month-to-month,,,1679.64,612,22,UPI,Yes,0,sneha,India,UP,Female,2003-06-15,UP,gmail.com,,0,,,,,1805.0,low
+1701-EKCKL,2021-06-14,Premium,2022-06-14,Yearly,Two year,,,1584.08,895,55,UPI,Yes,0,pooja,India,Tamil Nadu,Female,1986-05-15,Tamil Nadu,gmail.com,2024-01-28,0,2.0,General,24.0,1.0,1869.0,med
+4755-FACPB,2022-05-20,Premium,2022-08-18,Quarterly,Month-to-month,,,701.07,1788,45,UPI,Yes,0,sneha,India,Punjab,Female,2000-05-24,Punjab,gmail.com,,0,,,,,1529.0,low
+8362-HBGRT,2019-10-25,Standard,2019-11-24,Monthly,Month-to-month,,,315.11,3113,2,UPI,Yes,0,neha,India,Haryana,Female,1991-10-25,Haryana,gmail.com,,0,,,,,2467.0,low
+2579-ZGMRB,2019-12-03,Basic,2020-01-02,Monthly,One year,,,1522.13,322,5,UPI,Yes,0,sonia,India,Karnataka,Female,1997-06-20,Karnataka,gmail.com,2025-05-22,0,1.0,General,24.0,1.0,2428.0,low
+3481-KAPUU,2024-09-24,Basic,2025-09-24,Yearly,One year,,,1866.52,2861,43,UPI,Yes,0,ananya,India,Punjab,Female,1973-06-04,Punjab,gmail.com,,0,,,,,671.0,low
+3545-VHGTZ,2023-08-13,Premium,2023-09-12,Monthly,Month-to-month,,,526.06,3500,66,UPI,Yes,0,pooja,India,Punjab,Female,1980-08-10,Punjab,gmail.com,,0,,,,,1079.0,med
+2538-CXIEL,2025-07-12,Standard,2025-10-10,Quarterly,Month-to-month,2026-01-16,Price,1091.24,3946,99,UPI,Yes,1,aarav,India,Delhi,Male,1973-10-21,Delhi,gmail.com,2025-01-22,0,1.0,General,24.0,1.0,188.0,high
+3963-VCBJD,2023-03-07,Standard,2024-03-06,Yearly,Month-to-month,,,1091.76,3843,17,UPI,Yes,0,priya,India,Delhi,Female,1995-04-18,Delhi,gmail.com,2026-04-05,0,2.0,General,24.0,1.0,1238.0,low
+8518-ORGAC,2019-01-11,Standard,2020-01-11,Yearly,Two year,,,572.59,900,73,UPI,Yes,0,aditya,India,Tamil Nadu,Male,1975-10-26,Tamil Nadu,gmail.com,,0,,,,,2754.0,high
+1122-EZUMX,2024-12-22,Premium,2025-01-21,Monthly,One year,,,579.25,179,74,UPI,Yes,0,sonia,India,Rajasthan,Female,1979-09-16,Rajasthan,gmail.com,2024-05-16,0,2.0,General,24.0,1.0,582.0,high
+7488-JSOOU,2024-07-12,Premium,2025-07-12,Yearly,One year,2025-10-09,Switched provider,591.21,4633,80,UPI,Yes,1,nikhil,India,Maharashtra,Male,1973-11-15,Maharashtra,gmail.com,,0,,,,,454.0,high
+4271-EXGKI,2024-10-09,Standard,2025-10-09,Yearly,Month-to-month,,,490.67,1017,49,UPI,Yes,0,kiran,India,Karnataka,Male,1989-06-18,Karnataka,gmail.com,2024-01-16,0,4.0,General,24.0,1.0,656.0,low
+4327-TPEII,2021-09-10,Standard,2022-09-10,Yearly,Month-to-month,,,843.83,1831,40,UPI,Yes,0,kiran,India,UP,Male,2002-12-10,UP,gmail.com,,0,,,,,1781.0,low
+3053-XDAYN,2025-11-10,Standard,2026-02-08,Quarterly,Month-to-month,,,1625.49,3564,33,UPI,Yes,0,vivaan,India,Rajasthan,Male,1981-11-07,Rajasthan,gmail.com,,0,,,,,259.0,low
+1263-GMIJJ,2025-11-25,Standard,2026-02-23,Quarterly,Month-to-month,,,1676.07,2333,66,UPI,Yes,0,vivaan,India,Punjab,Male,1991-10-19,Punjab,gmail.com,,0,,,,,244.0,med
+4127-OIRDU,2024-03-26,Basic,2024-04-25,Monthly,Month-to-month,2024-06-22,Switched provider,218.95,1232,90,UPI,Yes,1,sonia,India,Maharashtra,Female,1989-05-12,Maharashtra,gmail.com,2025-06-28,0,5.0,General,24.0,1.0,88.0,high
+6134-UJFTK,2019-11-18,Premium,2020-02-16,Quarterly,Two year,,,769.2,795,7,UPI,Yes,0,kiran,India,Karnataka,Male,1986-07-23,Karnataka,gmail.com,2024-08-14,0,5.0,General,24.0,1.0,2443.0,low
+8858-PNBIX,2021-10-28,Standard,2021-11-27,Monthly,One year,,,545.35,4228,57,UPI,Yes,0,meera,India,Karnataka,Female,1977-09-11,Karnataka,gmail.com,,0,,,,,1733.0,med
+3583-EJQPX,2022-07-26,Basic,2022-10-24,Quarterly,Month-to-month,2022-11-03,Switched provider,305.72,759,94,UPI,Yes,1,rohit,India,Punjab,Male,1971-01-02,Punjab,gmail.com,2026-08-16,0,1.0,General,24.0,1.0,100.0,high
+6265-XGMHV,2025-09-24,Premium,2026-09-24,Yearly,One year,,,496.09,1273,9,UPI,Yes,0,aditi,India,Rajasthan,Female,1990-10-15,Rajasthan,gmail.com,,0,,,,,306.0,low
+5346-KIDRU,2021-03-14,Basic,2021-06-12,Quarterly,Two year,2021-08-12,Moved,170.87,2048,87,UPI,Yes,1,sonia,India,Punjab,Female,1998-01-20,Punjab,gmail.com,,0,,,,,151.0,high
+4866-ADXWA,2020-04-04,Basic,2020-05-04,Monthly,One year,2020-05-20,Switched provider,1153.33,1046,76,UPI,Yes,1,neha,India,Delhi,Female,1993-08-21,Delhi,gmail.com,,0,,,,,46.0,high
+3313-QVJEO,2025-07-04,Basic,2025-10-02,Quarterly,One year,,,533.15,3935,61,UPI,Yes,0,nikhil,India,Tamil Nadu,Male,1992-04-11,Tamil Nadu,gmail.com,,0,,,,,388.0,med
+9232-SQHEE,2019-10-06,Premium,2020-10-05,Yearly,One year,2020-12-26,Price,1746.09,1694,82,UPI,Yes,1,aarav,India,Punjab,Male,1974-02-20,Punjab,gmail.com,2025-04-10,0,3.0,General,24.0,1.0,447.0,high
+5905-HOCNA,2022-02-21,Standard,2022-05-22,Quarterly,Month-to-month,,,192.69,2099,45,UPI,Yes,0,sonia,India,Haryana,Female,1970-03-08,Haryana,gmail.com,2024-09-23,0,1.0,General,24.0,1.0,1617.0,low
+8375-DYCGR,2019-10-27,Premium,2019-11-26,Monthly,One year,,,372.92,1244,14,UPI,Yes,0,ananya,India,Tamil Nadu,Female,1983-02-07,Tamil Nadu,gmail.com,,0,,,,,2465.0,low
+4583-ECHVZ,2024-03-15,Premium,2024-04-14,Monthly,Month-to-month,,,1522.28,3983,2,UPI,Yes,0,priya,India,Maharashtra,Female,2001-05-22,Maharashtra,gmail.com,,0,,,,,864.0,low
+4994-FIIZH,2021-12-18,Premium,2022-03-18,Quarterly,Two year,,,909.5,1270,32,UPI,Yes,0,meera,India,Karnataka,Female,1989-07-15,Karnataka,gmail.com,,0,,,,,1682.0,low
+3754-QJEVH,2022-03-23,Standard,2022-04-22,Monthly,Two year,,,255.88,1664,28,UPI,Yes,0,meera,India,Rajasthan,Female,1985-05-01,Rajasthan,gmail.com,,0,,,,,1587.0,low
+8746-ZDYDO,2021-09-05,Basic,2021-12-04,Quarterly,Month-to-month,2022-03-08,Price,1951.45,2648,87,UPI,Yes,1,meera,India,Haryana,Female,1978-05-05,Haryana,gmail.com,,0,,,,,184.0,high
+1207-OZCDW,2021-01-09,Basic,2021-04-09,Quarterly,One year,,,1656.77,2656,8,UPI,Yes,0,pooja,India,UP,Female,1980-03-05,UP,gmail.com,2025-09-18,0,3.0,General,24.0,1.0,2025.0,low
+1238-ZDSCO,2023-10-26,Standard,2024-10-25,Yearly,One year,,,1779.05,222,50,UPI,Yes,0,vivaan,India,Tamil Nadu,Male,1999-09-15,Tamil Nadu,gmail.com,,0,,,,,1005.0,med
+6705-ZEALW,2019-02-21,Premium,2019-05-22,Quarterly,One year,,,1916.72,4307,50,UPI,Yes,0,priya,India,Haryana,Female,1977-07-18,Haryana,gmail.com,,0,,,,,2713.0,med
+2477-YDWAY,2022-01-20,Premium,2022-02-19,Monthly,One year,,,1512.85,1668,26,UPI,Yes,0,sonia,India,Delhi,Female,1982-06-03,Delhi,gmail.com,,0,,,,,1649.0,low
+2407-OENIN,2020-12-07,Premium,2021-01-06,Monthly,Two year,,,981.93,118,65,UPI,Yes,0,rohit,India,Tamil Nadu,Male,1980-11-24,Tamil Nadu,gmail.com,2026-05-06,0,3.0,General,24.0,1.0,2058.0,med
+3650-QKEIX,2022-10-27,Basic,2022-11-26,Monthly,Two year,,,491.17,1053,29,UPI,Yes,0,priya,India,Maharashtra,Female,1979-04-15,Maharashtra,gmail.com,,0,,,,,1369.0,low
+8032-ZHZAS,2021-10-11,Standard,2022-10-11,Yearly,Month-to-month,2022-12-21,Service issue,1517.38,2496,85,UPI,Yes,1,aditi,India,Rajasthan,Female,1981-08-16,Rajasthan,gmail.com,2024-01-25,0,4.0,General,24.0,1.0,436.0,high
+6407-VYQCN,2024-05-17,Standard,2024-06-16,Monthly,Two year,,,736.11,2251,18,UPI,Yes,0,vivaan,India,UP,Male,2000-07-28,UP,gmail.com,,0,,,,,801.0,low
+4067-USSZJ,2022-03-06,Premium,2023-03-06,Yearly,Two year,,,1911.51,2797,68,UPI,Yes,0,aditi,India,Maharashtra,Female,1999-10-20,Maharashtra,gmail.com,,0,,,,,1604.0,med
+2305-CMMEJ,2019-07-13,Premium,2019-08-12,Monthly,Month-to-month,,,1472.43,4210,24,UPI,Yes,0,rahul,India,Punjab,Male,1981-06-27,Punjab,gmail.com,,0,,,,,2571.0,low
+1908-EWLHM,2023-01-14,Standard,2024-01-14,Yearly,Month-to-month,,,505.89,711,20,UPI,Yes,0,sneha,India,Delhi,Female,1984-07-26,Delhi,gmail.com,2024-01-01,0,4.0,General,24.0,1.0,1290.0,low
+1760-YBRAF,2024-08-10,Basic,2024-11-08,Quarterly,One year,,,1913.5,3626,58,UPI,Yes,0,sneha,India,Rajasthan,Female,1972-02-20,Rajasthan,gmail.com,,0,,,,,716.0,med
+4292-KMOVH,2024-05-13,Standard,2024-08-11,Quarterly,Two year,2024-09-16,Service issue,1473.32,2588,89,UPI,Yes,1,ananya,India,Punjab,Female,2002-03-16,Punjab,gmail.com,,0,,,,,126.0,high
+4434-IFFIF,2023-04-01,Standard,2023-05-01,Monthly,Month-to-month,,,911.09,1662,12,UPI,Yes,0,nikhil,India,Karnataka,Male,1993-10-24,Karnataka,gmail.com,2026-11-08,0,1.0,General,24.0,1.0,1213.0,low
+4445-OOJEO,2020-06-24,Basic,2021-06-24,Yearly,One year,,,280.19,515,8,UPI,Yes,0,arjun,India,Punjab,Male,1977-11-23,Punjab,gmail.com,2026-09-24,0,5.0,General,24.0,1.0,2224.0,low
+9603-KGNJC,2022-01-02,Premium,2022-04-02,Quarterly,Month-to-month,,,759.22,3197,2,UPI,Yes,0,ananya,India,Delhi,Female,1997-06-04,Delhi,gmail.com,2024-09-15,0,2.0,General,24.0,1.0,1667.0,low
+7101-DZJXB,2025-11-11,Basic,2026-02-09,Quarterly,Two year,,,414.85,710,52,UPI,Yes,0,aditi,India,Delhi,Female,1994-05-09,Delhi,gmail.com,,0,,,,,258.0,med
+8225-TDGJO,2022-10-07,Basic,2023-10-07,Yearly,One year,,,1753.26,2617,20,UPI,Yes,0,neha,India,Delhi,Female,1999-12-20,Delhi,gmail.com,,0,,,,,1389.0,low
+7609-SNILI,2022-09-15,Premium,2023-09-15,Yearly,One year,,,852.08,3904,62,UPI,Yes,0,aarav,India,Rajasthan,Male,1973-03-11,Rajasthan,gmail.com,,0,,,,,1411.0,med
+6424-VXCTX,2022-08-01,Basic,2022-10-30,Quarterly,Month-to-month,,,1430.78,1515,30,UPI,Yes,0,nikhil,India,Haryana,Male,1975-11-20,Haryana,gmail.com,,0,,,,,1456.0,low
+4714-BTPVV,2025-06-13,Premium,2025-09-11,Quarterly,Two year,,,1041.84,3443,26,UPI,Yes,0,vivaan,India,Rajasthan,Male,1971-05-17,Rajasthan,gmail.com,,0,,,,,409.0,low
+8678-WJXZU,2022-08-27,Basic,2023-08-27,Yearly,Two year,,,1770.73,4548,14,UPI,Yes,0,arjun,India,Maharashtra,Male,1977-11-16,Maharashtra,gmail.com,,0,,,,,1430.0,low
+4082-KULQJ,2021-10-23,Premium,2021-11-22,Monthly,Two year,,,816.23,2044,56,UPI,Yes,0,sonia,India,UP,Female,1990-06-16,UP,gmail.com,2026-12-16,0,1.0,General,24.0,1.0,1738.0,med
+6947-HOPRA,2024-10-12,Premium,2025-10-12,Yearly,One year,,,1257.05,2951,2,UPI,Yes,0,ananya,India,Maharashtra,Female,1988-03-03,Maharashtra,gmail.com,2024-11-25,0,5.0,General,24.0,1.0,653.0,low
+6918-QWMIW,2022-09-19,Premium,2022-10-19,Monthly,Two year,,,1909.53,1344,42,UPI,Yes,0,aarav,India,Punjab,Male,1971-08-23,Punjab,gmail.com,,0,,,,,1407.0,low
+8296-QRKNW,2025-06-27,Basic,2026-06-27,Yearly,Two year,,,902.62,3880,21,UPI,Yes,0,meera,India,Punjab,Female,1983-07-26,Punjab,gmail.com,,0,,,,,395.0,low
+7100-SLNWZ,2022-09-27,Standard,2022-10-27,Monthly,Month-to-month,,,318.13,3711,3,UPI,Yes,0,neha,India,Delhi,Female,2004-09-24,Delhi,gmail.com,,0,,,,,1399.0,low
+8099-HMYLD,2022-09-17,Standard,2023-09-17,Yearly,Two year,,,1830.18,699,61,UPI,Yes,0,sonia,India,UP,Female,1995-11-10,UP,gmail.com,2026-10-12,0,1.0,General,24.0,1.0,1409.0,med
+8680-YVCID,2025-06-04,Premium,2026-06-04,Yearly,Two year,,,459.59,2107,73,UPI,Yes,0,aditya,India,Delhi,Male,1997-01-20,Delhi,gmail.com,,0,,,,,418.0,high
+7798-ZIOAM,2019-10-03,Premium,2020-10-02,Yearly,Month-to-month,,,219.58,4413,11,UPI,Yes,0,sneha,India,Karnataka,Female,1971-11-05,Karnataka,gmail.com,2025-11-16,0,3.0,General,24.0,1.0,2489.0,low
+3552-HWIYR,2022-05-17,Premium,2023-05-17,Yearly,Month-to-month,,,1983.27,533,21,UPI,Yes,0,arjun,India,Rajasthan,Male,1987-03-11,Rajasthan,gmail.com,,0,,,,,1532.0,low
+8925-FUVVG,2019-04-19,Premium,2019-07-18,Quarterly,Two year,,,1349.05,1141,39,UPI,Yes,0,rahul,India,Delhi,Male,1971-03-28,Delhi,gmail.com,2024-05-09,0,1.0,General,24.0,1.0,2656.0,low
+6820-BWVTS,2025-07-15,Standard,2026-07-15,Yearly,Two year,,,1031.35,1495,60,UPI,Yes,0,ananya,India,Rajasthan,Female,1970-08-26,Rajasthan,gmail.com,2024-01-15,0,4.0,General,24.0,1.0,377.0,med
+9910-IYLWU,2021-03-26,Standard,2021-06-24,Quarterly,Two year,,,1564.53,4166,74,UPI,Yes,0,rohit,India,Delhi,Male,2003-12-07,Delhi,gmail.com,,0,,,,,1949.0,high
+5322-VHFEZ,2025-10-20,Standard,2026-10-20,Yearly,One year,,,1441.22,1847,4,UPI,Yes,0,vivaan,India,UP,Male,1997-01-09,UP,gmail.com,2025-06-01,0,4.0,General,24.0,1.0,280.0,low
+7123-JOMUK,2025-12-18,Premium,2026-03-18,Quarterly,One year,,,1225.33,2615,25,UPI,Yes,0,nikhil,India,UP,Male,1971-12-28,UP,gmail.com,,0,,,,,221.0,low
+5671-CTOEP,2021-06-03,Standard,2021-07-03,Monthly,Two year,,,315.29,1734,2,UPI,Yes,0,rohit,India,Rajasthan,Male,1992-07-11,Rajasthan,gmail.com,,0,,,,,1880.0,low
+2262-XFSYN,2025-02-04,Basic,2026-02-04,Yearly,Month-to-month,,,1993.54,2143,62,UPI,Yes,0,aarav,India,Rajasthan,Male,1981-03-18,Rajasthan,gmail.com,2025-01-06,0,3.0,General,24.0,1.0,538.0,med
+2120-EHLQY,2025-08-25,Basic,2025-09-24,Monthly,One year,,,1092.52,2060,53,UPI,Yes,0,nikhil,India,Tamil Nadu,Male,1993-03-12,Tamil Nadu,gmail.com,,0,,,,,336.0,med
+9319-FKHPR,2022-11-21,Standard,2022-12-21,Monthly,Month-to-month,,,814.55,2316,67,UPI,Yes,0,sonia,India,Maharashtra,Female,1998-12-19,Maharashtra,gmail.com,,0,,,,,1344.0,med
+8582-IAVMY,2023-10-11,Basic,2023-11-10,Monthly,One year,,,1591.34,3230,49,UPI,Yes,0,rahul,India,Karnataka,Male,1983-01-23,Karnataka,gmail.com,2024-08-13,0,1.0,General,24.0,1.0,1020.0,low
+5096-FAHSB,2023-03-02,Premium,2024-03-01,Yearly,One year,,,1852.88,4143,57,UPI,Yes,0,rahul,India,UP,Male,1981-05-17,UP,gmail.com,,0,,,,,1243.0,med
+7295-BUILP,2020-11-03,Standard,2021-02-01,Quarterly,Month-to-month,,,1611.0,4141,35,UPI,Yes,0,aditi,India,Punjab,Female,1992-01-04,Punjab,gmail.com,2026-04-17,0,1.0,General,24.0,1.0,2092.0,low
+7832-WAFIG,2025-08-16,Premium,2025-11-14,Quarterly,Month-to-month,,,1758.92,956,66,UPI,Yes,0,rahul,India,Maharashtra,Male,1985-10-15,Maharashtra,gmail.com,2024-09-08,0,4.0,General,24.0,1.0,345.0,med
+3595-WMESR,2021-05-20,Basic,2022-05-20,Yearly,Two year,,,1351.93,115,3,UPI,Yes,0,priya,India,UP,Female,1978-04-17,UP,gmail.com,,0,,,,,1894.0,low
+3148-DTTQO,2022-06-20,Basic,2022-07-20,Monthly,One year,,,391.47,4969,44,UPI,Yes,0,aarav,India,Punjab,Male,1975-07-11,Punjab,gmail.com,2025-04-01,0,4.0,General,24.0,1.0,1498.0,low
+3054-AGPDL,2019-10-24,Premium,2019-11-23,Monthly,One year,2020-02-12,Service issue,1619.01,3190,78,UPI,Yes,1,ananya,India,Karnataka,Female,1981-03-27,Karnataka,gmail.com,,0,,,,,111.0,high
+7148-FPWVI,2021-09-11,Basic,2022-09-11,Yearly,One year,,,713.22,3110,25,UPI,Yes,0,aditi,India,Punjab,Female,1975-10-27,Punjab,gmail.com,,0,,,,,1780.0,low
+7122-XMHBU,2020-06-28,Basic,2021-06-28,Yearly,One year,,,1770.67,301,10,UPI,Yes,0,pooja,India,Haryana,Female,1993-02-03,Haryana,gmail.com,,0,,,,,2220.0,low
+8585-YWRHG,2019-04-14,Basic,2019-05-14,Monthly,Month-to-month,,,1316.07,644,8,UPI,Yes,0,kiran,India,Punjab,Male,1990-12-11,Punjab,gmail.com,2024-10-25,0,1.0,General,24.0,1.0,2661.0,low
+4315-JAZPP,2022-11-28,Basic,2022-12-28,Monthly,Two year,,,1020.02,1143,67,UPI,Yes,0,arjun,India,Haryana,Male,2002-07-21,Haryana,gmail.com,2024-09-01,0,3.0,General,24.0,1.0,1337.0,med
+6744-ZKXGF,2022-04-14,Basic,2022-07-13,Quarterly,Two year,2022-07-27,Service issue,447.54,1119,83,UPI,Yes,1,vivaan,India,UP,Male,2003-01-26,UP,gmail.com,2026-06-02,0,5.0,General,24.0,1.0,104.0,high
+5565-PMCWC,2024-04-11,Premium,2024-05-11,Monthly,Two year,,,1322.22,3184,28,UPI,Yes,0,rahul,India,Punjab,Male,2004-01-11,Punjab,gmail.com,2025-06-13,0,5.0,General,24.0,1.0,837.0,low
+8634-HLHLU,2024-03-02,Premium,2024-05-31,Quarterly,One year,,,901.04,4427,72,UPI,Yes,0,pooja,India,Karnataka,Female,1985-07-27,Karnataka,gmail.com,,0,,,,,877.0,high
+3244-WDSER,2024-12-08,Standard,2025-12-08,Yearly,One year,2025-12-15,Service issue,912.39,2859,96,UPI,Yes,1,arjun,India,Tamil Nadu,Male,1984-03-14,Tamil Nadu,gmail.com,,0,,,,,372.0,high
+9336-MTVEX,2023-09-07,Basic,2023-10-07,Monthly,One year,,,1714.26,2059,72,UPI,Yes,0,arjun,India,Rajasthan,Male,1999-07-03,Rajasthan,gmail.com,2025-02-07,0,1.0,General,24.0,1.0,1054.0,high
+1107-XBSUU,2022-08-22,Standard,2022-09-21,Monthly,Month-to-month,,,489.78,2089,14,UPI,Yes,0,arjun,India,Tamil Nadu,Male,1981-05-28,Tamil Nadu,gmail.com,,0,,,,,1435.0,low
+9716-QSZMK,2019-08-01,Premium,2019-10-30,Quarterly,Two year,,,1429.61,1961,14,UPI,Yes,0,nikhil,India,Haryana,Male,1994-11-21,Haryana,gmail.com,,0,,,,,2552.0,low
+8470-RVOCY,2019-12-02,Premium,2020-01-01,Monthly,Month-to-month,2020-03-18,Price,341.87,3203,79,UPI,Yes,1,ananya,India,Delhi,Female,1979-01-24,Delhi,gmail.com,,0,,,,,107.0,high
+5099-AVQSL,2019-10-10,Premium,2020-10-09,Yearly,Two year,,,1446.79,256,58,UPI,Yes,0,vivaan,India,Karnataka,Male,2001-08-22,Karnataka,gmail.com,,0,,,,,2482.0,med
+5487-AQUPE,2021-04-24,Basic,2021-05-24,Monthly,One year,,,679.68,3704,75,UPI,Yes,0,priya,India,Maharashtra,Female,1999-02-20,Maharashtra,gmail.com,,0,,,,,1920.0,high
+1788-QRSKF,2023-10-10,Basic,2024-10-09,Yearly,Month-to-month,,,907.24,3413,32,UPI,Yes,0,kiran,India,Haryana,Male,1985-08-01,Haryana,gmail.com,,0,,,,,1021.0,low
+2195-EYLZW,2019-04-04,Premium,2019-07-03,Quarterly,Month-to-month,,,129.62,2847,22,UPI,Yes,0,neha,India,Tamil Nadu,Female,1990-06-16,Tamil Nadu,gmail.com,,0,,,,,2671.0,low
+9490-SCQDO,2019-06-17,Standard,2019-07-17,Monthly,One year,2019-10-09,Switched provider,977.57,347,85,UPI,Yes,1,aditi,India,Rajasthan,Female,1992-10-17,Rajasthan,gmail.com,2024-07-26,0,5.0,General,24.0,1.0,114.0,high
+5196-QHRLU,2025-04-16,Basic,2025-05-16,Monthly,One year,,,962.22,3959,16,UPI,Yes,0,rahul,India,Delhi,Male,1976-10-04,Delhi,gmail.com,2025-07-02,0,4.0,General,24.0,1.0,467.0,low
+4445-TMWJA,2022-10-05,Basic,2022-11-04,Monthly,One year,,,723.51,4956,61,UPI,Yes,0,ananya,India,Tamil Nadu,Female,1975-07-17,Tamil Nadu,gmail.com,2024-06-19,0,1.0,General,24.0,1.0,1391.0,med
+4895-WMRZX,2020-09-25,Basic,2020-10-25,Monthly,Two year,,,1150.08,1846,73,UPI,Yes,0,nikhil,India,Tamil Nadu,Male,1994-06-11,Tamil Nadu,gmail.com,2026-04-07,0,2.0,General,24.0,1.0,2131.0,high
+7571-TEBIU,2024-11-21,Basic,2025-11-21,Yearly,Two year,,,1350.5,3862,3,UPI,Yes,0,arjun,India,Karnataka,Male,1970-04-08,Karnataka,gmail.com,,0,,,,,613.0,low
+7737-LRIAR,2024-10-11,Basic,2025-01-09,Quarterly,One year,,,1691.25,1882,40,UPI,Yes,0,vivaan,India,Tamil Nadu,Male,1998-11-13,Tamil Nadu,gmail.com,2025-10-19,0,5.0,General,24.0,1.0,654.0,low
+1713-VZJSZ,2021-01-01,Premium,2022-01-01,Yearly,Month-to-month,,,1627.76,4405,62,UPI,Yes,0,vivaan,India,Haryana,Male,2003-10-12,Haryana,gmail.com,,0,,,,,2033.0,med
+4237-WDJGH,2023-12-04,Standard,2024-03-03,Quarterly,Two year,,,187.78,1392,38,UPI,Yes,0,rohit,India,Haryana,Male,1996-12-20,Haryana,gmail.com,,0,,,,,966.0,low
+1430-VZRHJ,2023-10-01,Standard,2024-09-30,Yearly,One year,,,1450.72,424,11,UPI,Yes,0,neha,India,Tamil Nadu,Female,2002-08-17,Tamil Nadu,gmail.com,,0,,,,,1030.0,low
+1543-PXWSV,2024-04-18,Basic,2025-04-18,Yearly,Two year,,,393.43,2425,58,UPI,Yes,0,meera,India,Delhi,Female,2002-10-05,Delhi,gmail.com,2024-02-22,0,5.0,General,24.0,1.0,830.0,med
+8589-ROVLU,2021-06-12,Basic,2021-07-12,Monthly,Month-to-month,,,728.93,4850,34,UPI,Yes,0,pooja,India,Punjab,Female,1973-08-18,Punjab,gmail.com,2024-10-21,0,1.0,General,24.0,1.0,1871.0,low
+3759-USKTP,2024-10-20,Standard,2024-11-19,Monthly,Two year,,,1255.28,3024,20,UPI,Yes,0,arjun,India,Maharashtra,Male,2003-11-23,Maharashtra,gmail.com,,0,,,,,645.0,low
+3483-TTHTU,2019-08-12,Standard,2019-09-11,Monthly,Two year,,,675.1,4100,35,UPI,Yes,0,aditi,India,Delhi,Female,1975-06-15,Delhi,gmail.com,2025-02-21,0,1.0,General,24.0,1.0,2541.0,low
+1865-JGQWU,2024-04-01,Standard,2025-04-01,Yearly,Month-to-month,,,1295.49,903,12,UPI,Yes,0,aditi,India,Maharashtra,Female,1982-03-02,Maharashtra,gmail.com,2026-02-28,0,5.0,General,24.0,1.0,847.0,low
+5033-GURLA,2019-06-11,Basic,2020-06-10,Yearly,Month-to-month,,,646.18,3770,56,UPI,Yes,0,arjun,India,Haryana,Male,1989-01-06,Haryana,gmail.com,,0,,,,,2603.0,med
+5038-ONDMA,2025-11-01,Basic,2026-11-01,Yearly,Two year,,,945.89,3051,72,UPI,Yes,0,rahul,India,Tamil Nadu,Male,1973-06-14,Tamil Nadu,gmail.com,2026-01-18,0,1.0,General,24.0,1.0,268.0,high
+5776-VRUIP,2025-02-16,Standard,2026-02-16,Yearly,Two year,,,1268.38,3748,25,UPI,Yes,0,aditya,India,Punjab,Male,1994-07-19,Punjab,gmail.com,,0,,,,,526.0,low
+9495-HQVAD,2025-12-03,Standard,2026-03-03,Quarterly,One year,,,774.58,2950,56,UPI,Yes,0,nikhil,India,Karnataka,Male,1992-04-23,Karnataka,gmail.com,,0,,,,,236.0,med
+9858-KOXHK,2024-11-12,Standard,2024-12-12,Monthly,Month-to-month,,,1525.75,3356,44,UPI,Yes,0,neha,India,Haryana,Female,2000-08-25,Haryana,gmail.com,2025-02-09,0,5.0,General,24.0,1.0,622.0,low
+8563-IMCRE,2019-02-07,Basic,2019-03-09,Monthly,Month-to-month,,,1987.15,3133,13,UPI,Yes,0,pooja,India,Karnataka,Female,1999-12-08,Karnataka,gmail.com,2025-02-26,0,2.0,General,24.0,1.0,2727.0,low
+1039-VBHOZ,2025-10-28,Basic,2025-11-27,Monthly,Two year,,,1130.3,852,68,UPI,Yes,0,kiran,India,Rajasthan,Male,1970-02-23,Rajasthan,gmail.com,2025-10-04,0,3.0,General,24.0,1.0,272.0,med
+5484-OIEKC,2025-08-17,Premium,2025-11-15,Quarterly,Two year,,,726.67,248,71,UPI,Yes,0,priya,India,Delhi,Female,1978-08-19,Delhi,gmail.com,2024-06-15,0,2.0,General,24.0,1.0,344.0,high
+4386-DCUXZ,2025-10-06,Premium,2026-10-06,Yearly,One year,,,179.48,4624,20,UPI,Yes,0,kiran,India,UP,Male,1970-07-10,UP,gmail.com,2025-10-21,0,1.0,General,24.0,1.0,294.0,low
+6634-GRYOT,2022-05-20,Premium,2022-06-19,Monthly,Month-to-month,,,461.06,924,9,UPI,Yes,0,meera,India,Rajasthan,Female,1978-03-17,Rajasthan,gmail.com,,0,,,,,1529.0,low
+8774-HFLKB,2019-05-13,Standard,2019-06-12,Monthly,Month-to-month,,,166.72,4241,50,UPI,Yes,0,aditya,India,Maharashtra,Male,1993-04-14,Maharashtra,gmail.com,2026-08-26,0,2.0,General,24.0,1.0,2632.0,med
+9294-QDJHI,2023-05-08,Standard,2024-05-07,Yearly,One year,,,1756.83,942,62,UPI,Yes,0,vivaan,India,Maharashtra,Male,1980-10-08,Maharashtra,gmail.com,,0,,,,,1176.0,med
+4130-QIINM,2023-10-07,Standard,2024-10-06,Yearly,One year,,,1701.69,4400,2,UPI,Yes,0,ananya,India,Rajasthan,Female,1986-04-26,Rajasthan,gmail.com,2026-12-10,0,4.0,General,24.0,1.0,1024.0,low
+5206-WYVXI,2023-11-05,Standard,2024-02-03,Quarterly,Two year,,,1942.13,4685,32,UPI,Yes,0,arjun,India,Karnataka,Male,1991-07-23,Karnataka,gmail.com,2025-04-28,0,5.0,General,24.0,1.0,995.0,low
+6761-MATHL,2023-07-27,Standard,2024-07-26,Yearly,One year,2024-11-12,Price,828.37,4847,82,UPI,Yes,1,rahul,India,UP,Male,1971-02-06,UP,gmail.com,,0,,,,,474.0,high
+3874-ZIVVF,2025-06-20,Basic,2025-09-18,Quarterly,One year,2025-10-09,Price,786.35,3241,96,UPI,Yes,1,neha,India,Delhi,Female,2000-06-18,Delhi,gmail.com,,0,,,,,111.0,high
+6272-NDPUM,2023-02-28,Basic,2024-02-28,Yearly,Month-to-month,,,375.5,550,22,UPI,Yes,0,neha,India,UP,Female,2000-06-08,UP,gmail.com,,0,,,,,1245.0,low
+4443-PQUCW,2025-10-19,Standard,2025-11-18,Monthly,Two year,2026-02-02,Price,1329.08,3777,90,UPI,Yes,1,neha,India,UP,Female,2004-02-08,UP,gmail.com,,0,,,,,106.0,high
+1063-WTUPL,2019-04-03,Standard,2019-07-02,Quarterly,One year,,,1615.92,1468,28,UPI,Yes,0,rohit,India,UP,Male,1980-08-10,UP,gmail.com,,0,,,,,2672.0,low
+1106-TTIFE,2024-09-22,Basic,2025-09-22,Yearly,One year,2025-11-15,Switched provider,1853.02,3429,95,UPI,Yes,1,arjun,India,Tamil Nadu,Male,1988-08-20,Tamil Nadu,gmail.com,2026-08-11,0,2.0,General,24.0,1.0,419.0,high
+5715-HLSDW,2021-01-18,Premium,2021-02-17,Monthly,Two year,,,171.6,3047,9,UPI,Yes,0,arjun,India,Karnataka,Male,2003-05-08,Karnataka,gmail.com,2024-11-02,0,5.0,General,24.0,1.0,2016.0,low
+5737-TUGXX,2021-12-03,Basic,2022-01-02,Monthly,Month-to-month,,,1943.61,3861,73,UPI,Yes,0,nikhil,India,UP,Male,2001-01-10,UP,gmail.com,2026-02-21,0,3.0,General,24.0,1.0,1697.0,high
+5782-FDHGN,2023-08-17,Premium,2023-09-16,Monthly,One year,2023-11-09,Price,1823.1,4712,100,UPI,Yes,1,aditi,India,Maharashtra,Female,2003-08-28,Maharashtra,gmail.com,,0,,,,,84.0,high
+1359-MQLEP,2022-04-22,Premium,2022-05-22,Monthly,One year,,,1251.22,4681,27,UPI,Yes,0,aarav,India,Haryana,Male,2004-10-07,Haryana,gmail.com,,0,,,,,1557.0,low
+1169-TYVRG,2019-05-16,Standard,2020-05-15,Yearly,Month-to-month,,,1788.34,3761,14,UPI,Yes,0,vivaan,India,Karnataka,Male,1984-11-01,Karnataka,gmail.com,2025-11-19,0,3.0,General,24.0,1.0,2629.0,low
